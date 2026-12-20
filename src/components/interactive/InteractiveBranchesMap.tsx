@@ -7,6 +7,7 @@ import { pagesW3 } from "@/data/pagesW3";
 import type { RegionKey, SiteDictionary } from "@/data/types";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
+import { assetPath } from "@/lib/assetPath";
 
 interface InteractiveBranchesMapProps {
   dict: SiteDictionary;
@@ -169,63 +170,72 @@ export function InteractiveBranchesMap({ dict }: InteractiveBranchesMapProps) {
         {/* Live Selected Branch Preview Card */}
         <aside
           dir={dict.dir}
-          className="lg:col-span-4 bg-paper border-2 border-flag-blue p-6 space-y-5"
+          className="lg:col-span-4 bg-paper border-2 border-flag-blue overflow-hidden flex flex-col"
         >
-          <div className="space-y-3">
-            <div className="w-10 h-[3px] bg-brand-gold" />
-            <div className="flex items-center justify-between gap-2">
-              <Badge
-                variant={
-                  activeBranch.status === "hq" || activeBranch.status === "flagship"
-                    ? "cefr"
-                    : activeBranch.status === "office"
-                    ? "active"
-                    : "planned"
-                }
-              >
-                {activeBranch.statusLabel}
-              </Badge>
-              <span className="font-ui text-xs text-flag-blue font-bold" dir="ltr">
-                {activeBranch.slugUrl}
+          <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+            <img
+              src={assetPath(activeBranch.image)}
+              alt={`${activeBranch.name} — ${activeBranch.city}`}
+              className="w-full h-full object-cover"
+            />
+          </div>
+          <div className="p-6 space-y-5">
+            <div className="space-y-3">
+              <div className="w-10 h-[3px] bg-brand-gold" />
+              <div className="flex items-center justify-between gap-2">
+                <Badge
+                  variant={
+                    activeBranch.status === "hq" || activeBranch.status === "flagship"
+                      ? "cefr"
+                      : activeBranch.status === "office"
+                      ? "active"
+                      : "planned"
+                  }
+                >
+                  {activeBranch.statusLabel}
+                </Badge>
+                <span className="font-ui text-xs text-flag-blue font-bold" dir="ltr">
+                  {activeBranch.slugUrl}
+                </span>
+              </div>
+
+              <div className="space-y-1">
+                <h2 className="font-display text-2xl font-bold text-wordmark-blue leading-snug">
+                  {activeBranch.name}
+                </h2>
+                <p className="font-ui text-xs text-brand-grey inline-flex items-center gap-1.5">
+                  <MapPin className="w-3.5 h-3.5 text-flag-blue shrink-0" />
+                  <span>
+                    {activeBranch.city}, {activeBranch.country}
+                  </span>
+                </p>
+              </div>
+
+              <p className="font-body text-sm text-ink leading-relaxed">{activeBranch.summary}</p>
+            </div>
+
+            <div className="pt-3 border-t border-grey-20 flex items-center justify-between gap-2 font-ui text-xs">
+              <span className="text-brand-grey inline-flex items-center gap-1.5">
+                <Globe2 className="w-3.5 h-3.5 text-flag-blue" />
+                {isAr ? "اللغات:" : "Languages:"}
+              </span>
+              <span className="font-bold text-wordmark-blue" dir="ltr">
+                {activeBranch.languages}
               </span>
             </div>
 
-            <div className="space-y-1">
-              <h2 className="font-display text-2xl font-bold text-wordmark-blue leading-snug">
-                {activeBranch.name}
-              </h2>
-              <p className="font-ui text-xs text-brand-grey inline-flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-flag-blue shrink-0" />
-                <span>
-                  {activeBranch.city}, {activeBranch.country}
-                </span>
-              </p>
-            </div>
-
-            <p className="font-body text-sm text-ink leading-relaxed">{activeBranch.summary}</p>
+            {activeBranch.href ? (
+              <Button variant="primary" href={activeBranch.href} className="w-full">
+                <span>{isAr ? "زيارة صفحة فرع القاهرة" : "Visit Cairo Branch"}</span>
+                <ArrowIcon className="w-4 h-4" />
+              </Button>
+            ) : (
+              <Button variant="secondary" href={`/${dict.locale}/contact/`} className="w-full">
+                <span>{isAr ? "تواصل مع الأمانة العامة" : "Contact Secretariat"}</span>
+                <ArrowIcon className="w-4 h-4" />
+              </Button>
+            )}
           </div>
-
-          <div className="pt-3 border-t border-grey-20 flex items-center justify-between gap-2 font-ui text-xs">
-            <span className="text-brand-grey inline-flex items-center gap-1.5">
-              <Globe2 className="w-3.5 h-3.5 text-flag-blue" />
-              {isAr ? "اللغات:" : "Languages:"}
-            </span>
-            <span className="font-bold text-wordmark-blue" dir="ltr">
-              {activeBranch.languages}
-            </span>
-          </div>
-
-          {activeBranch.href ? (
-            <Button variant="primary" href={activeBranch.href} className="w-full">
-              <span>{isAr ? "زيارة صفحة فرع القاهرة" : "Visit Cairo Branch"}</span>
-              <ArrowIcon className="w-4 h-4" />
-            </Button>
-          ) : (
-            <Button variant="secondary" href={`/${dict.locale}/contact/`} className="w-full">
-              <span>{isAr ? "تواصل مع الأمانة العامة" : "Contact Secretariat"}</span>
-              <ArrowIcon className="w-4 h-4" />
-            </Button>
-          )}
         </aside>
       </div>
 

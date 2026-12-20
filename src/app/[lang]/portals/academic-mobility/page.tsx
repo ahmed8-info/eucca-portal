@@ -98,14 +98,30 @@ export default async function AcademicMobilityPage({
           <p className="font-ui text-xs text-brand-grey">{content.uniNote}</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {content.universities.map((u) => (
-              <div key={u.name} className="bg-grey-10 border border-grey-30 p-5 space-y-3">
-                <div className="flex items-center justify-between gap-2">
-                  <Building2 className="w-4 h-4 text-flag-blue" />
-                  <Badge variant="planned">{u.country}</Badge>
+              <div
+                key={u.name}
+                className="group bg-grey-10 border border-grey-30 overflow-hidden flex flex-col"
+              >
+                <div className="aspect-[16/10] w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(u.image)}
+                    alt={u.name}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
                 </div>
-                <h3 className="font-editorial text-lg font-bold text-wordmark-blue">{u.name}</h3>
-                <p className="font-ui text-xs text-ink">{u.focus}</p>
-                <p className="font-label text-brand-grey pt-2 border-t border-grey-30">{u.seats}</p>
+                <div className="p-5 flex-1 flex flex-col justify-between gap-3">
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <Building2 className="w-4 h-4 text-flag-blue" />
+                      <Badge variant="planned">{u.country}</Badge>
+                    </div>
+                    <h3 className="font-editorial text-lg font-bold text-wordmark-blue">{u.name}</h3>
+                    <p className="font-ui text-xs text-ink">{u.focus}</p>
+                  </div>
+                  <p className="font-label text-brand-grey pt-2 border-t border-grey-30">
+                    {u.seats}
+                  </p>
+                </div>
               </div>
             ))}
           </div>
@@ -122,13 +138,25 @@ export default async function AcademicMobilityPage({
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.tracks.map((tr) => (
-              <div key={tr.num} className="bg-paper border border-grey-30 p-6 space-y-3">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-numeral">{tr.num}</span>
-                  <span className="font-ui text-xs text-brand-grey">{tr.duration}</span>
+              <div
+                key={tr.num}
+                className="group bg-paper border border-grey-30 overflow-hidden flex flex-col"
+              >
+                <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(tr.image)}
+                    alt={tr.title}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
                 </div>
-                <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{tr.title}</h3>
-                <p className="font-body text-sm text-ink">{tr.desc}</p>
+                <div className="p-6 space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-numeral">{tr.num}</span>
+                    <span className="font-ui text-xs text-brand-grey">{tr.duration}</span>
+                  </div>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{tr.title}</h3>
+                  <p className="font-body text-sm text-ink">{tr.desc}</p>
+                </div>
               </div>
             ))}
           </div>

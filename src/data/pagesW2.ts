@@ -16,7 +16,7 @@ export interface AboutPageContent {
   multiStats: { value: string; label: string }[];
   archOverline: string;
   archTitle: string;
-  archTiers: { tier: string; title: string; count: string; desc: string }[];
+  archTiers: { tier: string; title: string; count: string; desc: string; image: string }[];
   impactOverline: string;
   impactTitle: string;
   impactHeaders: [string, string, string, string];
@@ -40,7 +40,7 @@ export interface LanguagesPageContent {
   cefrLevels: { code: string; name: string; desc: string }[];
   modesOverline: string;
   modesTitle: string;
-  modes: { num: string; title: string; schedule: string; desc: string }[];
+  modes: { num: string; title: string; schedule: string; desc: string; image: string }[];
   certOverline: string;
   certTitle: string;
   certBody: string;
@@ -79,10 +79,10 @@ export interface MobilityPageContent {
   uniOverline: string;
   uniTitle: string;
   uniNote: string;
-  universities: { country: string; name: string; focus: string; seats: string }[];
+  universities: { country: string; name: string; focus: string; seats: string; image: string }[];
   tracksOverline: string;
   tracksTitle: string;
-  tracks: { num: string; duration: string; title: string; desc: string }[];
+  tracks: { num: string; duration: string; title: string; desc: string; image: string }[];
   recogOverline: string;
   recogTitle: string;
   recogBody: string;
@@ -161,18 +161,21 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           title: "European Headquarters (Brussels / Amsterdam)",
           count: "1 HQ",
           desc: "Central direction, academic quality assurance, European institutional relations, and cross-border partnership agreements.",
+          image: "/images/hero-europe-architecture.jpg",
         },
         {
           tier: "Tier 02 · Coordination",
           title: "European Coordination Offices",
           count: "8 Offices",
           desc: "Liaison offices in Paris, Berlin, Rome, Madrid, Vienna, Stockholm, Warsaw, and Athens linking universities and cultural ministries.",
+          image: "/images/portal-consular-chancery.jpg",
         },
         {
           tier: "Tier 03 · Regional Centres",
           title: "MENA & Global Cultural Hubs",
           count: "40+ Hubs",
           desc: "Anchored by Cairo (eucca.eu/cairo) alongside 9 regional MENA hubs and international centres across Africa, Asia, and the Americas.",
+          image: "/images/branch-cairo-architecture.jpg",
         },
       ],
       impactOverline: "Core Programmes & Impact",
@@ -269,18 +272,21 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           title: "Online Self-Paced",
           schedule: "Rolling access · Flexible weekly pace",
           desc: "Structured interactive modules, audio drills, and downloadable worksheets suited to working professionals and independent learners.",
+          image: "/images/portal-tech-innovation.jpg",
         },
         {
           num: "02",
           title: "Live Remote Cohorts",
           schedule: "Fixed intakes · 2 sessions/week",
           desc: "Small-group interactive seminars led by certified European instructors connecting learners across time zones.",
+          image: "/images/portal-languages-seminar.jpg",
         },
         {
           num: "03",
           title: "In-Branch Hybrid",
           schedule: "Regional hubs · Cairo & Athens",
           desc: "Combines in-person speaking workshops at EU.C.C.A hubs with digital coursework and library access.",
+          image: "/images/branch-cairo-architecture.jpg",
         },
       ],
       certOverline: "Verification & Credentials",
@@ -365,17 +371,17 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
       uniTitle: "Partner Universities Across Europe",
       uniNote: "Cooperative exchange seats span humanities, languages, digital innovation, and Mediterranean studies.",
       universities: [
-        { country: "Belgium", name: "KU Leuven", focus: "Culture, Heritage & Humanities", seats: "Master / Research" },
-        { country: "France", name: "Sorbonne Nouvelle", focus: "European Languages & Diplomacy", seats: "Exchange / Master" },
-        { country: "Germany", name: "Freie Universität Berlin", focus: "Digital Humanities & AI Ethics", seats: "PhD / Postdoc" },
-        { country: "Italy", name: "University of Bologna", focus: "Mediterranean Studies & Arts", seats: "Undergraduate / Master" },
+        { country: "Belgium", name: "KU Leuven", focus: "Culture, Heritage & Humanities", seats: "Master / Research", image: "/images/portal-academic-courtyard.jpg" },
+        { country: "France", name: "Sorbonne Nouvelle", focus: "European Languages & Diplomacy", seats: "Exchange / Master", image: "/images/portal-culture-museum.jpg" },
+        { country: "Germany", name: "Freie Universität Berlin", focus: "Digital Humanities & AI Ethics", seats: "PhD / Postdoc", image: "/images/portal-science-lab.jpg" },
+        { country: "Italy", name: "University of Bologna", focus: "Mediterranean Studies & Arts", seats: "Undergraduate / Master", image: "/images/portal-tourism-mediterranean.jpg" },
       ],
       tracksOverline: "Mobility Formats",
       tracksTitle: "Three Structured Exchange Tracks",
       tracks: [
-        { num: "01", duration: "2–8 Weeks", title: "Short-Term Cultural & Summer Schools", desc: "Intensive thematic programmes combining language workshops, museum seminars, and European policy dialogues." },
-        { num: "02", duration: "1–2 Semesters", title: "Semester & Academic Year Mobility", desc: "Credit-bearing university exchanges aligned to ECTS transfer rules for undergraduate and Master students." },
-        { num: "03", duration: "6–24 Months", title: "Doctoral & Faculty Fellowships", desc: "Joint supervision, laboratory access, and archival research residencies across European partner networks." },
+        { num: "01", duration: "2–8 Weeks", title: "Short-Term Cultural & Summer Schools", desc: "Intensive thematic programmes combining language workshops, museum seminars, and European policy dialogues.", image: "/images/portal-tourism-mediterranean.jpg" },
+        { num: "02", duration: "1–2 Semesters", title: "Semester & Academic Year Mobility", desc: "Credit-bearing university exchanges aligned to ECTS transfer rules for undergraduate and Master students.", image: "/images/portal-academic-courtyard.jpg" },
+        { num: "03", duration: "6–24 Months", title: "Doctoral & Faculty Fellowships", desc: "Joint supervision, laboratory access, and archival research residencies across European partner networks.", image: "/images/portal-science-lab.jpg" },
       ],
       recogOverline: "Recognition & Process",
       recogTitle: "ECTS Qualification Recognition & 4-Step Application",
@@ -481,18 +487,21 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           title: "المقر الأوروبي الرئيسي (بروكسل / أمستردام)",
           count: "مقر واحد",
           desc: "التوجيه المركزي وضمان الجودة الأكاديمية والعلاقات المؤسسية الأوروبية واتفاقيات الشراكة الدولية.",
+          image: "/images/hero-europe-architecture.jpg",
         },
         {
           tier: "المستوى 02 · التنسيق الأوروبي",
           title: "مكاتب التنسيق الأوروبية",
           count: "8 مكاتب",
           desc: "مكاتب اتصال متخصصة في باريس وبرلين وروما ومدريد وفيينا وستوكهولم ووارسو وأثينا للربط مع الجامعات والوزارات.",
+          image: "/images/portal-consular-chancery.jpg",
         },
         {
           tier: "المستوى 03 · المراكز الإقليمية",
           title: "المراكز الثقافية في الشرق الأوسط والعالم",
           count: "+40 مركزاً",
           desc: "يقودها مركز القاهرة (eucca.eu/cairo) مع 9 مراكز إقليمية عربية ومراكز دولية عبر أفريقيا وآسيا والأمريكتين.",
+          image: "/images/branch-cairo-architecture.jpg",
         },
       ],
       impactOverline: "البرامج الرئيسية والأثر",
@@ -589,18 +598,21 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           title: "تعلم ذاتي عبر الإنترنت",
           schedule: "تسجيل مفتوح · وتيرة أسبوعية مرنة",
           desc: "وحدات تفاعلية منظمة وتدريبات صوتية وأوراق عمل قابلة للتنزيل تناسب المهنيين والمتعلمين المستقلين.",
+          image: "/images/portal-tech-innovation.jpg",
         },
         {
           num: "02",
           title: "فصول بث مباشر",
           schedule: "دفعات مجدولة · جلستان أسبوعياً",
           desc: "حلقات تفاعلية في مجموعات صغيرة بقيادة مدربين أوروبيين معتمدين عبر مناطق زمنية متعددة.",
+          image: "/images/portal-languages-seminar.jpg",
         },
         {
           num: "03",
           title: "هجين داخل الفرع",
           schedule: "مراكز إقليمية · القاهرة وأثينا",
           desc: "يجمع بين ورش المحادثة الحضورية في فروع EU.C.C.A والمحتوى الرقمي والمكتبة.",
+          image: "/images/branch-cairo-architecture.jpg",
         },
       ],
       certOverline: "التحقق والشهادات",
@@ -685,17 +697,17 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
       uniTitle: "جامعات أوروبية مضيفة",
       uniNote: "تغطي مقاعد التبادل مجالات العلوم الإنسانية واللغات والابتكار الرقمي والدراسات المتوسطية.",
       universities: [
-        { country: "بلجيكا", name: "KU Leuven", focus: "الثقافة والتراث والعلوم الإنسانية", seats: "ماجستير / بحث" },
-        { country: "فرنسا", name: "Sorbonne Nouvelle", focus: "اللغات الأوروبية والدبلوماسية", seats: "تبادل / ماجستير" },
-        { country: "ألمانيا", name: "Freie Universität Berlin", focus: "الإنسانيات الرقمية وأخلاقيات AI", seats: "دكتوراه / ما بعد الدكتوراه" },
-        { country: "إيطاليا", name: "University of Bologna", focus: "الدراسات المتوسطية والفنون", seats: "بكالوريوس / ماجستير" },
+        { country: "بلجيكا", name: "KU Leuven", focus: "الثقافة والتراث والعلوم الإنسانية", seats: "ماجستير / بحث", image: "/images/portal-academic-courtyard.jpg" },
+        { country: "فرنسا", name: "Sorbonne Nouvelle", focus: "اللغات الأوروبية والدبلوماسية", seats: "تبادل / ماجستير", image: "/images/portal-culture-museum.jpg" },
+        { country: "ألمانيا", name: "Freie Universität Berlin", focus: "الإنسانيات الرقمية وأخلاقيات AI", seats: "دكتوراه / ما بعد الدكتوراه", image: "/images/portal-science-lab.jpg" },
+        { country: "إيطاليا", name: "University of Bologna", focus: "الدراسات المتوسطية والفنون", seats: "بكالوريوس / ماجستير", image: "/images/portal-tourism-mediterranean.jpg" },
       ],
       tracksOverline: "مسارات التبادل",
       tracksTitle: "ثلاثة مسارات منظمة للحراك الأكاديمي",
       tracks: [
-        { num: "01", duration: "2–8 أسابيع", title: "المدارس الصيفية والبرامج القصيرة", desc: "برامج موضوعية مكثفة تجمع بين ورش اللغات والندوات المتحفية وحوارات السياسات الأوروبية." },
-        { num: "02", duration: "فصل–سنة دراسية", title: "التبادل الجامعي الفصلي والسنوي", desc: "دراسة معتمدة الساعات وفق نظام ECTS الأوروبي لطلاب البكالوريوس والماجستير." },
-        { num: "03", duration: "6–24 شهراً", title: "زمالات الدكتوراه وأعضاء هيئة التدريس", desc: "إشراف بحثي مشترك وإتاحة المختبرات وإقامات بحثية في الأرشيفات الأوروبية." },
+        { num: "01", duration: "2–8 أسابيع", title: "المدارس الصيفية والبرامج القصيرة", desc: "برامج موضوعية مكثفة تجمع بين ورش اللغات والندوات المتحفية وحوارات السياسات الأوروبية.", image: "/images/portal-tourism-mediterranean.jpg" },
+        { num: "02", duration: "فصل–سنة دراسية", title: "التبادل الجامعي الفصلي والسنوي", desc: "دراسة معتمدة الساعات وفق نظام ECTS الأوروبي لطلاب البكالوريوس والماجستير.", image: "/images/portal-academic-courtyard.jpg" },
+        { num: "03", duration: "6–24 شهراً", title: "زمالات الدكتوراه وأعضاء هيئة التدريس", desc: "إشراف بحثي مشترك وإتاحة المختبرات وإقامات بحثية في الأرشيفات الأوروبية.", image: "/images/portal-science-lab.jpg" },
       ],
       recogOverline: "الاعتماد والإجراءات",
       recogTitle: "معادلة الشهادات (ECTS) وخطوات التقديم الأربع",

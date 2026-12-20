@@ -23,6 +23,7 @@ export interface PortalItem {
   audienceLabel: string;
   href?: string;
   ctaLabel: string;
+  image: string;
 }
 
 export interface CourseItem {
@@ -39,6 +40,7 @@ export interface CourseItem {
   duration: string;
   intake: string;
   featured?: boolean;
+  image: string;
 }
 
 export interface ScholarshipItem {
@@ -54,6 +56,7 @@ export interface ScholarshipItem {
   benefitSummary: string;
   deadline: string;
   featured?: boolean;
+  image: string;
 }
 
 export interface BranchItem {
@@ -70,6 +73,7 @@ export interface BranchItem {
   mapX: number; // percentage 0..100 on schematic world map
   mapY: number; // percentage 0..100
   href?: string;
+  image: string;
 }
 
 export interface NewsItem {
@@ -174,12 +178,12 @@ export interface SiteDictionary {
     }[];
     networkOverline: string;
     networkTitle: string;
-    networkRegions: { title: string; desc: string }[];
+    networkRegions: { title: string; desc: string; image: string }[];
     networkCta: string;
     engageOverline: string;
     engageTitle: string;
     engageLink: string;
-    engagePathways: { step: string; tag: string; title: string; desc: string; href: string }[];
+    engagePathways: { step: string; tag: string; title: string; desc: string; href: string; image: string }[];
     partnersCtaOverline: string;
     partnersCtaTitle: string;
     partnersCtaButton: string;

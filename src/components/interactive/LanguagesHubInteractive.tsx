@@ -7,6 +7,7 @@ import { EU_24_LANGUAGES } from "@/data/languages";
 import type { SiteDictionary } from "@/data/types";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
+import { assetPath } from "@/lib/assetPath";
 
 interface LanguagesHubInteractiveProps {
   dict: SiteDictionary;
@@ -286,72 +287,82 @@ export function LanguagesHubInteractive({ dict }: LanguagesHubInteractiveProps) 
               return (
                 <article
                   key={course.id}
-                  className={`bg-paper border p-6 flex flex-col justify-between gap-5 ${
+                  className={`group bg-paper border overflow-hidden flex flex-col ${
                     course.featured ? "border-flag-blue" : "border-grey-30"
                   }`}
                 >
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between gap-2">
-                      <Badge variant="cefr">{course.level}</Badge>
-                      <Badge variant={course.featured ? "active" : "planned"}>
-                        {course.modeLabel}
-                      </Badge>
-                    </div>
-                    <p className="font-label text-brand-grey">
-                      {course.languageName} · {course.branchLabel}
-                    </p>
-                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
-                      {course.title}
-                    </h3>
-                    <div className="space-y-1.5 pt-2 border-t border-grey-20 font-ui text-xs text-ink">
-                      <p className="flex items-center gap-2">
-                        <BookOpen className="w-3.5 h-3.5 text-flag-blue shrink-0" />
-                        <span>{course.duration}</span>
-                      </p>
-                      <p className="flex items-center gap-2">
-                        <Calendar className="w-3.5 h-3.5 text-flag-blue shrink-0" />
-                        <span>
-                          {isAr ? `الدفعة القادمة: ${course.intake}` : `Next intake: ${course.intake}`}
-                        </span>
-                      </p>
-                    </div>
+                  <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                    <img
+                      src={assetPath(course.image)}
+                      alt={course.title}
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    />
                   </div>
 
-                  <div className="space-y-3">
-                    {course.slug ? (
-                      <Button variant="primary" href={course.slug} className="w-full">
-                        <span>{isAr ? "تفاصيل الدورة والتسجيل" : "View Course Details"}</span>
-                        <ArrowIcon className="w-4 h-4" />
-                      </Button>
-                    ) : (
-                      <>
-                        <Button
-                          variant="secondary"
-                          className="w-full"
-                          onClick={() => setPreviewNoticeId(showNotice ? null : course.id)}
-                        >
-                          {isAr ? "معاينة هيكل الدورة" : "Preview Course Structure"}
+                  <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between gap-5">
+                    <div className="space-y-3">
+                      <div className="flex items-center justify-between gap-2">
+                        <Badge variant="cefr">{course.level}</Badge>
+                        <Badge variant={course.featured ? "active" : "planned"}>
+                          {course.modeLabel}
+                        </Badge>
+                      </div>
+                      <p className="font-label text-brand-grey">
+                        {course.languageName} · {course.branchLabel}
+                      </p>
+                      <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
+                        {course.title}
+                      </h3>
+                      <div className="space-y-1.5 pt-2 border-t border-grey-20 font-ui text-xs text-ink">
+                        <p className="flex items-center gap-2">
+                          <BookOpen className="w-3.5 h-3.5 text-flag-blue shrink-0" />
+                          <span>{course.duration}</span>
+                        </p>
+                        <p className="flex items-center gap-2">
+                          <Calendar className="w-3.5 h-3.5 text-flag-blue shrink-0" />
+                          <span>
+                            {isAr ? `الدفعة القادمة: ${course.intake}` : `Next intake: ${course.intake}`}
+                          </span>
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="space-y-3">
+                      {course.slug ? (
+                        <Button variant="primary" href={course.slug} className="w-full">
+                          <span>{isAr ? "تفاصيل الدورة والتسجيل" : "View Course Details"}</span>
+                          <ArrowIcon className="w-4 h-4" />
                         </Button>
-                        {showNotice && (
-                          <div className="p-3 bg-grey-10 border border-grey-30 space-y-2 text-xs font-ui text-ink">
-                            <p>
-                              {isAr
-                                ? "اطلع على المنهج الكامل وجدول الدفعات في صفحة دورة الفرنسية A1 المعتمدة."
-                                : "Explore the full syllabus structure and enrollment guide in our flagship French A1 course."}
-                            </p>
-                            <Link
-                              href={`/${dict.locale}/portals/languages/courses/french-a1/`}
-                              className="inline-flex items-center gap-1 font-bold text-flag-blue hover:underline"
-                            >
-                              <span>
-                                {isAr ? "افتح صفحة الفرنسية A1" : "Open French A1 Course"}
-                              </span>
-                              <ArrowIcon className="w-3.5 h-3.5" />
-                            </Link>
-                          </div>
-                        )}
-                      </>
-                    )}
+                      ) : (
+                        <>
+                          <Button
+                            variant="secondary"
+                            className="w-full"
+                            onClick={() => setPreviewNoticeId(showNotice ? null : course.id)}
+                          >
+                            {isAr ? "معاينة هيكل الدورة" : "Preview Course Structure"}
+                          </Button>
+                          {showNotice && (
+                            <div className="p-3 bg-grey-10 border border-grey-30 space-y-2 text-xs font-ui text-ink">
+                              <p>
+                                {isAr
+                                  ? "اطلع على المنهج الكامل وجدول الدفعات في صفحة دورة الفرنسية A1 المعتمدة."
+                                  : "Explore the full syllabus structure and enrollment guide in our flagship French A1 course."}
+                              </p>
+                              <Link
+                                href={`/${dict.locale}/portals/languages/courses/french-a1/`}
+                                className="inline-flex items-center gap-1 font-bold text-flag-blue hover:underline"
+                              >
+                                <span>
+                                  {isAr ? "افتح صفحة الفرنسية A1" : "Open French A1 Course"}
+                                </span>
+                                <ArrowIcon className="w-3.5 h-3.5" />
+                              </Link>
+                            </div>
+                          )}
+                        </>
+                      )}
+                    </div>
                   </div>
                 </article>
               );

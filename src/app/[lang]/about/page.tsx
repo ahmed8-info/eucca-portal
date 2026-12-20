@@ -118,20 +118,29 @@ export default async function AboutPage({
             {content.archTiers.map((t, idx) => (
               <div
                 key={t.tier}
-                className={`bg-paper border p-6 sm:p-7 space-y-4 ${
+                className={`group bg-paper border overflow-hidden flex flex-col ${
                   idx === 0
                     ? "border-flag-blue border-t-[3px] border-t-brand-gold"
                     : "border-grey-30 border-t-[3px] border-t-flag-blue"
                 }`}
               >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-label text-brand-grey">{t.tier}</span>
-                  <Badge variant={idx === 0 ? "cefr" : idx === 1 ? "active" : "planned"}>
-                    {t.count}
-                  </Badge>
+                <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(t.image)}
+                    alt={t.title}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
                 </div>
-                <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{t.title}</h3>
-                <p className="font-body text-sm text-ink">{t.desc}</p>
+                <div className="p-6 space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-label text-brand-grey">{t.tier}</span>
+                    <Badge variant={idx === 0 ? "cefr" : idx === 1 ? "active" : "planned"}>
+                      {t.count}
+                    </Badge>
+                  </div>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{t.title}</h3>
+                  <p className="font-body text-sm text-ink">{t.desc}</p>
+                </div>
               </div>
             ))}
           </div>

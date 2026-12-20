@@ -154,14 +154,17 @@ export const ar: SiteDictionary = {
       {
         title: "أوروبا · المقر ومكاتب التنسيق",
         desc: "المقر الرئيسي في بروكسل أو أمستردام + 8 مكاتب تنسيق (باريس، برلين، روما، مدريد، فيينا، ستوكهولم، وارسو، أثينا).",
+        image: "/images/hero-europe-architecture.jpg",
       },
       {
         title: "مراكز الشرق الأوسط وشمال أفريقيا",
         desc: "10 مراكز إقليمية تشمل القاهرة، الرياض، دبي، عمّان، الدوحة، الكويت، الرباط، تونس، بيروت، وبغداد.",
+        image: "/images/branch-cairo-architecture.jpg",
       },
       {
         title: "أفريقيا وآسيا والأمريكتان",
         desc: "مراكز دولية متنامية عبر أفريقيا وآسيا والأمريكتين (نيروبي، جوهانسبرغ، لاغوس، نيودلهي، جاكرتا، طوكيو، ساو باولو، مكسيكو سيتي).",
+        image: "/images/region-global-modern.jpg",
       },
     ],
     networkCta: "استكشف شبكة الفروع",
@@ -175,6 +178,7 @@ export const ar: SiteDictionary = {
         title: "تعلّم لغة أوروبية",
         desc: "تصفح دورات CEFR من A1 إلى C2 وأجرِ اختبار تحديد المستوى واحصل على شهادة معتمدة.",
         href: "/ar/portals/languages/",
+        image: "/images/portal-languages-seminar.jpg",
       },
       {
         step: "02",
@@ -182,6 +186,7 @@ export const ar: SiteDictionary = {
         title: "قدّم على المنح الدراسية",
         desc: "اكتشف الزمالات الممولة كلياً وجزئياً ومسارات التبادل الجامعي وإرشادات معادلة ECTS.",
         href: "/ar/portals/academic-mobility/",
+        image: "/images/portal-academic-courtyard.jpg",
       },
       {
         step: "03",
@@ -189,6 +194,7 @@ export const ar: SiteDictionary = {
         title: "زر مركزاً إقليمياً",
         desc: "تواصل مع فرع القاهرة ومكاتبنا الأوروبية لورش العمل والفعاليات والإرشاد القنصلي.",
         href: "/ar/branches/",
+        image: "/images/branch-cairo-architecture.jpg",
       },
       {
         step: "04",
@@ -196,6 +202,7 @@ export const ar: SiteDictionary = {
         title: "الشراكات المؤسسية",
         desc: "شارك في تصميم البرامج التدريبية والأبحاث المشتركة والمنتديات الثقافية معنا.",
         href: "/ar/partnerships/",
+        image: "/images/news-cultural-summit.jpg",
       },
     ],
     partnersCtaOverline: "الشراكات والتعاون المؤسسي",
@@ -227,6 +234,7 @@ export const ar: SiteDictionary = {
       audienceLabel: "طلاب · مهنيون · متعلمون مدى الحياة",
       href: "/ar/portals/languages/",
       ctaLabel: "استكشف بوابة اللغات",
+      image: "/images/portal-languages-seminar.jpg",
     },
     {
       id: "science",
@@ -240,6 +248,7 @@ export const ar: SiteDictionary = {
       audiences: ["researchers", "institutions"],
       audienceLabel: "باحثون · جامعات · مؤسسات",
       ctaLabel: "يُفتح قريباً",
+      image: "/images/portal-science-lab.jpg",
     },
     {
       id: "tech-ai",
@@ -253,6 +262,7 @@ export const ar: SiteDictionary = {
       audiences: ["professionals", "researchers", "entrepreneurs"],
       audienceLabel: "مهنيون · باحثون · رواد أعمال",
       ctaLabel: "يُفتح قريباً",
+      image: "/images/portal-tech-innovation.jpg",
     },
     {
       id: "culture",
@@ -266,6 +276,7 @@ export const ar: SiteDictionary = {
       audiences: ["creatives"],
       audienceLabel: "مبدعون · فاعلون ثقافيون · جمهور عام",
       ctaLabel: "يُفتح قريباً",
+      image: "/images/portal-culture-museum.jpg",
     },
     {
       id: "academic-mobility",
@@ -280,6 +291,7 @@ export const ar: SiteDictionary = {
       audienceLabel: "طلاب · أكاديميون · جامعات",
       href: "/ar/portals/academic-mobility/",
       ctaLabel: "استكشف التعليم والمنح",
+      image: "/images/portal-academic-courtyard.jpg",
     },
     {
       id: "tourism",
@@ -293,6 +305,7 @@ export const ar: SiteDictionary = {
       audiences: ["creatives"],
       audienceLabel: "سياح · مواطنون · شركاء ثقافيون",
       ctaLabel: "يُفتح قريباً",
+      image: "/images/portal-tourism-mediterranean.jpg",
     },
     {
       id: "conferences",
@@ -306,6 +319,7 @@ export const ar: SiteDictionary = {
       audiences: ["institutions", "researchers", "entrepreneurs"],
       audienceLabel: "مؤسسات · باحثون · رواد أعمال",
       ctaLabel: "يُفتح قريباً",
+      image: "/images/news-cultural-summit.jpg",
     },
     {
       id: "branches",
@@ -320,6 +334,7 @@ export const ar: SiteDictionary = {
       audienceLabel: "جميع الفئات · الشركاء الإقليميون",
       href: "/ar/branches/",
       ctaLabel: "استكشف الفروع العالمية",
+      image: "/images/branch-cairo-architecture.jpg",
     },
     {
       id: "consular",
@@ -333,6 +348,7 @@ export const ar: SiteDictionary = {
       audiences: ["students", "researchers", "professionals"],
       audienceLabel: "طلاب · باحثون · وفود رسمية",
       ctaLabel: "يُفتح قريباً",
+      image: "/images/portal-consular-chancery.jpg",
     },
     {
       id: "media-partnerships",
@@ -347,6 +363,7 @@ export const ar: SiteDictionary = {
       audienceLabel: "مؤسسات · جهات مانحة · إعلام",
       href: "/ar/partnerships/",
       ctaLabel: "عرض الشراكات والأخبار",
+      image: "/images/hero-europe-architecture.jpg",
     },
   ],
   courses: [
@@ -364,6 +381,7 @@ export const ar: SiteDictionary = {
       duration: "12 أسبوعاً · 48 ساعة",
       intake: "15 فبراير 2027",
       featured: true,
+      image: "/images/portal-languages-seminar.jpg",
     },
     {
       id: "de-b1",
@@ -377,6 +395,7 @@ export const ar: SiteDictionary = {
       title: "التواصل المكثف باللغة الألمانية B1",
       duration: "10 أسابيع · 40 ساعة",
       intake: "01 مارس 2027",
+      image: "/images/portal-science-lab.jpg",
     },
     {
       id: "es-a2",
@@ -390,6 +409,7 @@ export const ar: SiteDictionary = {
       title: "التواصل الثقافي باللغة الإسبانية A2",
       duration: "8 أسابيع · 32 ساعة",
       intake: "تسجيل مستمر",
+      image: "/images/portal-tourism-mediterranean.jpg",
     },
     {
       id: "it-b2",
@@ -403,6 +423,7 @@ export const ar: SiteDictionary = {
       title: "اللغة الإيطالية للبحث الأكاديمي B2",
       duration: "12 أسبوعاً · 48 ساعة",
       intake: "22 مارس 2027",
+      image: "/images/portal-academic-courtyard.jpg",
     },
     {
       id: "nl-a1",
@@ -416,6 +437,7 @@ export const ar: SiteDictionary = {
       title: "الأساسيات العملية للغة الهولندية A1",
       duration: "10 أسابيع · 36 ساعة",
       intake: "05 أبريل 2027",
+      image: "/images/portal-consular-chancery.jpg",
     },
     {
       id: "el-a2",
@@ -429,6 +451,7 @@ export const ar: SiteDictionary = {
       title: "اليونانية الحديثة والتراث الثقافي A2",
       duration: "10 أسابيع · 40 ساعة",
       intake: "12 أبريل 2027",
+      image: "/images/portal-culture-museum.jpg",
     },
     {
       id: "fr-a2",
@@ -442,6 +465,7 @@ export const ar: SiteDictionary = {
       title: "اللغة الفرنسية الابتدائية — المستوى A2",
       duration: "12 أسبوعاً · 48 ساعة",
       intake: "04 مايو 2027",
+      image: "/images/branch-cairo-architecture.jpg",
     },
     {
       id: "pt-a1",
@@ -455,6 +479,7 @@ export const ar: SiteDictionary = {
       title: "أساسيات البرتغالية الأوروبية A1",
       duration: "10 أسابيع · 40 ساعة",
       intake: "18 مايو 2027",
+      image: "/images/region-global-modern.jpg",
     },
   ],
   scholarships: [
@@ -471,6 +496,7 @@ export const ar: SiteDictionary = {
       benefitSummary: "الرسوم + 1,250€ شهرياً + السفر والتأمين",
       deadline: "30 يونيو 2027",
       featured: true,
+      image: "/images/portal-academic-courtyard.jpg",
     },
     {
       id: "med-mobility",
@@ -483,6 +509,7 @@ export const ar: SiteDictionary = {
       hostSummary: "ائتلاف الجامعات الشريكة",
       benefitSummary: "إعفاء كامل من الرسوم + بدل انتقال",
       deadline: "15 مايو 2027",
+      image: "/images/portal-tourism-mediterranean.jpg",
     },
     {
       id: "dh-doctoral",
@@ -495,6 +522,7 @@ export const ar: SiteDictionary = {
       hostSummary: "شبكة البحث الأوروبية",
       benefitSummary: "1,600€ شهرياً + إتاحة المختبرات",
       deadline: "31 يوليو 2027",
+      image: "/images/portal-science-lab.jpg",
     },
     {
       id: "curatorship",
@@ -507,36 +535,37 @@ export const ar: SiteDictionary = {
       hostSummary: "بيوت الثقافة في فيينا ووارسو",
       benefitSummary: "منحة إقامة 6 أشهر + سكن",
       deadline: "20 أغسطس 2027",
+      image: "/images/portal-culture-museum.jpg",
     },
   ],
   branches: [
-    { id: "hq-brussels", name: "المقر الرئيسي لـ EU.C.C.A", city: "بروكسل / أمستردام", country: "بلجيكا / هولندا", region: "europe", status: "hq", statusLabel: "المقر الرئيسي", slugUrl: "eucca.eu", summary: "الحوكمة المركزية وإدارة المنصة الرقمية والعلاقات المؤسسية الأوروبية.", languages: "EN · FR · NL · DE", mapX: 49, mapY: 28 },
-    { id: "paris", name: "فرع باريس", city: "باريس", country: "فرنسا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/paris", summary: "الدبلوماسية الثقافية والتنسيق الأكاديمي الفرانكوفوني.", languages: "FR · EN", mapX: 47, mapY: 32 },
-    { id: "berlin", name: "فرع برلين", city: "برلين", country: "ألمانيا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/berlin", summary: "ائتلافات البحث العلمي والتعليم العالي والابتكار.", languages: "DE · EN", mapX: 52, mapY: 27 },
-    { id: "rome", name: "فرع روما", city: "روما", country: "إيطاليا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/rome", summary: "التراث المتوسطي والتبادل الفني وشراكات الجامعات.", languages: "IT · EN", mapX: 52, mapY: 36 },
-    { id: "madrid", name: "فرع مدريد", city: "مدريد", country: "إسبانيا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/madrid", summary: "مكتب الربط بين إيبيريا وشمال أفريقيا والأمريكتين.", languages: "ES · EN", mapX: 45, mapY: 37 },
-    { id: "vienna", name: "فرع فيينا", city: "فيينا", country: "النمسا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/vienna", summary: "حوارات السياسات الأوروبية والمنتديات الثقافية.", languages: "DE · EN", mapX: 54, mapY: 31 },
-    { id: "stockholm", name: "فرع ستوكهولم", city: "ستوكهولم", country: "السويد", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/stockholm", summary: "الاستدامة وأخلاقيات الذكاء الاصطناعي والتعليم.", languages: "SV · EN", mapX: 54, mapY: 20 },
-    { id: "warsaw", name: "فرع وارسو", city: "وارسو", country: "بولندا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/warsaw", summary: "الحراك الأكاديمي ومشاريع الترجمة في شرق أوروبا.", languages: "PL · EN", mapX: 56, mapY: 28 },
-    { id: "athens", name: "فرع أثينا", city: "أثينا", country: "اليونان", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/athens", summary: "التراث الكلاسيكي والحوار المتوسطي.", languages: "EL · EN", mapX: 57, mapY: 39 },
-    { id: "cairo", name: "فرع القاهرة", city: "القاهرة", country: "مصر", region: "mena", status: "flagship", statusLabel: "مركز إقليمي رئيسي", slugUrl: "eucca.eu/cairo", summary: "المركز الإقليمي النموذجي في الشرق الأوسط وشمال أفريقيا لدورات CEFR وإرشادات المنح والفعاليات والتنسيق القنصلي.", languages: "AR · EN · FR · DE", mapX: 58, mapY: 47, href: "/ar/cairo/" },
-    { id: "riyadh", name: "فرع الرياض", city: "الرياض", country: "السعودية", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/riyadh", summary: "مركز الشراكات الإقليمية والحراك الأكاديمي.", languages: "AR · EN", mapX: 63, mapY: 50 },
-    { id: "dubai", name: "فرع دبي", city: "دبي", country: "الإمارات", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/dubai", summary: "مركز الابتكار والبرامج التنفيذية والمنتديات.", languages: "AR · EN", mapX: 66, mapY: 50 },
-    { id: "amman", name: "فرع عمّان", city: "عمّان", country: "الأردن", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/amman", summary: "مركز التعليم العالي واللغات في المشرق.", languages: "AR · EN", mapX: 60, mapY: 46 },
-    { id: "doha", name: "فرع الدوحة", city: "الدوحة", country: "قطر", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/doha", summary: "مركز التبادل الثقافي والندوات البحثية.", languages: "AR · EN", mapX: 64, mapY: 49 },
-    { id: "rabat", name: "فرع الرباط", city: "الرباط", country: "المغرب", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/rabat", summary: "الدبلوماسية الثقافية وبرامج تعدد اللغات بالمغرب العربي.", languages: "AR · FR · EN", mapX: 45, mapY: 45 },
-    { id: "tunis", name: "فرع تونس", city: "تونس", country: "تونس", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/tunis", summary: "حراك الشباب المتوسطي ومراكز اللغات.", languages: "AR · FR · EN", mapX: 50, mapY: 43 },
-    { id: "kuwait", name: "فرع الكويت", city: "مدينة الكويت", country: "الكويت", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/kuwait", summary: "مكتب التعاون الأكاديمي والثقافي بالخليج.", languages: "AR · EN", mapX: 63, mapY: 47 },
-    { id: "beirut", name: "فرع بيروت", city: "بيروت", country: "لبنان", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/beirut", summary: "التراث والفنون والترجمة الأدبية.", languages: "AR · FR · EN", mapX: 59, mapY: 44 },
-    { id: "baghdad", name: "فرع بغداد", city: "بغداد", country: "العراق", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/baghdad", summary: "حفظ التراث والآثار والعلاقات الأكاديمية.", languages: "AR · EN", mapX: 62, mapY: 45 },
-    { id: "nairobi", name: "فرع نيروبي", city: "نيروبي", country: "كينيا", region: "africa", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/nairobi", summary: "مركز شرق أفريقيا للبحث والاستدامة والمنح.", languages: "EN · SW", mapX: 59, mapY: 64 },
-    { id: "johannesburg", name: "فرع جوهانسبرغ", city: "جوهانسبرغ", country: "جنوب أفريقيا", region: "africa", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/johannesburg", summary: "الشراكات الثقافية والأكاديمية في جنوب أفريقيا.", languages: "EN", mapX: 56, mapY: 79 },
-    { id: "lagos", name: "فرع لاغوس", city: "لاغوس", country: "نيجيريا", region: "africa", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/lagos", summary: "الابتكار الرقمي والتعليم في غرب أفريقيا.", languages: "EN · FR", mapX: 49, mapY: 61 },
-    { id: "new-delhi", name: "فرع نيودلهي", city: "نيودلهي", country: "الهند", region: "asia", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/new-delhi", summary: "الحراك الأكاديمي والتعاون العلمي في جنوب آسيا.", languages: "EN · HI", mapX: 72, mapY: 48 },
-    { id: "jakarta", name: "فرع جاكرتا", city: "جاكرتا", country: "إندونيسيا", region: "asia", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/jakarta", summary: "التبادل الثقافي واللغات في جنوب شرق آسيا.", languages: "ID · EN", mapX: 80, mapY: 68 },
-    { id: "tokyo", name: "فرع طوكيو", city: "طوكيو", country: "اليابان", region: "asia", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/tokyo", summary: "التكنولوجيا والتصميم والدبلوماسية البحثية.", languages: "JA · EN", mapX: 87, mapY: 39 },
-    { id: "sao-paulo", name: "فرع ساو باولو", city: "ساو باولو", country: "البرازيل", region: "americas", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/sao-paulo", summary: "الفنون واللغات وشبكة الجامعات في أمريكا الجنوبية.", languages: "PT · EN", mapX: 33, mapY: 75 },
-    { id: "mexico-city", name: "فرع مكسيكو سيتي", city: "مكسيكو سيتي", country: "المكسيك", region: "americas", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/mexico-city", summary: "مركز الدبلوماسية الثقافية لأمريكا الوسطى والشمالية.", languages: "ES · EN", mapX: 20, mapY: 50 },
+    { id: "hq-brussels", name: "المقر الرئيسي لـ EU.C.C.A", city: "بروكسل / أمستردام", country: "بلجيكا / هولندا", region: "europe", status: "hq", statusLabel: "المقر الرئيسي", slugUrl: "eucca.eu", summary: "الحوكمة المركزية وإدارة المنصة الرقمية والعلاقات المؤسسية الأوروبية.", languages: "EN · FR · NL · DE", mapX: 49, mapY: 28, image: "/images/hero-europe-architecture.jpg" },
+    { id: "paris", name: "فرع باريس", city: "باريس", country: "فرنسا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/paris", summary: "الدبلوماسية الثقافية والتنسيق الأكاديمي الفرانكوفوني.", languages: "FR · EN", mapX: 47, mapY: 32, image: "/images/portal-culture-museum.jpg" },
+    { id: "berlin", name: "فرع برلين", city: "برلين", country: "ألمانيا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/berlin", summary: "ائتلافات البحث العلمي والتعليم العالي والابتكار.", languages: "DE · EN", mapX: 52, mapY: 27, image: "/images/portal-science-lab.jpg" },
+    { id: "rome", name: "فرع روما", city: "روما", country: "إيطاليا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/rome", summary: "التراث المتوسطي والتبادل الفني وشراكات الجامعات.", languages: "IT · EN", mapX: 52, mapY: 36, image: "/images/portal-tourism-mediterranean.jpg" },
+    { id: "madrid", name: "فرع مدريد", city: "مدريد", country: "إسبانيا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/madrid", summary: "مكتب الربط بين إيبيريا وشمال أفريقيا والأمريكتين.", languages: "ES · EN", mapX: 45, mapY: 37, image: "/images/portal-tourism-mediterranean.jpg" },
+    { id: "vienna", name: "فرع فيينا", city: "فيينا", country: "النمسا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/vienna", summary: "حوارات السياسات الأوروبية والمنتديات الثقافية.", languages: "DE · EN", mapX: 54, mapY: 31, image: "/images/portal-consular-chancery.jpg" },
+    { id: "stockholm", name: "فرع ستوكهولم", city: "ستوكهولم", country: "السويد", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/stockholm", summary: "الاستدامة وأخلاقيات الذكاء الاصطناعي والتعليم.", languages: "SV · EN", mapX: 54, mapY: 20, image: "/images/portal-tech-innovation.jpg" },
+    { id: "warsaw", name: "فرع وارسو", city: "وارسو", country: "بولندا", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/warsaw", summary: "الحراك الأكاديمي ومشاريع الترجمة في شرق أوروبا.", languages: "PL · EN", mapX: 56, mapY: 28, image: "/images/portal-consular-chancery.jpg" },
+    { id: "athens", name: "فرع أثينا", city: "أثينا", country: "اليونان", region: "europe", status: "office", statusLabel: "مكتب أوروبي", slugUrl: "eucca.eu/athens", summary: "التراث الكلاسيكي والحوار المتوسطي.", languages: "EL · EN", mapX: 57, mapY: 39, image: "/images/portal-tourism-mediterranean.jpg" },
+    { id: "cairo", name: "فرع القاهرة", city: "القاهرة", country: "مصر", region: "mena", status: "flagship", statusLabel: "مركز إقليمي رئيسي", slugUrl: "eucca.eu/cairo", summary: "المركز الإقليمي النموذجي في الشرق الأوسط وشمال أفريقيا لدورات CEFR وإرشادات المنح والفعاليات والتنسيق القنصلي.", languages: "AR · EN · FR · DE", mapX: 58, mapY: 47, href: "/ar/cairo/", image: "/images/branch-cairo-architecture.jpg" },
+    { id: "riyadh", name: "فرع الرياض", city: "الرياض", country: "السعودية", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/riyadh", summary: "مركز الشراكات الإقليمية والحراك الأكاديمي.", languages: "AR · EN", mapX: 63, mapY: 50, image: "/images/branch-cairo-architecture.jpg" },
+    { id: "dubai", name: "فرع دبي", city: "دبي", country: "الإمارات", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/dubai", summary: "مركز الابتكار والبرامج التنفيذية والمنتديات.", languages: "AR · EN", mapX: 66, mapY: 50, image: "/images/portal-tech-innovation.jpg" },
+    { id: "amman", name: "فرع عمّان", city: "عمّان", country: "الأردن", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/amman", summary: "مركز التعليم العالي واللغات في المشرق.", languages: "AR · EN", mapX: 60, mapY: 46, image: "/images/branch-cairo-architecture.jpg" },
+    { id: "doha", name: "فرع الدوحة", city: "الدوحة", country: "قطر", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/doha", summary: "مركز التبادل الثقافي والندوات البحثية.", languages: "AR · EN", mapX: 64, mapY: 49, image: "/images/region-global-modern.jpg" },
+    { id: "rabat", name: "فرع الرباط", city: "الرباط", country: "المغرب", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/rabat", summary: "الدبلوماسية الثقافية وبرامج تعدد اللغات بالمغرب العربي.", languages: "AR · FR · EN", mapX: 45, mapY: 45, image: "/images/branch-cairo-architecture.jpg" },
+    { id: "tunis", name: "فرع تونس", city: "تونس", country: "تونس", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/tunis", summary: "حراك الشباب المتوسطي ومراكز اللغات.", languages: "AR · FR · EN", mapX: 50, mapY: 43, image: "/images/portal-tourism-mediterranean.jpg" },
+    { id: "kuwait", name: "فرع الكويت", city: "مدينة الكويت", country: "الكويت", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/kuwait", summary: "مكتب التعاون الأكاديمي والثقافي بالخليج.", languages: "AR · EN", mapX: 63, mapY: 47, image: "/images/region-global-modern.jpg" },
+    { id: "beirut", name: "فرع بيروت", city: "بيروت", country: "لبنان", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/beirut", summary: "التراث والفنون والترجمة الأدبية.", languages: "AR · FR · EN", mapX: 59, mapY: 44, image: "/images/portal-culture-museum.jpg" },
+    { id: "baghdad", name: "فرع بغداد", city: "بغداد", country: "العراق", region: "mena", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/baghdad", summary: "حفظ التراث والآثار والعلاقات الأكاديمية.", languages: "AR · EN", mapX: 62, mapY: 45, image: "/images/about-archive-library.jpg" },
+    { id: "nairobi", name: "فرع نيروبي", city: "نيروبي", country: "كينيا", region: "africa", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/nairobi", summary: "مركز شرق أفريقيا للبحث والاستدامة والمنح.", languages: "EN · SW", mapX: 59, mapY: 64, image: "/images/region-global-modern.jpg" },
+    { id: "johannesburg", name: "فرع جوهانسبرغ", city: "جوهانسبرغ", country: "جنوب أفريقيا", region: "africa", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/johannesburg", summary: "الشراكات الثقافية والأكاديمية في جنوب أفريقيا.", languages: "EN", mapX: 56, mapY: 79, image: "/images/region-global-modern.jpg" },
+    { id: "lagos", name: "فرع لاغوس", city: "لاغوس", country: "نيجيريا", region: "africa", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/lagos", summary: "الابتكار الرقمي والتعليم في غرب أفريقيا.", languages: "EN · FR", mapX: 49, mapY: 61, image: "/images/portal-tech-innovation.jpg" },
+    { id: "new-delhi", name: "فرع نيودلهي", city: "نيودلهي", country: "الهند", region: "asia", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/new-delhi", summary: "الحراك الأكاديمي والتعاون العلمي في جنوب آسيا.", languages: "EN · HI", mapX: 72, mapY: 48, image: "/images/portal-science-lab.jpg" },
+    { id: "jakarta", name: "فرع جاكرتا", city: "جاكرتا", country: "إندونيسيا", region: "asia", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/jakarta", summary: "التبادل الثقافي واللغات في جنوب شرق آسيا.", languages: "ID · EN", mapX: 80, mapY: 68, image: "/images/region-global-modern.jpg" },
+    { id: "tokyo", name: "فرع طوكيو", city: "طوكيو", country: "اليابان", region: "asia", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/tokyo", summary: "التكنولوجيا والتصميم والدبلوماسية البحثية.", languages: "JA · EN", mapX: 87, mapY: 39, image: "/images/portal-tech-innovation.jpg" },
+    { id: "sao-paulo", name: "فرع ساو باولو", city: "ساو باولو", country: "البرازيل", region: "americas", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/sao-paulo", summary: "الفنون واللغات وشبكة الجامعات في أمريكا الجنوبية.", languages: "PT · EN", mapX: 33, mapY: 75, image: "/images/region-global-modern.jpg" },
+    { id: "mexico-city", name: "فرع مكسيكو سيتي", city: "مكسيكو سيتي", country: "المكسيك", region: "americas", status: "planned", statusLabel: "مخطط", slugUrl: "eucca.eu/mexico-city", summary: "مركز الدبلوماسية الثقافية لأمريكا الوسطى والشمالية.", languages: "ES · EN", mapX: 20, mapY: 50, image: "/images/portal-culture-museum.jpg" },
   ],
   news: [
     {

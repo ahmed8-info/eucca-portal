@@ -109,18 +109,27 @@ export default async function PartnershipsPage({
             {content.models.map((m, idx) => (
               <div
                 key={m.num}
-                className={`bg-paper border p-6 sm:p-7 space-y-3 ${
+                className={`group bg-paper border overflow-hidden flex flex-col ${
                   idx === 0
                     ? "border-flag-blue border-t-[3px] border-t-brand-gold"
                     : "border-grey-30 border-t-[3px] border-t-flag-blue"
                 }`}
               >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-numeral">{m.num}</span>
-                  <span className="font-ui text-xs text-brand-grey">{m.format}</span>
+                <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(m.image)}
+                    alt={m.title}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
                 </div>
-                <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{m.title}</h3>
-                <p className="font-body text-sm text-ink">{m.desc}</p>
+                <div className="p-6 space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-numeral">{m.num}</span>
+                    <span className="font-ui text-xs text-brand-grey">{m.format}</span>
+                  </div>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{m.title}</h3>
+                  <p className="font-body text-sm text-ink">{m.desc}</p>
+                </div>
               </div>
             ))}
           </div>
@@ -164,7 +173,16 @@ export default async function PartnershipsPage({
       <section className="bg-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16">
           <div className="bg-wordmark-blue text-paper border-t-[3px] border-brand-gold p-8 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-8 space-y-3">
+            <div className="lg:col-span-2">
+              <div className="aspect-square w-28 sm:w-32 lg:w-full overflow-hidden border border-paper/20 bg-flag-blue">
+                <img
+                  src={assetPath("/images/about-archive-library.jpg")}
+                  alt={content.journalTitle}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+            <div className="lg:col-span-7 space-y-3">
               <div className="flex flex-wrap items-center gap-3">
                 <BookOpen className="w-5 h-5 text-paper/85" />
                 <span className="font-label text-paper/80">{content.journalOverline}</span>
@@ -173,7 +191,7 @@ export default async function PartnershipsPage({
               <h2 className="font-display text-3xl font-bold">{content.journalTitle}</h2>
               <p className="font-body text-paper/90 max-w-2xl">{content.journalBody}</p>
             </div>
-            <div className="lg:col-span-4 flex lg:justify-end">
+            <div className="lg:col-span-3 flex lg:justify-end">
               <Button variant="reversed" href={`/${locale}/news/sample-article/`}>
                 {content.journalCta}
               </Button>

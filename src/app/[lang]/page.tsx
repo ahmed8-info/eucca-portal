@@ -147,30 +147,41 @@ export default async function HomePage({
               const isActive = portal.status === "active";
               const cardInner = (
                 <>
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-numeral">{portal.num}</span>
-                      <Badge variant={portal.status}>
-                        {isActive ? dict.nav.activeBadge : dict.nav.comingSoonBadge}
-                      </Badge>
-                    </div>
-                    <h3 className="font-editorial text-lg font-bold text-wordmark-blue leading-snug">
-                      {portal.title}
-                    </h3>
-                    <p className="font-ui text-xs text-ink leading-relaxed">{portal.shortDesc}</p>
+                  <div className="aspect-[16/10] w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                    <img
+                      src={assetPath(portal.image)}
+                      alt={portal.title}
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    />
                   </div>
-                  <div className="pt-3 border-t border-grey-20 flex items-center justify-between font-ui text-xs font-bold text-flag-blue">
-                    {isActive ? (
-                      <>
-                        <span>{isAr ? "استكشف" : "Open"}</span>
-                        <ArrowIcon className="w-3.5 h-3.5" />
-                      </>
-                    ) : (
-                      <span className="text-brand-grey font-normal inline-flex items-center gap-1">
-                        <Clock className="w-3 h-3" />
-                        {isAr ? "قريباً" : "Opening soon"}
-                      </span>
-                    )}
+                  <div className="p-4 flex-1 flex flex-col justify-between gap-3">
+                    <div className="space-y-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-numeral">{portal.num}</span>
+                        <Badge variant={portal.status}>
+                          {isActive ? dict.nav.activeBadge : dict.nav.comingSoonBadge}
+                        </Badge>
+                      </div>
+                      <h3 className="font-editorial text-lg font-bold text-wordmark-blue leading-snug">
+                        {portal.title}
+                      </h3>
+                      <p className="font-ui text-xs text-ink leading-relaxed line-clamp-2">
+                        {portal.shortDesc}
+                      </p>
+                    </div>
+                    <div className="pt-2.5 border-t border-grey-20 flex items-center justify-between font-ui text-xs font-bold text-flag-blue">
+                      {isActive ? (
+                        <>
+                          <span>{isAr ? "استكشف" : "Open"}</span>
+                          <ArrowIcon className="w-3.5 h-3.5" />
+                        </>
+                      ) : (
+                        <span className="text-brand-grey font-normal inline-flex items-center gap-1">
+                          <Clock className="w-3 h-3" />
+                          {isAr ? "قريباً" : "Opening soon"}
+                        </span>
+                      )}
+                    </div>
                   </div>
                 </>
               );
@@ -180,7 +191,7 @@ export default async function HomePage({
                   <Link
                     key={portal.id}
                     href={portal.href}
-                    className="bg-paper border border-flag-blue p-5 flex flex-col justify-between gap-4 hover:bg-flag-blue-20/20 transition-colors"
+                    className="group bg-paper border border-flag-blue overflow-hidden flex flex-col hover:bg-flag-blue-20/20 transition-colors"
                   >
                     {cardInner}
                   </Link>
@@ -190,7 +201,7 @@ export default async function HomePage({
               return (
                 <div
                   key={portal.id}
-                  className="bg-paper border border-grey-30 p-5 flex flex-col justify-between gap-4"
+                  className="group bg-paper border border-grey-30 overflow-hidden flex flex-col"
                 >
                   {cardInner}
                 </div>
@@ -261,12 +272,24 @@ export default async function HomePage({
             {dict.home.networkRegions.map((reg, i) => {
               const Icon = i === 0 ? Building2 : i === 1 ? Globe2 : ShieldCheck;
               return (
-                <div key={reg.title} className="bg-paper border border-grey-30 p-6 space-y-3">
-                  <Icon className="w-5 h-5 text-flag-blue" />
-                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">
-                    {reg.title}
-                  </h3>
-                  <p className="font-body text-sm text-ink">{reg.desc}</p>
+                <div
+                  key={reg.title}
+                  className="group bg-paper border border-grey-30 overflow-hidden flex flex-col"
+                >
+                  <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                    <img
+                      src={assetPath(reg.image)}
+                      alt={reg.title}
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    />
+                  </div>
+                  <div className="p-6 space-y-3">
+                    <Icon className="w-5 h-5 text-flag-blue" />
+                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue">
+                      {reg.title}
+                    </h3>
+                    <p className="font-body text-sm text-ink">{reg.desc}</p>
+                  </div>
                 </div>
               );
             })}
@@ -313,25 +336,34 @@ export default async function HomePage({
               <Link
                 key={item.step}
                 href={item.href}
-                className={`bg-paper border p-6 flex flex-col justify-between gap-4 hover:bg-flag-blue-20/20 transition-colors ${
+                className={`group bg-paper border overflow-hidden flex flex-col hover:bg-flag-blue-20/20 transition-colors ${
                   idx === 0
                     ? "border-flag-blue border-t-[3px] border-t-brand-gold"
                     : "border-grey-30 border-t-[3px] border-t-flag-blue"
                 }`}
               >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-numeral">{item.step}</span>
-                    <span className="font-label text-brand-grey">{item.tag}</span>
-                  </div>
-                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">
-                    {item.title}
-                  </h3>
-                  <p className="font-body text-sm text-ink">{item.desc}</p>
+                <div className="aspect-[16/10] w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(item.image)}
+                    alt={item.title}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
                 </div>
-                <div className="pt-2 border-t border-grey-20 font-ui text-xs font-bold text-flag-blue inline-flex items-center gap-1.5">
-                  <span>{isAr ? "اكتشف المزيد" : "Explore"}</span>
-                  <ArrowIcon className="w-3.5 h-3.5" />
+                <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-numeral">{item.step}</span>
+                      <span className="font-label text-brand-grey">{item.tag}</span>
+                    </div>
+                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue">
+                      {item.title}
+                    </h3>
+                    <p className="font-body text-sm text-ink line-clamp-2">{item.desc}</p>
+                  </div>
+                  <div className="pt-2 border-t border-grey-20 font-ui text-xs font-bold text-flag-blue inline-flex items-center gap-1.5">
+                    <span>{isAr ? "اكتشف المزيد" : "Explore"}</span>
+                    <ArrowIcon className="w-3.5 h-3.5" />
+                  </div>
                 </div>
               </Link>
             ))}

@@ -123,24 +123,42 @@ export default async function SampleArticlePage({
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {related.map((item) => (
-              <article key={item.id} className="bg-paper border border-grey-30 p-6 space-y-3">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-label text-flag-blue font-bold">{item.category}</span>
-                  <span className="font-ui text-xs text-brand-grey">{item.date}</span>
+              <article
+                key={item.id}
+                className="group bg-paper border border-grey-30 overflow-hidden flex flex-col justify-between"
+              >
+                <div>
+                  {item.image && (
+                    <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                      <img
+                        src={assetPath(item.image)}
+                        alt={item.title}
+                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                      />
+                    </div>
+                  )}
+                  <div className="p-5 sm:p-6 space-y-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-label text-flag-blue font-bold">{item.category}</span>
+                      <span className="font-ui text-xs text-brand-grey">{item.date}</span>
+                    </div>
+                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
+                      <Link href={`/${locale}/news/`} className="hover:underline">
+                        {item.title}
+                      </Link>
+                    </h3>
+                    <p className="font-body text-sm text-ink line-clamp-2">{item.excerpt}</p>
+                  </div>
                 </div>
-                <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
-                  <Link href={`/${locale}/news/`} className="hover:underline">
-                    {item.title}
+                <div className="px-5 sm:px-6 pb-5 pt-2">
+                  <Link
+                    href={`/${locale}/news/`}
+                    className="font-ui text-xs font-bold text-flag-blue inline-flex items-center gap-1"
+                  >
+                    <span>{isAr ? "العودة للأخبار" : "View Newsroom"}</span>
+                    <ArrowIcon className="w-3.5 h-3.5" />
                   </Link>
-                </h3>
-                <p className="font-body text-sm text-ink">{item.excerpt}</p>
-                <Link
-                  href={`/${locale}/news/`}
-                  className="font-ui text-xs font-bold text-flag-blue inline-flex items-center gap-1 pt-2"
-                >
-                  <span>{isAr ? "العودة للأخبار" : "View Newsroom"}</span>
-                  <ArrowIcon className="w-3.5 h-3.5" />
-                </Link>
+                </div>
               </article>
             ))}
           </div>

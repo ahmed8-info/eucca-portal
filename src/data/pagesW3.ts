@@ -7,7 +7,7 @@ export interface BranchesPageContent {
   legend: { hq: string; office: string; flagship: string; planned: string };
   subsiteOverline: string;
   subsiteTitle: string;
-  subsites: { num: string; title: string; desc: string }[];
+  subsites: { num: string; title: string; desc: string; image: string }[];
 }
 
 export interface CairoPageContent {
@@ -29,7 +29,7 @@ export interface CairoPageContent {
   coursesTitle: string;
   eventsOverline: string;
   eventsTitle: string;
-  events: { date: string; category: string; title: string; location: string }[];
+  events: { date: string; category: string; title: string; location: string; image: string }[];
   consularOverline: string;
   consularTitle: string;
   consularServices: { num: string; title: string; desc: string }[];
@@ -50,7 +50,7 @@ export interface PartnershipsPageContent {
   partnerTypes: { num: string; title: string; desc: string }[];
   modelsOverline: string;
   modelsTitle: string;
-  models: { num: string; title: string; format: string; desc: string }[];
+  models: { num: string; title: string; format: string; desc: string; image: string }[];
   networkOverline: string;
   networkTitle: string;
   partnersList: { code: string; name: string; city: string }[];
@@ -96,7 +96,7 @@ export interface ContactPageContent {
   channels: { label: string; email: string; desc: string }[];
   hqOverline: string;
   hqTitle: string;
-  offices: { city: string; role: string; address: string; hours: string; phone: string }[];
+  offices: { city: string; role: string; address: string; hours: string; phone: string; image: string }[];
 }
 
 export interface LoginPageContent {
@@ -156,16 +156,19 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           num: "01",
           title: "Local Language Cohorts",
           desc: "In-person and hybrid CEFR courses scheduled around regional academic calendars with certified European instructors.",
+          image: "/images/portal-languages-seminar.jpg",
         },
         {
           num: "02",
           title: "Regional Events & Summits",
           desc: "Public lectures, film evenings, literary translation salons, and bilateral university networking sessions.",
+          image: "/images/news-cultural-summit.jpg",
         },
         {
           num: "03",
           title: "Consular & Academic Advisory",
           desc: "Dedicated briefings supporting scholarship candidates, visiting researchers, and cultural delegations preparing European travel.",
+          image: "/images/portal-consular-chancery.jpg",
         },
       ],
     },
@@ -196,18 +199,21 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           category: "Advisory Clinic",
           title: "European Fellowship 2027 Information Evening",
           location: "Zamalek Reading Hall · Live Stream",
+          image: "/images/portal-academic-courtyard.jpg",
         },
         {
           date: "04 Feb 2027",
           category: "Cultural Dialogue",
           title: "Mediterranean Translation & Contemporary Literature Forum",
           location: "Cairo Auditorium",
+          image: "/images/portal-culture-museum.jpg",
         },
         {
           date: "19 Feb 2027",
           category: "Open House",
           title: "Francophone & Multilingual Language Placement Day",
           location: "Language Commons, Floor 2",
+          image: "/images/portal-languages-seminar.jpg",
         },
       ],
       consularOverline: "Mobility & Travel Support",
@@ -294,18 +300,21 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           title: "Joint Language Cohorts",
           format: "Custom CEFR Tracks · 10–12 Weeks",
           desc: "Tailored online, live remote, or hybrid European language programmes built for university students, researchers, and public-sector teams.",
+          image: "/images/portal-languages-seminar.jpg",
         },
         {
           num: "02",
           title: "Joint Mobility Fellowships",
           format: "Annual Calls · Joint Selection",
           desc: "Shared scholarship funds supporting Master, doctoral, and curatorial residencies across European partner faculties and cultural houses.",
+          image: "/images/portal-academic-courtyard.jpg",
         },
         {
           num: "03",
           title: "Cultural Summits & Exhibitions",
           format: "Regional & European Venues",
           desc: "Co-convened conferences, translation salons, and open-access policy briefings published through the Council's editorial desk.",
+          image: "/images/news-cultural-summit.jpg",
         },
       ],
       networkOverline: "Partner Ecosystem",
@@ -403,6 +412,7 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           address: "Rue de la Loi 42, 1040 Brussels, Belgium",
           hours: "Mon – Fri · 09:00 – 17:30 CET",
           phone: "+32 2 555 0140",
+          image: "/images/hero-europe-architecture.jpg",
         },
         {
           city: "Amsterdam",
@@ -410,6 +420,7 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           address: "Herengracht 210, 1016 BS Amsterdam, Netherlands",
           hours: "Mon – Fri · 09:00 – 17:30 CET",
           phone: "+31 20 555 0182",
+          image: "/images/portal-consular-chancery.jpg",
         },
       ],
     },
@@ -548,16 +559,19 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           num: "01",
           title: "دفعات اللغات المحلية",
           desc: "دورات CEFR حضورية وهجينة مجدولة وفق التقويم الأكاديمي الإقليمي بإشراف مدربين أوروبيين معتمدين.",
+          image: "/images/portal-languages-seminar.jpg",
         },
         {
           num: "02",
           title: "الفعاليات والمنتديات الإقليمية",
           desc: "محاضرات عامة، أمسيات ثقافية، صالونات للترجمة الأدبية، ولقاءات تواصل بين الجامعات.",
+          image: "/images/news-cultural-summit.jpg",
         },
         {
           num: "03",
           title: "الإرشاد القنصلي والأكاديمي",
           desc: "جلسات توجيهية تدعم المرشحين للمنح والباحثين الزائرين والوفود الثقافية أثناء التحضير للسفر إلى أوروبا.",
+          image: "/images/portal-consular-chancery.jpg",
         },
       ],
     },
@@ -588,18 +602,21 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           category: "ندوة إرشادية",
           title: "الأمسية التعريفية لزمالة أوروبا 2027",
           location: "قاعة القراءة بالزمالك · بث مباشر",
+          image: "/images/portal-academic-courtyard.jpg",
         },
         {
           date: "04 فبراير 2027",
           category: "حوار ثقافي",
           title: "منتدى الترجمة المتوسطية والأدب المعاصر",
           location: "مسرح مركز القاهرة",
+          image: "/images/portal-culture-museum.jpg",
         },
         {
           date: "19 فبراير 2027",
           category: "يوم مفتوح",
           title: "يوم تحديد المستوى للغات الأوروبية المتعددة",
           location: "جناح اللغات · الدور الثاني",
+          image: "/images/portal-languages-seminar.jpg",
         },
       ],
       consularOverline: "دعم السفر والتنقل",
@@ -686,18 +703,21 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           title: "دفعات لغوية مخصصة",
           format: "مسارات CEFR · 10–12 أسبوعاً",
           desc: "برامج أوروبية مصممة عبر الإنترنت أو بنظام هجين لطلاب الجامعات والباحثين والفرق الحكومية.",
+          image: "/images/portal-languages-seminar.jpg",
         },
         {
           num: "02",
           title: "زمالات حراك أكاديمي مشتركة",
           format: "دعوات سنوية · تحكيم مشترك",
           desc: "منح مشتركة لدعم برامج الماجستير والدكتوراه والإقامات الثقافية في الكليات والمتاحف الأوروبية.",
+          image: "/images/portal-academic-courtyard.jpg",
         },
         {
           num: "03",
           title: "القمم والمعارض الثقافية",
           format: "أوروبا والمراكز الإقليمية",
           desc: "تنظيم مؤتمرات وصالونات ترجمة وأوراق سياسات مفتوحة تُنشر عبر المكتب التحريري للمجلس.",
+          image: "/images/news-cultural-summit.jpg",
         },
       ],
       networkOverline: "شبكة الشركاء",
@@ -795,6 +815,7 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           address: "Rue de la Loi 42, 1040 Brussels, Belgium",
           hours: "الإثنين – الجمعة · 09:00 – 17:30 CET",
           phone: "+32 2 555 0140",
+          image: "/images/hero-europe-architecture.jpg",
         },
         {
           city: "أمستردام",
@@ -802,6 +823,7 @@ export const pagesW3: Record<Locale, PagesW3Content> = {
           address: "Herengracht 210, 1016 BS Amsterdam, Netherlands",
           hours: "الإثنين – الجمعة · 09:00 – 17:30 CET",
           phone: "+31 20 555 0182",
+          image: "/images/portal-consular-chancery.jpg",
         },
       ],
     },

@@ -96,33 +96,42 @@ export default async function CairoBranchPage({
             {cairoCourses.map((course) => (
               <article
                 key={course.id}
-                className="bg-paper border border-flag-blue p-6 flex flex-col justify-between gap-5"
+                className="group bg-paper border border-flag-blue overflow-hidden flex flex-col"
               >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <Badge variant="cefr">{course.level}</Badge>
-                    <Badge variant="active">{course.modeLabel}</Badge>
-                  </div>
-                  <h3 className="font-editorial text-2xl font-bold text-wordmark-blue">
-                    {course.title}
-                  </h3>
-                  <div className="flex flex-wrap gap-4 font-ui text-xs text-ink pt-2 border-t border-grey-20">
-                    <span className="inline-flex items-center gap-1.5">
-                      <BookOpen className="w-3.5 h-3.5 text-flag-blue" />
-                      {course.duration}
-                    </span>
-                    <span className="inline-flex items-center gap-1.5">
-                      <Calendar className="w-3.5 h-3.5 text-flag-blue" />
-                      {course.intake}
-                    </span>
-                  </div>
+                <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(course.image)}
+                    alt={course.title}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
                 </div>
-                <Button
-                  variant={course.slug ? "primary" : "secondary"}
-                  href={course.slug ?? `/${locale}/portals/languages/courses/french-a1/`}
-                >
-                  {isAr ? "التفاصيل والتسجيل" : "View Details & Enroll"}
-                </Button>
+                <div className="p-6 flex-1 flex flex-col justify-between gap-5">
+                  <div className="space-y-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <Badge variant="cefr">{course.level}</Badge>
+                      <Badge variant="active">{course.modeLabel}</Badge>
+                    </div>
+                    <h3 className="font-editorial text-2xl font-bold text-wordmark-blue">
+                      {course.title}
+                    </h3>
+                    <div className="flex flex-wrap gap-4 font-ui text-xs text-ink pt-2 border-t border-grey-20">
+                      <span className="inline-flex items-center gap-1.5">
+                        <BookOpen className="w-3.5 h-3.5 text-flag-blue" />
+                        {course.duration}
+                      </span>
+                      <span className="inline-flex items-center gap-1.5">
+                        <Calendar className="w-3.5 h-3.5 text-flag-blue" />
+                        {course.intake}
+                      </span>
+                    </div>
+                  </div>
+                  <Button
+                    variant={course.slug ? "primary" : "secondary"}
+                    href={course.slug ?? `/${locale}/portals/languages/courses/french-a1/`}
+                  >
+                    {isAr ? "التفاصيل والتسجيل" : "View Details & Enroll"}
+                  </Button>
+                </div>
               </article>
             ))}
           </div>
@@ -140,18 +149,30 @@ export default async function CairoBranchPage({
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.events.map((ev) => (
-              <article key={ev.title} className="bg-grey-10 border border-grey-30 p-6 space-y-3">
-                <div className="flex items-center justify-between gap-2">
-                  <Badge variant="active">{ev.category}</Badge>
-                  <span className="font-ui text-xs font-bold text-flag-blue">{ev.date}</span>
+              <article
+                key={ev.title}
+                className="group bg-grey-10 border border-grey-30 overflow-hidden flex flex-col"
+              >
+                <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(ev.image)}
+                    alt={ev.title}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
                 </div>
-                <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
-                  {ev.title}
-                </h3>
-                <p className="font-ui text-xs text-brand-grey inline-flex items-center gap-1.5">
-                  <MapPin className="w-3.5 h-3.5 text-flag-blue shrink-0" />
-                  <span>{ev.location}</span>
-                </p>
+                <div className="p-5 sm:p-6 space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <Badge variant="active">{ev.category}</Badge>
+                    <span className="font-ui text-xs font-bold text-flag-blue">{ev.date}</span>
+                  </div>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
+                    {ev.title}
+                  </h3>
+                  <p className="font-ui text-xs text-brand-grey inline-flex items-center gap-1.5">
+                    <MapPin className="w-3.5 h-3.5 text-flag-blue shrink-0" />
+                    <span>{ev.location}</span>
+                  </p>
+                </div>
               </article>
             ))}
           </div>

@@ -7,6 +7,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { Button } from "@/components/ui/Button";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { ScholarshipApplySidebar } from "@/components/interactive/ScholarshipApplySidebar";
+import { assetPath } from "@/lib/assetPath";
 
 export default async function ScholarshipDetailPage({
   params,
@@ -50,6 +51,13 @@ export default async function ScholarshipDetailPage({
             <div className="lg:col-span-8 space-y-14">
               {/* Overview */}
               <div className="space-y-5">
+                <div className="aspect-video w-full overflow-hidden border border-grey-30 bg-grey-10">
+                  <img
+                    src={assetPath("/images/portal-academic-courtyard.jpg")}
+                    alt={content.heroTitle}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
                 <SectionHeader
                   overline={content.overviewOverline}
                   title={content.overviewTitle}

@@ -8,6 +8,7 @@ import { Accordion } from "@/components/ui/Accordion";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { CertificateSpecimen } from "@/components/brand/CertificateSpecimen";
 import { CourseEnrollmentSidebar } from "@/components/interactive/CourseEnrollmentSidebar";
+import { assetPath } from "@/lib/assetPath";
 
 export default async function FrenchA1CoursePage({
   params,
@@ -57,6 +58,13 @@ export default async function FrenchA1CoursePage({
             <div className="lg:col-span-8 space-y-14">
               {/* Overview */}
               <div className="space-y-5">
+                <div className="aspect-video w-full overflow-hidden border border-grey-30 bg-grey-10">
+                  <img
+                    src={assetPath("/images/portal-languages-seminar.jpg")}
+                    alt={content.heroTitle}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
                 <SectionHeader
                   overline={content.overviewOverline}
                   title={content.overviewTitle}

@@ -154,14 +154,17 @@ export const en: SiteDictionary = {
       {
         title: "Europe · HQ & Coordination",
         desc: "Brussels / Amsterdam HQ plus 8 coordination offices (Paris, Berlin, Rome, Madrid, Vienna, Stockholm, Warsaw, Athens).",
+        image: "/images/hero-europe-architecture.jpg",
       },
       {
         title: "MENA Regional Hubs",
         desc: "10 regional centres including Cairo, Riyadh, Dubai, Amman, Doha, Kuwait, Rabat, Tunis, Beirut, and Baghdad.",
+        image: "/images/branch-cairo-architecture.jpg",
       },
       {
         title: "Africa, Asia & Americas",
         desc: "Expanding international centres across Africa, Asia, and the Americas (Nairobi, Johannesburg, Lagos, New Delhi, Jakarta, Tokyo, São Paulo, Mexico City).",
+        image: "/images/region-global-modern.jpg",
       },
     ],
     networkCta: "Explore our branches",
@@ -175,6 +178,7 @@ export const en: SiteDictionary = {
         title: "Learn a Language",
         desc: "Browse CEFR A1–C2 cohorts, take a quick placement check, and earn recognised language credentials.",
         href: "/en/portals/languages/",
+        image: "/images/portal-languages-seminar.jpg",
       },
       {
         step: "02",
@@ -182,6 +186,7 @@ export const en: SiteDictionary = {
         title: "Apply for Scholarships",
         desc: "Discover fully and partially funded European fellowships, exchange tracks, and ECTS recognition guides.",
         href: "/en/portals/academic-mobility/",
+        image: "/images/portal-academic-courtyard.jpg",
       },
       {
         step: "03",
@@ -189,6 +194,7 @@ export const en: SiteDictionary = {
         title: "Visit a Regional Centre",
         desc: "Connect with Cairo and our European offices for workshops, events, and consular visa liaison.",
         href: "/en/branches/",
+        image: "/images/branch-cairo-architecture.jpg",
       },
       {
         step: "04",
@@ -196,6 +202,7 @@ export const en: SiteDictionary = {
         title: "Institutional Partnerships",
         desc: "Co-design cohorts, joint research programmes, and cultural summits with EU.C.C.A.",
         href: "/en/partnerships/",
+        image: "/images/news-cultural-summit.jpg",
       },
     ],
     partnersCtaOverline: "Partnerships & Institutional Cooperation",
@@ -227,6 +234,7 @@ export const en: SiteDictionary = {
       audienceLabel: "Students · Professionals · Lifelong Learners",
       href: "/en/portals/languages/",
       ctaLabel: "Explore Languages Hub",
+      image: "/images/portal-languages-seminar.jpg",
     },
     {
       id: "science",
@@ -240,6 +248,7 @@ export const en: SiteDictionary = {
       audiences: ["researchers", "institutions"],
       audienceLabel: "Researchers · Universities · Institutions",
       ctaLabel: "Opening Soon",
+      image: "/images/portal-science-lab.jpg",
     },
     {
       id: "tech-ai",
@@ -253,6 +262,7 @@ export const en: SiteDictionary = {
       audiences: ["professionals", "researchers", "entrepreneurs"],
       audienceLabel: "Professionals · Researchers · Entrepreneurs",
       ctaLabel: "Opening Soon",
+      image: "/images/portal-tech-innovation.jpg",
     },
     {
       id: "culture",
@@ -266,6 +276,7 @@ export const en: SiteDictionary = {
       audiences: ["creatives"],
       audienceLabel: "Creatives · Cultural Actors · Citizens",
       ctaLabel: "Opening Soon",
+      image: "/images/portal-culture-museum.jpg",
     },
     {
       id: "academic-mobility",
@@ -280,6 +291,7 @@ export const en: SiteDictionary = {
       audienceLabel: "Students · Academics · Universities",
       href: "/en/portals/academic-mobility/",
       ctaLabel: "Explore Academic Mobility",
+      image: "/images/portal-academic-courtyard.jpg",
     },
     {
       id: "tourism",
@@ -293,6 +305,7 @@ export const en: SiteDictionary = {
       audiences: ["creatives"],
       audienceLabel: "Tourists · Citizens · Cultural Partners",
       ctaLabel: "Opening Soon",
+      image: "/images/portal-tourism-mediterranean.jpg",
     },
     {
       id: "conferences",
@@ -306,6 +319,7 @@ export const en: SiteDictionary = {
       audiences: ["institutions", "researchers", "entrepreneurs"],
       audienceLabel: "Institutions · Researchers · Entrepreneurs",
       ctaLabel: "Opening Soon",
+      image: "/images/news-cultural-summit.jpg",
     },
     {
       id: "branches",
@@ -320,6 +334,7 @@ export const en: SiteDictionary = {
       audienceLabel: "All Audiences · Regional Partners",
       href: "/en/branches/",
       ctaLabel: "View Global Branches",
+      image: "/images/branch-cairo-architecture.jpg",
     },
     {
       id: "consular",
@@ -333,6 +348,7 @@ export const en: SiteDictionary = {
       audiences: ["students", "researchers", "professionals"],
       audienceLabel: "Students · Researchers · Delegations",
       ctaLabel: "Opening Soon",
+      image: "/images/portal-consular-chancery.jpg",
     },
     {
       id: "media-partnerships",
@@ -347,6 +363,7 @@ export const en: SiteDictionary = {
       audienceLabel: "Institutions · Donors · Media",
       href: "/en/partnerships/",
       ctaLabel: "View Partnerships & News",
+      image: "/images/hero-europe-architecture.jpg",
     },
   ],
   courses: [
@@ -364,6 +381,7 @@ export const en: SiteDictionary = {
       duration: "12 Weeks · 48 hrs",
       intake: "15 Feb 2027",
       featured: true,
+      image: "/images/portal-languages-seminar.jpg",
     },
     {
       id: "de-b1",
@@ -377,6 +395,7 @@ export const en: SiteDictionary = {
       title: "German Intensive Communication B1",
       duration: "10 Weeks · 40 hrs",
       intake: "01 Mar 2027",
+      image: "/images/portal-science-lab.jpg",
     },
     {
       id: "es-a2",
@@ -390,6 +409,7 @@ export const en: SiteDictionary = {
       title: "Spanish Cultural Communication A2",
       duration: "8 Weeks · 32 hrs",
       intake: "Rolling",
+      image: "/images/portal-tourism-mediterranean.jpg",
     },
     {
       id: "it-b2",
@@ -403,6 +423,7 @@ export const en: SiteDictionary = {
       title: "Italian for Academic Research B2",
       duration: "12 Weeks · 48 hrs",
       intake: "22 Mar 2027",
+      image: "/images/portal-academic-courtyard.jpg",
     },
     {
       id: "nl-a1",
@@ -416,6 +437,7 @@ export const en: SiteDictionary = {
       title: "Dutch Practical Foundations A1",
       duration: "10 Weeks · 36 hrs",
       intake: "05 Apr 2027",
+      image: "/images/portal-consular-chancery.jpg",
     },
     {
       id: "el-a2",
@@ -429,6 +451,7 @@ export const en: SiteDictionary = {
       title: "Modern Greek Heritage & Dialogue A2",
       duration: "10 Weeks · 40 hrs",
       intake: "12 Apr 2027",
+      image: "/images/portal-culture-museum.jpg",
     },
     {
       id: "fr-a2",
@@ -442,6 +465,7 @@ export const en: SiteDictionary = {
       title: "French Elementary — Level A2",
       duration: "12 Weeks · 48 hrs",
       intake: "04 May 2027",
+      image: "/images/branch-cairo-architecture.jpg",
     },
     {
       id: "pt-a1",
@@ -455,6 +479,7 @@ export const en: SiteDictionary = {
       title: "European Portuguese Foundations A1",
       duration: "10 Weeks · 40 hrs",
       intake: "18 May 2027",
+      image: "/images/region-global-modern.jpg",
     },
   ],
   scholarships: [
@@ -471,6 +496,7 @@ export const en: SiteDictionary = {
       benefitSummary: "Tuition + €1,250/mo + travel & insurance",
       deadline: "30 Jun 2027",
       featured: true,
+      image: "/images/portal-academic-courtyard.jpg",
     },
     {
       id: "med-mobility",
@@ -483,6 +509,7 @@ export const en: SiteDictionary = {
       hostSummary: "Partner Universities Consortium",
       benefitSummary: "Full tuition waiver + mobility stipend",
       deadline: "15 May 2027",
+      image: "/images/portal-tourism-mediterranean.jpg",
     },
     {
       id: "dh-doctoral",
@@ -495,6 +522,7 @@ export const en: SiteDictionary = {
       hostSummary: "European Research Network",
       benefitSummary: "€1,600/mo stipend + lab access",
       deadline: "31 Jul 2027",
+      image: "/images/portal-science-lab.jpg",
     },
     {
       id: "curatorship",
@@ -507,36 +535,37 @@ export const en: SiteDictionary = {
       hostSummary: "Vienna & Warsaw Cultural Houses",
       benefitSummary: "6-month residency allowance + accommodation",
       deadline: "20 Aug 2027",
+      image: "/images/portal-culture-museum.jpg",
     },
   ],
   branches: [
-    { id: "hq-brussels", name: "EU.C.C.A Headquarters", city: "Brussels / Amsterdam", country: "Belgium / Netherlands", region: "europe", status: "hq", statusLabel: "HQ Hub", slugUrl: "eucca.eu", summary: "Central governance, digital platform stewardship, and European institutional relations.", languages: "EN · FR · NL · DE", mapX: 49, mapY: 28 },
-    { id: "paris", name: "EU.C.C.A Paris", city: "Paris", country: "France", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/paris", summary: "Cultural diplomacy & Francophone academic coordination.", languages: "FR · EN", mapX: 47, mapY: 32 },
-    { id: "berlin", name: "EU.C.C.A Berlin", city: "Berlin", country: "Germany", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/berlin", summary: "Research consortia, higher education, and innovation liaison.", languages: "DE · EN", mapX: 52, mapY: 27 },
-    { id: "rome", name: "EU.C.C.A Rome", city: "Rome", country: "Italy", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/rome", summary: "Mediterranean heritage, arts exchange, and university partnerships.", languages: "IT · EN", mapX: 52, mapY: 36 },
-    { id: "madrid", name: "EU.C.C.A Madrid", city: "Madrid", country: "Spain", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/madrid", summary: "Bridge office connecting Iberia with North Africa and the Americas.", languages: "ES · EN", mapX: 45, mapY: 37 },
-    { id: "vienna", name: "EU.C.C.A Vienna", city: "Vienna", country: "Austria", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/vienna", summary: "Central European policy dialogues and cultural forums.", languages: "DE · EN", mapX: 54, mapY: 31 },
-    { id: "stockholm", name: "EU.C.C.A Stockholm", city: "Stockholm", country: "Sweden", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/stockholm", summary: "Nordic sustainability, AI ethics, and education outreach.", languages: "SV · EN", mapX: 54, mapY: 20 },
-    { id: "warsaw", name: "EU.C.C.A Warsaw", city: "Warsaw", country: "Poland", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/warsaw", summary: "Eastern European academic mobility and translation programmes.", languages: "PL · EN", mapX: 56, mapY: 28 },
-    { id: "athens", name: "EU.C.C.A Athens", city: "Athens", country: "Greece", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/athens", summary: "Classical heritage, Mediterranean dialogue & mobility hub.", languages: "EL · EN", mapX: 57, mapY: 39 },
-    { id: "cairo", name: "EU.C.C.A Cairo", city: "Cairo", country: "Egypt", region: "mena", status: "flagship", statusLabel: "Flagship Hub", slugUrl: "eucca.eu/cairo", summary: "Anchor MENA regional hub offering CEFR courses, scholarship advisory, events, and consular liaison guidance.", languages: "AR · EN · FR · DE", mapX: 58, mapY: 47, href: "/en/cairo/" },
-    { id: "riyadh", name: "EU.C.C.A Riyadh", city: "Riyadh", country: "Saudi Arabia", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/riyadh", summary: "Regional partnership and academic mobility hub.", languages: "AR · EN", mapX: 63, mapY: 50 },
-    { id: "dubai", name: "EU.C.C.A Dubai", city: "Dubai", country: "UAE", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/dubai", summary: "Innovation, executive education, and cultural summits hub.", languages: "AR · EN", mapX: 66, mapY: 50 },
-    { id: "amman", name: "EU.C.C.A Amman", city: "Amman", country: "Jordan", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/amman", summary: "Levant higher education and language hub.", languages: "AR · EN", mapX: 60, mapY: 46 },
-    { id: "doha", name: "EU.C.C.A Doha", city: "Doha", country: "Qatar", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/doha", summary: "Cultural exchange and research symposium centre.", languages: "AR · EN", mapX: 64, mapY: 49 },
-    { id: "rabat", name: "EU.C.C.A Rabat", city: "Rabat", country: "Morocco", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/rabat", summary: "Maghreb cultural diplomacy and multilingual programmes.", languages: "AR · FR · EN", mapX: 45, mapY: 45 },
-    { id: "tunis", name: "EU.C.C.A Tunis", city: "Tunis", country: "Tunisia", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/tunis", summary: "Mediterranean youth mobility and language centre.", languages: "AR · FR · EN", mapX: 50, mapY: 43 },
-    { id: "kuwait", name: "EU.C.C.A Kuwait", city: "Kuwait City", country: "Kuwait", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/kuwait", summary: "Gulf academic and cultural cooperation office.", languages: "AR · EN", mapX: 63, mapY: 47 },
-    { id: "beirut", name: "EU.C.C.A Beirut", city: "Beirut", country: "Lebanon", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/beirut", summary: "Heritage, arts, and literary translation liaison.", languages: "AR · FR · EN", mapX: 59, mapY: 44 },
-    { id: "baghdad", name: "EU.C.C.A Baghdad", city: "Baghdad", country: "Iraq", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/baghdad", summary: "Archaeology, heritage preservation & academic ties.", languages: "AR · EN", mapX: 62, mapY: 45 },
-    { id: "nairobi", name: "EU.C.C.A Nairobi", city: "Nairobi", country: "Kenya", region: "africa", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/nairobi", summary: "East Africa research, sustainability, and scholarship hub.", languages: "EN · SW", mapX: 59, mapY: 64 },
-    { id: "johannesburg", name: "EU.C.C.A Johannesburg", city: "Johannesburg", country: "South Africa", region: "africa", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/johannesburg", summary: "Southern Africa cultural and academic partnerships.", languages: "EN", mapX: 56, mapY: 79 },
-    { id: "lagos", name: "EU.C.C.A Lagos", city: "Lagos", country: "Nigeria", region: "africa", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/lagos", summary: "West Africa digital innovation and education hub.", languages: "EN · FR", mapX: 49, mapY: 61 },
-    { id: "new-delhi", name: "EU.C.C.A New Delhi", city: "New Delhi", country: "India", region: "asia", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/new-delhi", summary: "South Asia academic mobility and science liaison.", languages: "EN · HI", mapX: 72, mapY: 48 },
-    { id: "jakarta", name: "EU.C.C.A Jakarta", city: "Jakarta", country: "Indonesia", region: "asia", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/jakarta", summary: "Southeast Asia cultural exchange & language hub.", languages: "ID · EN", mapX: 80, mapY: 68 },
-    { id: "tokyo", name: "EU.C.C.A Tokyo", city: "Tokyo", country: "Japan", region: "asia", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/tokyo", summary: "East Asia technology, design & research diplomacy.", languages: "JA · EN", mapX: 87, mapY: 39 },
-    { id: "sao-paulo", name: "EU.C.C.A São Paulo", city: "São Paulo", country: "Brazil", region: "americas", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/sao-paulo", summary: "South America arts, language & university network.", languages: "PT · EN", mapX: 33, mapY: 75 },
-    { id: "mexico-city", name: "EU.C.C.A Mexico City", city: "Mexico City", country: "Mexico", region: "americas", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/mexico-city", summary: "North & Central America cultural diplomacy hub.", languages: "ES · EN", mapX: 20, mapY: 50 },
+    { id: "hq-brussels", name: "EU.C.C.A Headquarters", city: "Brussels / Amsterdam", country: "Belgium / Netherlands", region: "europe", status: "hq", statusLabel: "HQ Hub", slugUrl: "eucca.eu", summary: "Central governance, digital platform stewardship, and European institutional relations.", languages: "EN · FR · NL · DE", mapX: 49, mapY: 28, image: "/images/hero-europe-architecture.jpg" },
+    { id: "paris", name: "EU.C.C.A Paris", city: "Paris", country: "France", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/paris", summary: "Cultural diplomacy & Francophone academic coordination.", languages: "FR · EN", mapX: 47, mapY: 32, image: "/images/portal-culture-museum.jpg" },
+    { id: "berlin", name: "EU.C.C.A Berlin", city: "Berlin", country: "Germany", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/berlin", summary: "Research consortia, higher education, and innovation liaison.", languages: "DE · EN", mapX: 52, mapY: 27, image: "/images/portal-science-lab.jpg" },
+    { id: "rome", name: "EU.C.C.A Rome", city: "Rome", country: "Italy", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/rome", summary: "Mediterranean heritage, arts exchange, and university partnerships.", languages: "IT · EN", mapX: 52, mapY: 36, image: "/images/portal-tourism-mediterranean.jpg" },
+    { id: "madrid", name: "EU.C.C.A Madrid", city: "Madrid", country: "Spain", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/madrid", summary: "Bridge office connecting Iberia with North Africa and the Americas.", languages: "ES · EN", mapX: 45, mapY: 37, image: "/images/portal-tourism-mediterranean.jpg" },
+    { id: "vienna", name: "EU.C.C.A Vienna", city: "Vienna", country: "Austria", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/vienna", summary: "Central European policy dialogues and cultural forums.", languages: "DE · EN", mapX: 54, mapY: 31, image: "/images/portal-consular-chancery.jpg" },
+    { id: "stockholm", name: "EU.C.C.A Stockholm", city: "Stockholm", country: "Sweden", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/stockholm", summary: "Nordic sustainability, AI ethics, and education outreach.", languages: "SV · EN", mapX: 54, mapY: 20, image: "/images/portal-tech-innovation.jpg" },
+    { id: "warsaw", name: "EU.C.C.A Warsaw", city: "Warsaw", country: "Poland", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/warsaw", summary: "Eastern European academic mobility and translation programmes.", languages: "PL · EN", mapX: 56, mapY: 28, image: "/images/portal-consular-chancery.jpg" },
+    { id: "athens", name: "EU.C.C.A Athens", city: "Athens", country: "Greece", region: "europe", status: "office", statusLabel: "EU Office", slugUrl: "eucca.eu/athens", summary: "Classical heritage, Mediterranean dialogue & mobility hub.", languages: "EL · EN", mapX: 57, mapY: 39, image: "/images/portal-tourism-mediterranean.jpg" },
+    { id: "cairo", name: "EU.C.C.A Cairo", city: "Cairo", country: "Egypt", region: "mena", status: "flagship", statusLabel: "Flagship Hub", slugUrl: "eucca.eu/cairo", summary: "Anchor MENA regional hub offering CEFR courses, scholarship advisory, events, and consular liaison guidance.", languages: "AR · EN · FR · DE", mapX: 58, mapY: 47, href: "/en/cairo/", image: "/images/branch-cairo-architecture.jpg" },
+    { id: "riyadh", name: "EU.C.C.A Riyadh", city: "Riyadh", country: "Saudi Arabia", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/riyadh", summary: "Regional partnership and academic mobility hub.", languages: "AR · EN", mapX: 63, mapY: 50, image: "/images/branch-cairo-architecture.jpg" },
+    { id: "dubai", name: "EU.C.C.A Dubai", city: "Dubai", country: "UAE", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/dubai", summary: "Innovation, executive education, and cultural summits hub.", languages: "AR · EN", mapX: 66, mapY: 50, image: "/images/portal-tech-innovation.jpg" },
+    { id: "amman", name: "EU.C.C.A Amman", city: "Amman", country: "Jordan", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/amman", summary: "Levant higher education and language hub.", languages: "AR · EN", mapX: 60, mapY: 46, image: "/images/branch-cairo-architecture.jpg" },
+    { id: "doha", name: "EU.C.C.A Doha", city: "Doha", country: "Qatar", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/doha", summary: "Cultural exchange and research symposium centre.", languages: "AR · EN", mapX: 64, mapY: 49, image: "/images/region-global-modern.jpg" },
+    { id: "rabat", name: "EU.C.C.A Rabat", city: "Rabat", country: "Morocco", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/rabat", summary: "Maghreb cultural diplomacy and multilingual programmes.", languages: "AR · FR · EN", mapX: 45, mapY: 45, image: "/images/branch-cairo-architecture.jpg" },
+    { id: "tunis", name: "EU.C.C.A Tunis", city: "Tunis", country: "Tunisia", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/tunis", summary: "Mediterranean youth mobility and language centre.", languages: "AR · FR · EN", mapX: 50, mapY: 43, image: "/images/portal-tourism-mediterranean.jpg" },
+    { id: "kuwait", name: "EU.C.C.A Kuwait", city: "Kuwait City", country: "Kuwait", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/kuwait", summary: "Gulf academic and cultural cooperation office.", languages: "AR · EN", mapX: 63, mapY: 47, image: "/images/region-global-modern.jpg" },
+    { id: "beirut", name: "EU.C.C.A Beirut", city: "Beirut", country: "Lebanon", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/beirut", summary: "Heritage, arts, and literary translation liaison.", languages: "AR · FR · EN", mapX: 59, mapY: 44, image: "/images/portal-culture-museum.jpg" },
+    { id: "baghdad", name: "EU.C.C.A Baghdad", city: "Baghdad", country: "Iraq", region: "mena", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/baghdad", summary: "Archaeology, heritage preservation & academic ties.", languages: "AR · EN", mapX: 62, mapY: 45, image: "/images/about-archive-library.jpg" },
+    { id: "nairobi", name: "EU.C.C.A Nairobi", city: "Nairobi", country: "Kenya", region: "africa", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/nairobi", summary: "East Africa research, sustainability, and scholarship hub.", languages: "EN · SW", mapX: 59, mapY: 64, image: "/images/region-global-modern.jpg" },
+    { id: "johannesburg", name: "EU.C.C.A Johannesburg", city: "Johannesburg", country: "South Africa", region: "africa", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/johannesburg", summary: "Southern Africa cultural and academic partnerships.", languages: "EN", mapX: 56, mapY: 79, image: "/images/region-global-modern.jpg" },
+    { id: "lagos", name: "EU.C.C.A Lagos", city: "Lagos", country: "Nigeria", region: "africa", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/lagos", summary: "West Africa digital innovation and education hub.", languages: "EN · FR", mapX: 49, mapY: 61, image: "/images/portal-tech-innovation.jpg" },
+    { id: "new-delhi", name: "EU.C.C.A New Delhi", city: "New Delhi", country: "India", region: "asia", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/new-delhi", summary: "South Asia academic mobility and science liaison.", languages: "EN · HI", mapX: 72, mapY: 48, image: "/images/portal-science-lab.jpg" },
+    { id: "jakarta", name: "EU.C.C.A Jakarta", city: "Jakarta", country: "Indonesia", region: "asia", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/jakarta", summary: "Southeast Asia cultural exchange & language hub.", languages: "ID · EN", mapX: 80, mapY: 68, image: "/images/region-global-modern.jpg" },
+    { id: "tokyo", name: "EU.C.C.A Tokyo", city: "Tokyo", country: "Japan", region: "asia", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/tokyo", summary: "East Asia technology, design & research diplomacy.", languages: "JA · EN", mapX: 87, mapY: 39, image: "/images/portal-tech-innovation.jpg" },
+    { id: "sao-paulo", name: "EU.C.C.A São Paulo", city: "São Paulo", country: "Brazil", region: "americas", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/sao-paulo", summary: "South America arts, language & university network.", languages: "PT · EN", mapX: 33, mapY: 75, image: "/images/region-global-modern.jpg" },
+    { id: "mexico-city", name: "EU.C.C.A Mexico City", city: "Mexico City", country: "Mexico", region: "americas", status: "planned", statusLabel: "Planned", slugUrl: "eucca.eu/mexico-city", summary: "North & Central America cultural diplomacy hub.", languages: "ES · EN", mapX: 20, mapY: 50, image: "/images/portal-culture-museum.jpg" },
   ],
   news: [
     {

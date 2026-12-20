@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight, Calendar, Globe, RotateCcw, Search } from "lucid
 import type { SiteDictionary } from "@/data/types";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
+import { assetPath } from "@/lib/assetPath";
 
 interface AcademicMobilityInteractiveProps {
   dict: SiteDictionary;
@@ -164,73 +165,83 @@ export function AcademicMobilityInteractive({ dict }: AcademicMobilityInteractiv
             return (
               <article
                 key={item.id}
-                className={`bg-paper border p-6 sm:p-7 flex flex-col justify-between gap-5 ${
+                className={`group bg-paper border overflow-hidden flex flex-col ${
                   item.featured ? "border-flag-blue" : "border-grey-30"
                 }`}
               >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-3">
-                    <Badge variant={item.fundingType === "full" ? "active" : "planned"}>
-                      {item.fundingLabel}
-                    </Badge>
-                    <span className="font-label text-brand-grey">{item.level}</span>
-                  </div>
-
-                  <h3 className="font-editorial text-2xl font-bold text-wordmark-blue leading-snug">
-                    {item.title}
-                  </h3>
-                  <p className="font-ui text-xs text-brand-grey">{item.hostSummary}</p>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-3 border-t border-grey-20 font-ui text-xs text-ink">
-                    <p className="flex items-center gap-2">
-                      <Globe className="w-3.5 h-3.5 text-flag-blue shrink-0" />
-                      <span>{item.country}</span>
-                    </p>
-                    <p className="flex items-center gap-2">
-                      <Calendar className="w-3.5 h-3.5 text-flag-blue shrink-0" />
-                      <span>
-                        {isAr ? `الموعد النهائي: ${item.deadline}` : `Deadline: ${item.deadline}`}
-                      </span>
-                    </p>
-                  </div>
-
-                  <p className="font-body text-sm text-ink">{item.benefitSummary}</p>
+                <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(item.image)}
+                    alt={item.title}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
                 </div>
 
-                <div className="space-y-3">
-                  {item.slug ? (
-                    <Button variant="primary" href={item.slug}>
-                      <span>{isAr ? "تفاصيل الزمالة والتقديم" : "View Full Fellowship Details"}</span>
-                      <ArrowIcon className="w-4 h-4" />
-                    </Button>
-                  ) : (
-                    <>
-                      <Button
-                        variant="secondary"
-                        onClick={() => setPreviewId(showPreview ? null : item.id)}
-                      >
-                        {isAr ? "معاينة نموذج التقديم" : "Preview Application Guide"}
+                <div className="p-6 flex-1 flex flex-col justify-between gap-5">
+                  <div className="space-y-3">
+                    <div className="flex items-center justify-between gap-3">
+                      <Badge variant={item.fundingType === "full" ? "active" : "planned"}>
+                        {item.fundingLabel}
+                      </Badge>
+                      <span className="font-label text-brand-grey">{item.level}</span>
+                    </div>
+
+                    <h3 className="font-editorial text-2xl font-bold text-wordmark-blue leading-snug">
+                      {item.title}
+                    </h3>
+                    <p className="font-ui text-xs text-brand-grey">{item.hostSummary}</p>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-3 border-t border-grey-20 font-ui text-xs text-ink">
+                      <p className="flex items-center gap-2">
+                        <Globe className="w-3.5 h-3.5 text-flag-blue shrink-0" />
+                        <span>{item.country}</span>
+                      </p>
+                      <p className="flex items-center gap-2">
+                        <Calendar className="w-3.5 h-3.5 text-flag-blue shrink-0" />
+                        <span>
+                          {isAr ? `الموعد النهائي: ${item.deadline}` : `Deadline: ${item.deadline}`}
+                        </span>
+                      </p>
+                    </div>
+
+                    <p className="font-body text-sm text-ink line-clamp-2">{item.benefitSummary}</p>
+                  </div>
+
+                  <div className="space-y-3">
+                    {item.slug ? (
+                      <Button variant="primary" href={item.slug}>
+                        <span>{isAr ? "تفاصيل الزمالة والتقديم" : "View Full Fellowship Details"}</span>
+                        <ArrowIcon className="w-4 h-4" />
                       </Button>
-                      {showPreview && (
-                        <div className="p-3 bg-grey-10 border border-grey-30 text-xs font-ui text-ink space-y-2">
-                          <p>
-                            {isAr
-                              ? "استعرض شروط البرنامج الكاملة ومستندات التقديم في صفحة زمالة 2027 الأوروبية."
-                              : "Explore full programme terms and dossier requirements in our featured Fellowship 2027."}
-                          </p>
-                          <Link
-                            href={`/${dict.locale}/portals/academic-mobility/scholarships/sample/`}
-                            className="inline-flex items-center gap-1 font-bold text-flag-blue hover:underline"
-                          >
-                            <span>
-                              {isAr ? "افتح صفحة زمالة 2027" : "Open Fellowship 2027"}
-                            </span>
-                            <ArrowIcon className="w-3.5 h-3.5" />
-                          </Link>
-                        </div>
-                      )}
-                    </>
-                  )}
+                    ) : (
+                      <>
+                        <Button
+                          variant="secondary"
+                          onClick={() => setPreviewId(showPreview ? null : item.id)}
+                        >
+                          {isAr ? "معاينة نموذج التقديم" : "Preview Application Guide"}
+                        </Button>
+                        {showPreview && (
+                          <div className="p-3 bg-grey-10 border border-grey-30 text-xs font-ui text-ink space-y-2">
+                            <p>
+                              {isAr
+                                ? "استعرض شروط البرنامج الكاملة ومستندات التقديم في صفحة زمالة 2027 الأوروبية."
+                                : "Explore full programme terms and dossier requirements in our featured Fellowship 2027."}
+                            </p>
+                            <Link
+                              href={`/${dict.locale}/portals/academic-mobility/scholarships/sample/`}
+                              className="inline-flex items-center gap-1 font-bold text-flag-blue hover:underline"
+                            >
+                              <span>
+                                {isAr ? "افتح صفحة زمالة 2027" : "Open Fellowship 2027"}
+                              </span>
+                              <ArrowIcon className="w-3.5 h-3.5" />
+                            </Link>
+                          </div>
+                        )}
+                      </>
+                    )}
+                  </div>
                 </div>
               </article>
             );

@@ -5,6 +5,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { InteractiveBranchesMap } from "@/components/interactive/InteractiveBranchesMap";
+import { assetPath } from "@/lib/assetPath";
 
 export default async function BranchesPage({
   params,
@@ -44,10 +45,22 @@ export default async function BranchesPage({
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.subsites.map((s) => (
-              <div key={s.num} className="bg-paper border border-grey-30 p-6 space-y-3">
-                <span className="font-numeral">{s.num}</span>
-                <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{s.title}</h3>
-                <p className="font-body text-sm text-ink">{s.desc}</p>
+              <div
+                key={s.num}
+                className="group bg-paper border border-grey-30 overflow-hidden flex flex-col"
+              >
+                <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(s.image)}
+                    alt={s.title}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-6 space-y-3">
+                  <span className="font-numeral">{s.num}</span>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{s.title}</h3>
+                  <p className="font-body text-sm text-ink">{s.desc}</p>
+                </div>
               </div>
             ))}
           </div>

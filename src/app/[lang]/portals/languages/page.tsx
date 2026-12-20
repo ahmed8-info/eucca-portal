@@ -114,13 +114,25 @@ export default async function LanguagesHubPage({
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.modes.map((m) => (
-              <div key={m.num} className="bg-paper border border-grey-30 p-6 space-y-3">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-numeral">{m.num}</span>
-                  <span className="font-ui text-xs text-brand-grey">{m.schedule}</span>
+              <div
+                key={m.num}
+                className="group bg-paper border border-grey-30 overflow-hidden flex flex-col"
+              >
+                <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(m.image)}
+                    alt={m.title}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  />
                 </div>
-                <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{m.title}</h3>
-                <p className="font-body text-sm text-ink">{m.desc}</p>
+                <div className="p-6 space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-numeral">{m.num}</span>
+                    <span className="font-ui text-xs text-brand-grey">{m.schedule}</span>
+                  </div>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{m.title}</h3>
+                  <p className="font-body text-sm text-ink">{m.desc}</p>
+                </div>
               </div>
             ))}
           </div>

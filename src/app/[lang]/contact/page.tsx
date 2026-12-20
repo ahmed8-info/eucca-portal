@@ -6,6 +6,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { Button } from "@/components/ui/Button";
 import { ContactForm } from "@/components/interactive/ContactForm";
+import { assetPath } from "@/lib/assetPath";
 
 export default async function ContactPage({
   params,
@@ -76,28 +77,37 @@ export default async function ContactPage({
                 {content.offices.map((off) => (
                   <div
                     key={off.city}
-                    className="bg-grey-10 border border-grey-30 border-t-[3px] border-t-flag-blue p-6 space-y-3"
+                    className="group bg-grey-10 border border-grey-30 border-t-[3px] border-t-flag-blue overflow-hidden flex flex-col"
                   >
-                    <div>
-                      <h3 className="font-editorial text-2xl font-bold text-wordmark-blue">
-                        {off.city}
-                      </h3>
-                      <p className="font-label text-flag-blue">{off.role}</p>
+                    <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                      <img
+                        src={assetPath(off.image)}
+                        alt={`${off.city} — ${off.role}`}
+                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                      />
                     </div>
-                    <dl className="space-y-2 font-ui text-xs text-ink">
-                      <div className="flex items-start gap-2">
-                        <MapPin className="w-4 h-4 text-flag-blue shrink-0 mt-0.5" />
-                        <dd>{off.address}</dd>
+                    <div className="p-6 space-y-3">
+                      <div>
+                        <h3 className="font-editorial text-2xl font-bold text-wordmark-blue">
+                          {off.city}
+                        </h3>
+                        <p className="font-label text-flag-blue">{off.role}</p>
                       </div>
-                      <div className="flex items-start gap-2">
-                        <Clock className="w-4 h-4 text-flag-blue shrink-0 mt-0.5" />
-                        <dd>{off.hours}</dd>
-                      </div>
-                      <div className="flex items-start gap-2">
-                        <Phone className="w-4 h-4 text-flag-blue shrink-0 mt-0.5" />
-                        <dd dir="ltr">{off.phone}</dd>
-                      </div>
-                    </dl>
+                      <dl className="space-y-2 font-ui text-xs text-ink">
+                        <div className="flex items-start gap-2">
+                          <MapPin className="w-4 h-4 text-flag-blue shrink-0 mt-0.5" />
+                          <dd>{off.address}</dd>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <Clock className="w-4 h-4 text-flag-blue shrink-0 mt-0.5" />
+                          <dd>{off.hours}</dd>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <Phone className="w-4 h-4 text-flag-blue shrink-0 mt-0.5" />
+                          <dd dir="ltr">{off.phone}</dd>
+                        </div>
+                      </dl>
+                    </div>
                   </div>
                 ))}
               </div>

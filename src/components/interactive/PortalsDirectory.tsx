@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
 import type { AudienceKey, SiteDictionary } from "@/data/types";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
+import { assetPath } from "@/lib/assetPath";
 
 interface PortalsDirectoryProps {
   dict: SiteDictionary;
@@ -84,46 +85,58 @@ export function PortalsDirectory({ dict }: PortalsDirectoryProps) {
           return (
             <article
               key={portal.id}
-              className={`bg-paper border p-6 sm:p-7 flex flex-col justify-between gap-6 ${
+              className={`group bg-paper border overflow-hidden flex flex-col ${
                 isActive ? "border-flag-blue" : "border-grey-30"
               }`}
             >
-              <div className="space-y-4">
-                <div className="flex items-center justify-between gap-3">
-                  <span className="font-numeral text-sm">{portal.num}</span>
-                  <Badge variant={portal.status}>
-                    {isActive ? dict.nav.activeBadge : dict.nav.comingSoonBadge}
-                  </Badge>
-                </div>
-
-                <div className="space-y-1">
-                  <h2 className="font-editorial text-2xl font-bold text-wordmark-blue leading-snug">
-                    {portal.title}
-                  </h2>
-                  <p className="font-ui text-xs text-brand-grey" dir={isAr ? "ltr" : "rtl"}>
-                    {portal.altTitle}
-                  </p>
-                </div>
-
-                <p className="font-body text-sm text-ink leading-relaxed">{portal.longDesc}</p>
-
-                <div className="pt-2 border-t border-grey-20">
-                  <p className="font-label text-brand-grey">{portal.audienceLabel}</p>
-                </div>
+              <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                <img
+                  src={assetPath(portal.image)}
+                  alt={portal.title}
+                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                />
               </div>
 
-              <div className="pt-1">
-                {isActive && portal.href ? (
-                  <Button variant="primary" href={portal.href}>
-                    <span>{portal.ctaLabel}</span>
-                    <ArrowIcon className="w-4 h-4" />
-                  </Button>
-                ) : (
-                  <div className="inline-flex items-center gap-2 px-3 py-2 bg-grey-10 border border-grey-30 rounded-[2px] text-xs font-ui text-brand-grey">
-                    <Clock className="w-3.5 h-3.5 shrink-0" />
-                    <span>{portal.ctaLabel}</span>
+              <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between gap-6">
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="font-numeral text-sm">{portal.num}</span>
+                    <Badge variant={portal.status}>
+                      {isActive ? dict.nav.activeBadge : dict.nav.comingSoonBadge}
+                    </Badge>
                   </div>
-                )}
+
+                  <div className="space-y-1">
+                    <h2 className="font-editorial text-2xl font-bold text-wordmark-blue leading-snug">
+                      {portal.title}
+                    </h2>
+                    <p className="font-ui text-xs text-brand-grey" dir={isAr ? "ltr" : "rtl"}>
+                      {portal.altTitle}
+                    </p>
+                  </div>
+
+                  <p className="font-body text-sm text-ink leading-relaxed line-clamp-2">
+                    {portal.longDesc}
+                  </p>
+
+                  <div className="pt-2 border-t border-grey-20">
+                    <p className="font-label text-brand-grey">{portal.audienceLabel}</p>
+                  </div>
+                </div>
+
+                <div className="pt-1">
+                  {isActive && portal.href ? (
+                    <Button variant="primary" href={portal.href}>
+                      <span>{portal.ctaLabel}</span>
+                      <ArrowIcon className="w-4 h-4" />
+                    </Button>
+                  ) : (
+                    <div className="inline-flex items-center gap-2 px-3 py-2 bg-grey-10 border border-grey-30 rounded-[2px] text-xs font-ui text-brand-grey">
+                      <Clock className="w-3.5 h-3.5 shrink-0" />
+                      <span>{portal.ctaLabel}</span>
+                    </div>
+                  )}
+                </div>
               </div>
             </article>
           );
