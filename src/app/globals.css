@@ -1,26 +1,139 @@
 @import "tailwindcss";
+@import "@fontsource/noto-naskh-arabic/400.css";
+@import "@fontsource/noto-naskh-arabic/500.css";
+@import "@fontsource/noto-naskh-arabic/600.css";
+@import "@fontsource/noto-naskh-arabic/700.css";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Strict EU.C.C.A Brand Palette — Guidelines pp. 11–12 */
+  --eucca-flag-blue: #04218a;
+  --eucca-flag-blue-80: #364da1;
+  --eucca-flag-blue-60: #687ab9;
+  --eucca-flag-blue-40: #9ba6d0;
+  --eucca-flag-blue-20: #cdd3e8;
+
+  --eucca-wordmark-blue: #051e77;
+
+  --eucca-grey: #636463;
+  --eucca-grey-80: #828382;
+  --eucca-grey-60: #a1a2a1;
+  --eucca-grey-40: #c1c1c1;
+  --eucca-grey-30: #d0d1d0;
+  --eucca-grey-20: #e0e0e0;
+  --eucca-grey-10: #f4f4f4;
+
+  /* Accent ONLY — never a background fill, never tinted */
+  --eucca-gold: #fdce13;
+
+  --eucca-paper: #ffffff;
+  --eucca-ink: #111111;
+
+  /* Typography Families — Exact Guidelines Colophon (p. 22) + Matched Arabic Pairing */
+  --font-en-serif: var(--font-pagella), "TeX Gyre Pagella", "Palatino Linotype", "Palatino", Georgia, serif;
+  --font-en-sans: var(--font-heros), "TeX Gyre Heros", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-ar-serif: "Noto Naskh Arabic", Georgia, serif;
+  --font-ar-sans: "IBM Plex Sans Arabic", sans-serif;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-flag-blue: #04218a;
+  --color-flag-blue-80: #364da1;
+  --color-flag-blue-60: #687ab9;
+  --color-flag-blue-40: #9ba6d0;
+  --color-flag-blue-20: #cdd3e8;
+  --color-wordmark-blue: #051e77;
+  --color-brand-grey: #636463;
+  --color-grey-80: #828382;
+  --color-grey-60: #a1a2a1;
+  --color-grey-40: #c1c1c1;
+  --color-grey-30: #d0d1d0;
+  --color-grey-20: #e0e0e0;
+  --color-grey-10: #f4f4f4;
+  --color-brand-gold: #fdce13;
+  --color-paper: #ffffff;
+  --color-ink: #111111;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--eucca-paper);
+  color: var(--eucca-ink);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--eucca-paper);
+  color: var(--eucca-ink);
+  font-family: var(--font-en-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Automatic LTR / RTL Typography Roles (Guidelines p. 13–14) */
+.font-display,
+.font-editorial {
+  font-family: var(--font-en-serif);
+}
+[dir="rtl"] .font-display,
+[dir="rtl"] .font-editorial {
+  font-family: var(--font-ar-serif);
+}
+
+.font-body {
+  font-family: var(--font-en-serif);
+  line-height: 1.625;
+}
+[dir="rtl"] .font-body {
+  font-family: var(--font-ar-sans);
+  line-height: 1.8;
+}
+
+.font-ui {
+  font-family: var(--font-en-sans);
+}
+[dir="rtl"] .font-ui {
+  font-family: var(--font-ar-sans);
+}
+
+.font-label {
+  font-family: var(--font-en-sans);
+  font-size: 0.6875rem; /* 11px */
+  line-height: 1.27;
+  letter-spacing: 0.15em; /* +150 tracking per Guidelines p. 14 */
+  text-transform: uppercase;
+}
+[dir="rtl"] .font-label {
+  font-family: var(--font-ar-sans);
+  font-size: 0.75rem; /* 12px */
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 500;
+}
+
+.font-numeral {
+  font-family: var(--font-en-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--eucca-flag-blue);
+}
+[dir="rtl"] .font-numeral {
+  font-family: var(--font-ar-sans);
+  letter-spacing: 0;
+}
+
+/* WCAG 2.1 AA Focus Visibility */
+:focus-visible {
+  outline: 2px solid var(--eucca-flag-blue);
+  outline-offset: 2px;
+}
+
+.bg-flag-blue :focus-visible,
+.bg-wordmark-blue :focus-visible {
+  outline-color: var(--eucca-paper);
 }
