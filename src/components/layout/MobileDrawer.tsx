@@ -36,13 +36,13 @@ export function MobileDrawer({ dict, isOpen, onClose }: MobileDrawerProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-ink/40 flex justify-end lg:hidden"
+      className="fixed inset-0 z-50 bg-ink/40 flex justify-end lg:hidden eucca-backdrop-in"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
     >
       <div
-        className="w-full max-w-[390px] bg-paper h-full flex flex-col border-s border-grey-30 overflow-y-auto"
+        className="w-full max-w-[390px] bg-paper h-full flex flex-col border-s border-grey-30 overflow-y-auto eucca-fade-in"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="h-[68px] px-4 flex items-center justify-between border-b border-grey-30 shrink-0">

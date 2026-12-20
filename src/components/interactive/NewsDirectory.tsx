@@ -34,19 +34,19 @@ export function NewsDirectory({ dict }: NewsDirectoryProps) {
     <div className="space-y-12">
       {/* Featured Story */}
       {featured && (
-        <article className="bg-paper border border-grey-30 grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
+        <article className="group eucca-card bg-paper border border-grey-30 grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
           <div className="lg:col-span-6 aspect-video lg:aspect-auto overflow-hidden bg-grey-10">
             {featured.image && (
               <img
                 src={assetPath(featured.image)}
                 alt={featured.title}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover eucca-img-zoom"
               />
             )}
           </div>
           <div className="lg:col-span-6 p-6 sm:p-10 flex flex-col justify-between gap-6">
             <div className="space-y-4">
-              <div className="w-12 h-[3px] bg-brand-gold" />
+              <div className="w-12 h-[3px] bg-brand-gold eucca-gold-bar" />
               <div className="flex flex-wrap items-center gap-3">
                 <Badge variant="active">{featured.category}</Badge>
                 <span className="font-ui text-xs text-brand-grey inline-flex items-center gap-1">
@@ -55,7 +55,7 @@ export function NewsDirectory({ dict }: NewsDirectoryProps) {
                 </span>
                 <span className="font-ui text-xs text-brand-grey">· {featured.readTime}</span>
               </div>
-              <h2 className="font-display text-2xl sm:text-3xl font-bold text-wordmark-blue leading-snug">
+              <h2 className="font-display text-2xl sm:text-3xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                 {featured.title}
               </h2>
               <p className="font-body text-ink leading-relaxed">{featured.excerpt}</p>
@@ -63,7 +63,7 @@ export function NewsDirectory({ dict }: NewsDirectoryProps) {
             <div>
               <Button variant="primary" href={`/${dict.locale}/news/sample-article/`}>
                 <span>{isAr ? "اقرأ المقال كاملاً" : "Read Full Story"}</span>
-                <ArrowIcon className="w-4 h-4" />
+                <ArrowIcon className="w-4 h-4 eucca-link-arrow" />
               </Button>
             </div>
           </div>
@@ -108,7 +108,7 @@ export function NewsDirectory({ dict }: NewsDirectoryProps) {
             return (
               <article
                 key={item.id}
-                className="bg-paper border border-grey-30 flex flex-col justify-between overflow-hidden"
+                className="group eucca-card bg-paper border border-grey-30 flex flex-col justify-between overflow-hidden"
               >
                 <div>
                   {item.image && (
@@ -116,7 +116,7 @@ export function NewsDirectory({ dict }: NewsDirectoryProps) {
                       <img
                         src={assetPath(item.image)}
                         alt={item.title}
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-cover eucca-img-zoom"
                       />
                     </div>
                   )}
@@ -125,7 +125,7 @@ export function NewsDirectory({ dict }: NewsDirectoryProps) {
                       <span className="font-label text-flag-blue font-bold">{item.category}</span>
                       <span className="font-ui text-xs text-brand-grey">{item.date}</span>
                     </div>
-                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
+                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                       <Link href={href} className="hover:underline">
                         {item.title}
                       </Link>
@@ -140,7 +140,7 @@ export function NewsDirectory({ dict }: NewsDirectoryProps) {
                     className="font-bold text-flag-blue inline-flex items-center gap-1 hover:text-wordmark-blue"
                   >
                     <span>{isAr ? "اقرأ المزيد" : "Read more"}</span>
-                    <ArrowIcon className="w-3.5 h-3.5" />
+                    <ArrowIcon className="w-3.5 h-3.5 eucca-link-arrow" />
                   </Link>
                 </div>
               </article>

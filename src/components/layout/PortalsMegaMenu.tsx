@@ -27,14 +27,14 @@ export function PortalsMegaMenu({ dict, isOpen, onClose }: PortalsMegaMenuProps)
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-ink/30 flex items-start justify-center pt-28 lg:pt-44 px-4"
+      className="fixed inset-0 z-50 bg-ink/30 flex items-start justify-center pt-28 lg:pt-44 px-4 eucca-backdrop-in"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-label={dict.nav.megaTitle}
     >
       <div
-        className="w-full max-w-[1120px] bg-paper border border-flag-blue p-6 sm:p-8 max-h-[80vh] overflow-y-auto"
+        className="w-full max-w-[1120px] bg-paper border border-flag-blue p-6 sm:p-8 max-h-[80vh] overflow-y-auto eucca-fade-in"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between gap-4 pb-5 mb-5 border-b border-grey-30">
@@ -54,11 +54,11 @@ export function PortalsMegaMenu({ dict, isOpen, onClose }: PortalsMegaMenuProps)
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           {dict.portals.map((portal) => {
             const inner = (
-              <div className="flex items-center justify-between gap-4 p-3.5 bg-grey-10 border border-grey-30 hover:border-flag-blue transition-colors h-full">
+              <div className="group eucca-card-subtle flex items-center justify-between gap-4 p-3.5 bg-grey-10 border border-grey-30 h-full">
                 <div className="space-y-0.5 min-w-0">
                   <div className="flex items-center gap-2">
                     <span className="font-numeral">{portal.num}</span>
-                    <p className="font-editorial text-lg font-bold text-wordmark-blue truncate">
+                    <p className="font-editorial text-lg font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors truncate">
                       {portal.title}
                     </p>
                   </div>
@@ -70,7 +70,7 @@ export function PortalsMegaMenu({ dict, isOpen, onClose }: PortalsMegaMenuProps)
                   <Badge variant={portal.status === "active" ? "active" : "coming-soon"}>
                     {portal.status === "active" ? dict.nav.activeBadge : dict.nav.comingSoonBadge}
                   </Badge>
-                  {portal.href && <ArrowIcon className="w-4 h-4 text-flag-blue" />}
+                  {portal.href && <ArrowIcon className="w-4 h-4 text-flag-blue eucca-link-arrow" />}
                 </div>
               </div>
             );

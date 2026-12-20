@@ -118,14 +118,14 @@ export function SearchModal({ dict, isOpen, onClose }: SearchModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-ink/50 flex items-start justify-center pt-16 sm:pt-24 px-4"
+      className="fixed inset-0 z-50 bg-ink/50 flex items-start justify-center pt-16 sm:pt-24 px-4 eucca-backdrop-in"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-label={isAr ? "البحث في البوابة" : "Search EU.C.C.A"}
     >
       <div
-        className="w-full max-w-[720px] bg-paper border border-flag-blue border-t-[3px] border-t-brand-gold max-h-[82vh] flex flex-col overflow-hidden"
+        className="w-full max-w-[720px] bg-paper border border-flag-blue border-t-[3px] border-t-brand-gold max-h-[82vh] flex flex-col overflow-hidden eucca-fade-in"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Search Input Header */}
@@ -167,7 +167,7 @@ export function SearchModal({ dict, isOpen, onClose }: SearchModalProps) {
                       key={term}
                       type="button"
                       onClick={() => setQuery(term)}
-                      className="font-ui px-3.5 py-2 text-xs font-bold bg-grey-10 text-wordmark-blue border border-grey-30 hover:border-flag-blue rounded-[2px] cursor-pointer transition-colors"
+                      className="font-ui px-3.5 py-2 text-xs font-bold bg-grey-10 text-wordmark-blue border border-grey-30 hover:border-flag-blue hover:-translate-y-px rounded-[2px] cursor-pointer transition-all duration-150"
                     >
                       {term}
                     </button>
@@ -185,10 +185,10 @@ export function SearchModal({ dict, isOpen, onClose }: SearchModalProps) {
                       key={s.href}
                       href={s.href}
                       onClick={onClose}
-                      className="p-3.5 bg-paper border border-grey-30 hover:border-flag-blue flex items-center justify-between gap-3 transition-colors"
+                      className="group eucca-card-subtle p-3.5 bg-paper border border-grey-30 flex items-center justify-between gap-3"
                     >
-                      <span className="font-ui text-sm font-bold text-wordmark-blue">{s.label}</span>
-                      <ArrowIcon className="w-4 h-4 text-flag-blue shrink-0" />
+                      <span className="font-ui text-sm font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">{s.label}</span>
+                      <ArrowIcon className="w-4 h-4 text-flag-blue shrink-0 eucca-link-arrow" />
                     </Link>
                   ))}
                 </div>
@@ -225,15 +225,15 @@ export function SearchModal({ dict, isOpen, onClose }: SearchModalProps) {
                         key={hit.id}
                         href={hit.href}
                         onClick={onClose}
-                        className="p-3.5 bg-paper hover:bg-grey-10 flex items-center justify-between gap-4 transition-colors"
+                        className="group p-3.5 bg-paper hover:bg-grey-10 flex items-center justify-between gap-4 transition-colors"
                       >
                         <div className="min-w-0 space-y-0.5">
-                          <p className="font-editorial text-base font-bold text-wordmark-blue truncate">
+                          <p className="font-editorial text-base font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors truncate">
                             {hit.title}
                           </p>
                           <p className="font-ui text-xs text-brand-grey truncate">{hit.subtitle}</p>
                         </div>
-                        <ArrowIcon className="w-4 h-4 text-flag-blue shrink-0" />
+                        <ArrowIcon className="w-4 h-4 text-flag-blue shrink-0 eucca-link-arrow" />
                       </Link>
                     ))}
                   </div>

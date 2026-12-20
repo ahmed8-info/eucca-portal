@@ -47,18 +47,18 @@ export default async function BranchesPage({
             {content.subsites.map((s) => (
               <div
                 key={s.num}
-                className="group bg-paper border border-grey-30 overflow-hidden flex flex-col"
+                className="group eucca-card bg-paper border border-grey-30 overflow-hidden flex flex-col"
               >
                 <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
                   <img
                     src={assetPath(s.image)}
                     alt={s.title}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <div className="p-6 space-y-3">
                   <span className="font-numeral">{s.num}</span>
-                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{s.title}</h3>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">{s.title}</h3>
                   <p className="font-body text-sm text-ink">{s.desc}</p>
                 </div>
               </div>

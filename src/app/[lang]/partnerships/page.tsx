@@ -62,7 +62,7 @@ export default async function PartnershipsPage({
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.whyPillars.map((p) => (
-              <div key={p.num} className="bg-grey-10 border border-grey-30 p-6 space-y-2.5">
+              <div key={p.num} className="eucca-card-subtle bg-grey-10 border border-grey-30 p-6 space-y-2.5">
                 <span className="font-numeral">{p.num}</span>
                 <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{p.title}</h3>
                 <p className="font-body text-sm text-ink">{p.desc}</p>
@@ -82,7 +82,7 @@ export default async function PartnershipsPage({
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {content.partnerTypes.map((pt) => (
-              <div key={pt.num} className="bg-paper border border-grey-30 p-5 space-y-2.5">
+              <div key={pt.num} className="eucca-card-subtle bg-paper border border-grey-30 p-5 space-y-2.5">
                 <span className="font-numeral">{pt.num}</span>
                 <h3 className="font-editorial text-lg font-bold text-wordmark-blue leading-snug">
                   {pt.title}
@@ -106,7 +106,7 @@ export default async function PartnershipsPage({
             {content.models.map((m, idx) => (
               <div
                 key={m.num}
-                className={`group bg-paper border overflow-hidden flex flex-col ${
+                className={`group eucca-card bg-paper border overflow-hidden flex flex-col ${
                   idx === 0
                     ? "border-flag-blue border-t-[3px] border-t-brand-gold"
                     : "border-grey-30 border-t-[3px] border-t-flag-blue"
@@ -116,7 +116,7 @@ export default async function PartnershipsPage({
                   <img
                     src={assetPath(m.image)}
                     alt={m.title}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <div className="p-6 space-y-3">
@@ -124,7 +124,7 @@ export default async function PartnershipsPage({
                     <span className="font-numeral">{m.num}</span>
                     <span className="font-ui text-xs text-brand-grey">{m.format}</span>
                   </div>
-                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{m.title}</h3>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">{m.title}</h3>
                   <p className="font-body text-sm text-ink">{m.desc}</p>
                 </div>
               </div>
@@ -145,7 +145,7 @@ export default async function PartnershipsPage({
             {content.partnersList.map((inst) => (
               <div
                 key={inst.name}
-                className="bg-paper border border-grey-30 p-5 flex flex-col items-start gap-2.5"
+                className="eucca-card-subtle bg-paper border border-grey-30 p-5 flex flex-col items-start gap-2.5"
               >
                 <span
                   dir="ltr"

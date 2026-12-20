@@ -29,10 +29,10 @@ export function SectionHeader({
       {linkLabel && linkHref && (
         <Link
           href={linkHref}
-          className="font-ui inline-flex items-center gap-1.5 text-sm font-bold text-flag-blue hover:text-wordmark-blue transition-colors shrink-0"
+          className="group font-ui inline-flex items-center gap-1.5 text-sm font-bold text-flag-blue hover:text-wordmark-blue transition-colors shrink-0"
         >
           <span>{linkLabel}</span>
-          <ArrowIcon className="w-4 h-4" />
+          <ArrowIcon className="w-4 h-4 eucca-link-arrow" />
         </Link>
       )}
     </div>

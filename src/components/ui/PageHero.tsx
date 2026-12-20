@@ -11,7 +11,7 @@ interface PageHeroProps {
 export function PageHero({ breadcrumb, title, subtitle, children }: PageHeroProps) {
   return (
     <section className="bg-flag-blue text-paper">
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-14 lg:py-16 space-y-4">
+      <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-14 lg:py-16 space-y-4 eucca-fade-in">
         <div className="w-16 h-[3px] bg-brand-gold" />
         <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2">
           {breadcrumb.map((item, idx) => (

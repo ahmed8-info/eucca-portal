@@ -75,7 +75,7 @@ export function GlobalHeader({ dict }: GlobalHeaderProps) {
               <button
                 type="button"
                 onClick={() => setLangOpen(true)}
-                className="font-ui inline-flex items-center gap-1.5 px-2.5 py-1 text-xs border border-paper/60 hover:border-paper rounded-[2px] transition-colors cursor-pointer"
+                className="font-ui inline-flex items-center gap-1.5 px-2.5 py-1 text-xs border border-paper/60 hover:border-paper hover:bg-paper/10 rounded-[2px] transition-colors cursor-pointer"
               >
                 <Globe className="w-3.5 h-3.5" />
                 <span>{dict.nav.switchLang}</span>
@@ -84,7 +84,7 @@ export function GlobalHeader({ dict }: GlobalHeaderProps) {
               <button
                 type="button"
                 onClick={() => setSearchOpen(true)}
-                className="font-ui inline-flex items-center gap-1.5 text-xs text-paper/90 hover:text-paper transition-colors cursor-pointer"
+                className="font-ui inline-flex items-center gap-1.5 px-2 py-1 text-xs text-paper/90 hover:text-paper hover:bg-paper/10 rounded-[2px] transition-colors cursor-pointer"
               >
                 <Search className="w-3.5 h-3.5" />
                 <span>{dict.nav.search}</span>
@@ -120,10 +120,10 @@ export function GlobalHeader({ dict }: GlobalHeaderProps) {
             <nav aria-label="Primary" className="hidden lg:flex items-center gap-6">
               <Link
                 href={`${base}/`}
-                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors ${
+                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors duration-200 ${
                   isHomeActive
                     ? "text-flag-blue border-brand-gold"
-                    : "text-wordmark-blue border-transparent hover:text-flag-blue"
+                    : "text-wordmark-blue border-transparent hover:text-flag-blue hover:border-flag-blue/40"
                 }`}
               >
                 {dict.nav.home}
@@ -131,10 +131,10 @@ export function GlobalHeader({ dict }: GlobalHeaderProps) {
 
               <Link
                 href={`${base}/about/`}
-                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors ${
+                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors duration-200 ${
                   isActive("about")
                     ? "text-flag-blue border-brand-gold"
-                    : "text-wordmark-blue border-transparent hover:text-flag-blue"
+                    : "text-wordmark-blue border-transparent hover:text-flag-blue hover:border-flag-blue/40"
                 }`}
               >
                 {dict.nav.about}
@@ -144,10 +144,10 @@ export function GlobalHeader({ dict }: GlobalHeaderProps) {
                 type="button"
                 onClick={() => setMegaOpen((v) => !v)}
                 aria-expanded={megaOpen}
-                className={`font-ui inline-flex items-center gap-1 text-sm font-bold py-2 border-b-2 transition-colors cursor-pointer ${
+                className={`font-ui inline-flex items-center gap-1 text-sm font-bold py-2 border-b-2 transition-colors duration-200 cursor-pointer ${
                   isActive("portals") || megaOpen
                     ? "text-flag-blue border-brand-gold"
-                    : "text-wordmark-blue border-transparent hover:text-flag-blue"
+                    : "text-wordmark-blue border-transparent hover:text-flag-blue hover:border-flag-blue/40"
                 }`}
               >
                 <span>{dict.nav.portals}</span>
@@ -156,10 +156,10 @@ export function GlobalHeader({ dict }: GlobalHeaderProps) {
 
               <Link
                 href={`${base}/branches/`}
-                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors ${
+                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors duration-200 ${
                   isActive("branches") || isActive("cairo")
                     ? "text-flag-blue border-brand-gold"
-                    : "text-wordmark-blue border-transparent hover:text-flag-blue"
+                    : "text-wordmark-blue border-transparent hover:text-flag-blue hover:border-flag-blue/40"
                 }`}
               >
                 {dict.nav.branches}
@@ -167,10 +167,10 @@ export function GlobalHeader({ dict }: GlobalHeaderProps) {
 
               <Link
                 href={`${base}/partnerships/`}
-                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors ${
+                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors duration-200 ${
                   isActive("partnerships")
                     ? "text-flag-blue border-brand-gold"
-                    : "text-wordmark-blue border-transparent hover:text-flag-blue"
+                    : "text-wordmark-blue border-transparent hover:text-flag-blue hover:border-flag-blue/40"
                 }`}
               >
                 {dict.nav.partnerships}
@@ -178,10 +178,10 @@ export function GlobalHeader({ dict }: GlobalHeaderProps) {
 
               <Link
                 href={`${base}/news/`}
-                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors ${
+                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors duration-200 ${
                   isActive("news")
                     ? "text-flag-blue border-brand-gold"
-                    : "text-wordmark-blue border-transparent hover:text-flag-blue"
+                    : "text-wordmark-blue border-transparent hover:text-flag-blue hover:border-flag-blue/40"
                 }`}
               >
                 {dict.nav.news}
@@ -189,10 +189,10 @@ export function GlobalHeader({ dict }: GlobalHeaderProps) {
 
               <Link
                 href={`${base}/contact/`}
-                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors ${
+                className={`font-ui text-sm font-bold py-2 border-b-2 transition-colors duration-200 ${
                   isActive("contact")
                     ? "text-flag-blue border-brand-gold"
-                    : "text-wordmark-blue border-transparent hover:text-flag-blue"
+                    : "text-wordmark-blue border-transparent hover:text-flag-blue hover:border-flag-blue/40"
                 }`}
               >
                 {dict.nav.contact}

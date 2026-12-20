@@ -90,7 +90,7 @@ export function LanguagesHubInteractive({ dict }: LanguagesHubInteractiveProps) 
                 type="button"
                 aria-pressed={active}
                 onClick={() => handleLanguageTileClick(lang.code)}
-                className={`p-3 border rounded-[2px] text-start transition-colors cursor-pointer flex flex-col justify-between gap-2 ${
+                className={`p-3 border rounded-[2px] text-start hover:-translate-y-0.5 hover:shadow-[0_6px_14px_-8px_rgba(4,33,138,0.16)] transition-all duration-200 cursor-pointer flex flex-col justify-between gap-2 ${
                   active
                     ? "bg-flag-blue text-paper border-flag-blue"
                     : hasCourse
@@ -284,7 +284,7 @@ export function LanguagesHubInteractive({ dict }: LanguagesHubInteractiveProps) 
               return (
                 <article
                   key={course.id}
-                  className={`group bg-paper border overflow-hidden flex flex-col ${
+                  className={`group eucca-card bg-paper border overflow-hidden flex flex-col ${
                     course.featured ? "border-flag-blue" : "border-grey-30"
                   }`}
                 >
@@ -292,7 +292,7 @@ export function LanguagesHubInteractive({ dict }: LanguagesHubInteractiveProps) 
                     <img
                       src={assetPath(course.image)}
                       alt={course.title}
-                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                      className="w-full h-full object-cover eucca-img-zoom"
                     />
                   </div>
 
@@ -307,7 +307,7 @@ export function LanguagesHubInteractive({ dict }: LanguagesHubInteractiveProps) 
                       <p className="font-label text-brand-grey">
                         {course.languageName} · {course.branchLabel}
                       </p>
-                      <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
+                      <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                         {course.title}
                       </h3>
                       <div className="space-y-1.5 pt-2 border-t border-grey-20 font-ui text-xs text-ink">
@@ -328,7 +328,7 @@ export function LanguagesHubInteractive({ dict }: LanguagesHubInteractiveProps) 
                       {course.slug ? (
                         <Button variant="primary" href={course.slug} className="w-full">
                           <span>{isAr ? "تفاصيل الدورة والتسجيل" : "View Course Details"}</span>
-                          <ArrowIcon className="w-4 h-4" />
+                          <ArrowIcon className="w-4 h-4 eucca-link-arrow" />
                         </Button>
                       ) : (
                         <>

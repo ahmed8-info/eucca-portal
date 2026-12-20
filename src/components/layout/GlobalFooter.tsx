@@ -21,7 +21,7 @@ export function GlobalFooter({ dict }: GlobalFooterProps) {
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-ui text-paper/80">
           <div className="flex flex-wrap items-center justify-center gap-4">
             {dict.footer.legalLinks.map((lnk) => (
-              <Link key={lnk.href} href={lnk.href} className="hover:text-paper transition-colors">
+              <Link key={lnk.href} href={lnk.href} className="hover:text-paper hover:underline underline-offset-4 transition-colors">
                 {lnk.label}
               </Link>
             ))}
@@ -58,7 +58,7 @@ export function GlobalFooter({ dict }: GlobalFooterProps) {
                   <li key={lnk.href + lnk.label}>
                     <Link
                       href={lnk.href}
-                      className="font-ui text-xs text-paper/85 hover:text-paper transition-colors"
+                      className="font-ui text-xs text-paper/85 hover:text-paper hover:underline underline-offset-4 transition-colors"
                     >
                       {lnk.label}
                     </Link>
@@ -75,7 +75,7 @@ export function GlobalFooter({ dict }: GlobalFooterProps) {
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 font-ui text-xs text-paper/85">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             {dict.footer.legalLinks.map((lnk) => (
-              <Link key={lnk.href} href={lnk.href} className="hover:text-paper transition-colors">
+              <Link key={lnk.href} href={lnk.href} className="hover:text-paper hover:underline underline-offset-4 transition-colors">
                 {lnk.label}
               </Link>
             ))}

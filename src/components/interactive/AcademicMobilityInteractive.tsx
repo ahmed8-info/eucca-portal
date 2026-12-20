@@ -165,7 +165,7 @@ export function AcademicMobilityInteractive({ dict }: AcademicMobilityInteractiv
             return (
               <article
                 key={item.id}
-                className={`group bg-paper border overflow-hidden flex flex-col ${
+                className={`group eucca-card bg-paper border overflow-hidden flex flex-col ${
                   item.featured ? "border-flag-blue" : "border-grey-30"
                 }`}
               >
@@ -173,7 +173,7 @@ export function AcademicMobilityInteractive({ dict }: AcademicMobilityInteractiv
                   <img
                     src={assetPath(item.image)}
                     alt={item.title}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
 
@@ -186,7 +186,7 @@ export function AcademicMobilityInteractive({ dict }: AcademicMobilityInteractiv
                       <span className="font-label text-brand-grey">{item.level}</span>
                     </div>
 
-                    <h3 className="font-editorial text-2xl font-bold text-wordmark-blue leading-snug">
+                    <h3 className="font-editorial text-2xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                       {item.title}
                     </h3>
                     <p className="font-ui text-xs text-brand-grey">{item.hostSummary}</p>
@@ -211,7 +211,7 @@ export function AcademicMobilityInteractive({ dict }: AcademicMobilityInteractiv
                     {item.slug ? (
                       <Button variant="primary" href={item.slug}>
                         <span>{isAr ? "تفاصيل الزمالة والتقديم" : "View Full Fellowship Details"}</span>
-                        <ArrowIcon className="w-4 h-4" />
+                        <ArrowIcon className="w-4 h-4 eucca-link-arrow" />
                       </Button>
                     ) : (
                       <>

@@ -26,7 +26,7 @@ export default async function HomePage({
       <section className="bg-flag-blue text-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-14 lg:py-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-7 space-y-6">
+            <div className="lg:col-span-7 space-y-6 eucca-fade-in">
               <div className="w-16 h-[3px] bg-brand-gold" />
               <p className="font-label text-paper/85">{dict.home.eyebrow}</p>
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-bold leading-[1.12] max-w-3xl">
@@ -47,7 +47,7 @@ export default async function HomePage({
             </div>
 
             <div className="lg:col-span-5">
-              <figure className="space-y-2.5">
+              <figure className="group space-y-2.5">
                 <div className="aspect-video w-full overflow-hidden border border-paper/20 bg-wordmark-blue">
                   <img
                     src={assetPath("/images/hero-europe-architecture.jpg")}
@@ -56,7 +56,7 @@ export default async function HomePage({
                         ? "عمارة مؤسسية أوروبية حديثة بإضاءة طبيعية باردة"
                         : "Contemporary European institutional architecture in calm daylight"
                     }
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <figcaption className="font-label text-paper/75">
@@ -75,7 +75,10 @@ export default async function HomePage({
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-8">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-8">
             {dict.home.kpis.map((kpi) => (
-              <div key={kpi.label} className="space-y-1">
+              <div
+                key={kpi.label}
+                className="space-y-1 p-3 -m-3 border border-transparent hover:border-grey-30 hover:bg-paper hover:-translate-y-0.5 transition-all duration-200"
+              >
                 <p className="font-display text-3xl sm:text-4xl font-bold text-wordmark-blue">
                   <span dir="ltr" className="inline-block">
                     {kpi.value}
@@ -113,7 +116,10 @@ export default async function HomePage({
               <p className="font-label text-brand-grey">{dict.home.principlesTitle}</p>
               <div className="divide-y divide-grey-30 border-y border-grey-30">
                 {dict.home.principles.map((p, idx) => (
-                  <div key={p.title} className="py-5 flex items-start gap-4">
+                  <div
+                    key={p.title}
+                    className="py-5 flex items-start gap-4 hover:bg-grey-10/60 hover:ps-3 transition-all duration-200"
+                  >
                     <span className="font-numeral pt-1 shrink-0">0{idx + 1}</span>
                     <div className="space-y-1">
                       <h3 className="font-editorial text-xl font-bold text-wordmark-blue">
@@ -149,7 +155,7 @@ export default async function HomePage({
                     <img
                       src={assetPath(portal.image)}
                       alt={portal.title}
-                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                      className="w-full h-full object-cover eucca-img-zoom"
                     />
                   </div>
                   <div className="p-4 flex-1 flex flex-col justify-between gap-3">
@@ -160,7 +166,7 @@ export default async function HomePage({
                           {isActive ? dict.nav.activeBadge : dict.nav.comingSoonBadge}
                         </Badge>
                       </div>
-                      <h3 className="font-editorial text-lg font-bold text-wordmark-blue leading-snug">
+                      <h3 className="font-editorial text-lg font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                         {portal.title}
                       </h3>
                       <p className="font-ui text-xs text-ink leading-relaxed line-clamp-2">
@@ -171,7 +177,7 @@ export default async function HomePage({
                       {isActive ? (
                         <>
                           <span>{isAr ? "استكشف" : "Open"}</span>
-                          <ArrowIcon className="w-3.5 h-3.5" />
+                          <ArrowIcon className="w-3.5 h-3.5 eucca-link-arrow" />
                         </>
                       ) : (
                         <span className="text-brand-grey font-normal inline-flex items-center gap-1">
@@ -189,7 +195,7 @@ export default async function HomePage({
                   <Link
                     key={portal.id}
                     href={portal.href}
-                    className="group bg-paper border border-flag-blue overflow-hidden flex flex-col hover:bg-flag-blue-20/20 transition-colors"
+                    className="group eucca-card bg-paper border border-flag-blue overflow-hidden flex flex-col hover:bg-flag-blue-20/15"
                   >
                     {cardInner}
                   </Link>
@@ -199,7 +205,7 @@ export default async function HomePage({
               return (
                 <div
                   key={portal.id}
-                  className="group bg-paper border border-grey-30 overflow-hidden flex flex-col"
+                  className="group eucca-card-subtle bg-paper border border-grey-30 overflow-hidden flex flex-col"
                 >
                   {cardInner}
                 </div>
@@ -222,20 +228,20 @@ export default async function HomePage({
             {dict.home.spotlights.map((spot) => (
               <article
                 key={spot.href}
-                className="bg-paper border border-grey-30 flex flex-col overflow-hidden"
+                className="group eucca-card bg-paper border border-grey-30 flex flex-col overflow-hidden"
               >
                 <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
                   <img
                     src={assetPath(spot.image)}
                     alt={spot.title}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between gap-6">
                   <div className="space-y-3">
-                    <div className="w-10 h-[2px] bg-brand-gold" />
+                    <div className="w-10 h-[2px] bg-brand-gold eucca-gold-bar" />
                     <Badge variant="active">{spot.badge}</Badge>
-                    <h3 className="font-display text-2xl sm:text-3xl font-bold text-wordmark-blue leading-snug">
+                    <h3 className="font-display text-2xl sm:text-3xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                       {spot.title}
                     </h3>
                     <p className="font-body text-sm sm:text-base text-ink">{spot.body}</p>
@@ -243,7 +249,7 @@ export default async function HomePage({
                   <div>
                     <Button variant="primary" href={spot.href}>
                       <span>{spot.cta}</span>
-                      <ArrowIcon className="w-4 h-4" />
+                      <ArrowIcon className="w-4 h-4 eucca-link-arrow" />
                     </Button>
                   </div>
                 </div>
@@ -270,18 +276,18 @@ export default async function HomePage({
               return (
                 <div
                   key={reg.title}
-                  className="group bg-paper border border-grey-30 overflow-hidden flex flex-col"
+                  className="group eucca-card-subtle bg-paper border border-grey-30 overflow-hidden flex flex-col"
                 >
                   <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
                     <img
                       src={assetPath(reg.image)}
                       alt={reg.title}
-                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                      className="w-full h-full object-cover eucca-img-zoom"
                     />
                   </div>
                   <div className="p-6 space-y-3">
                     <Icon className="w-5 h-5 text-flag-blue" />
-                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue">
+                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">
                       {reg.title}
                     </h3>
                     <p className="font-body text-sm text-ink">{reg.desc}</p>
@@ -331,7 +337,7 @@ export default async function HomePage({
               <Link
                 key={item.step}
                 href={item.href}
-                className={`group bg-paper border overflow-hidden flex flex-col hover:bg-flag-blue-20/20 transition-colors ${
+                className={`group eucca-card bg-paper border overflow-hidden flex flex-col hover:bg-flag-blue-20/15 ${
                   idx === 0
                     ? "border-flag-blue border-t-[3px] border-t-brand-gold"
                     : "border-grey-30 border-t-[3px] border-t-flag-blue"
@@ -341,7 +347,7 @@ export default async function HomePage({
                   <img
                     src={assetPath(item.image)}
                     alt={item.title}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <div className="p-5 flex-1 flex flex-col justify-between gap-4">
@@ -350,14 +356,14 @@ export default async function HomePage({
                       <span className="font-numeral">{item.step}</span>
                       <span className="font-label text-brand-grey">{item.tag}</span>
                     </div>
-                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue">
+                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">
                       {item.title}
                     </h3>
                     <p className="font-body text-sm text-ink line-clamp-2">{item.desc}</p>
                   </div>
                   <div className="pt-2 border-t border-grey-20 font-ui text-xs font-bold text-flag-blue inline-flex items-center gap-1.5">
                     <span>{isAr ? "اكتشف المزيد" : "Explore"}</span>
-                    <ArrowIcon className="w-3.5 h-3.5" />
+                    <ArrowIcon className="w-3.5 h-3.5 eucca-link-arrow" />
                   </div>
                 </div>
               </Link>
@@ -393,7 +399,7 @@ export default async function HomePage({
               return (
                 <article
                   key={item.id}
-                  className="bg-paper border border-grey-30 flex flex-col justify-between overflow-hidden"
+                  className="group eucca-card bg-paper border border-grey-30 flex flex-col justify-between overflow-hidden"
                 >
                   <div>
                     {item.image && (
@@ -401,7 +407,7 @@ export default async function HomePage({
                         <img
                           src={assetPath(item.image)}
                           alt={item.title}
-                          className="w-full h-full object-cover"
+                          className="w-full h-full object-cover eucca-img-zoom"
                         />
                       </div>
                     )}
@@ -413,7 +419,7 @@ export default async function HomePage({
                           {item.date}
                         </span>
                       </div>
-                      <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
+                      <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                         <Link href={targetHref} className="hover:underline">
                           {item.title}
                         </Link>
@@ -428,7 +434,7 @@ export default async function HomePage({
                       className="font-bold text-flag-blue inline-flex items-center gap-1 hover:text-wordmark-blue"
                     >
                       <span>{isAr ? "اقرأ المزيد" : "Read more"}</span>
-                      <ArrowIcon className="w-3.5 h-3.5" />
+                      <ArrowIcon className="w-3.5 h-3.5 eucca-link-arrow" />
                     </Link>
                   </div>
                 </article>

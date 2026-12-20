@@ -94,13 +94,13 @@ export default async function CairoBranchPage({
             {cairoCourses.map((course) => (
               <article
                 key={course.id}
-                className="group bg-paper border border-flag-blue overflow-hidden flex flex-col"
+                className="group eucca-card bg-paper border border-flag-blue overflow-hidden flex flex-col"
               >
                 <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
                   <img
                     src={assetPath(course.image)}
                     alt={course.title}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <div className="p-6 flex-1 flex flex-col justify-between gap-5">
@@ -109,7 +109,7 @@ export default async function CairoBranchPage({
                       <Badge variant="cefr">{course.level}</Badge>
                       <Badge variant="active">{course.modeLabel}</Badge>
                     </div>
-                    <h3 className="font-editorial text-2xl font-bold text-wordmark-blue">
+                    <h3 className="font-editorial text-2xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">
                       {course.title}
                     </h3>
                     <div className="flex flex-wrap gap-4 font-ui text-xs text-ink pt-2 border-t border-grey-20">
@@ -148,13 +148,13 @@ export default async function CairoBranchPage({
             {content.events.map((ev) => (
               <article
                 key={ev.title}
-                className="group bg-grey-10 border border-grey-30 overflow-hidden flex flex-col"
+                className="group eucca-card bg-grey-10 border border-grey-30 overflow-hidden flex flex-col"
               >
                 <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
                   <img
                     src={assetPath(ev.image)}
                     alt={ev.title}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <div className="p-5 sm:p-6 space-y-3">
@@ -162,7 +162,7 @@ export default async function CairoBranchPage({
                     <Badge variant="active">{ev.category}</Badge>
                     <span className="font-ui text-xs font-bold text-flag-blue">{ev.date}</span>
                   </div>
-                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                     {ev.title}
                   </h3>
                   <p className="font-ui text-xs text-brand-grey inline-flex items-center gap-1.5">
@@ -243,7 +243,7 @@ export default async function CairoBranchPage({
             {content.consularServices.map((c) => (
               <div
                 key={c.num}
-                className="bg-paper border border-grey-30 border-t-[3px] border-t-flag-blue p-6 space-y-2.5"
+                className="eucca-card-subtle bg-paper border border-grey-30 border-t-[3px] border-t-flag-blue p-6 space-y-2.5"
               >
                 <span className="font-numeral">{c.num}</span>
                 <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{c.title}</h3>
@@ -264,7 +264,7 @@ export default async function CairoBranchPage({
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.team.map((member) => (
-              <div key={member.name} className="bg-paper border border-grey-30 p-6 space-y-4">
+              <div key={member.name} className="eucca-card-subtle bg-paper border border-grey-30 p-6 space-y-4">
                 <div className="flex items-center gap-3">
                   <div className="w-11 h-11 bg-flag-blue text-paper flex items-center justify-center font-ui text-sm font-bold shrink-0">
                     {member.initials}

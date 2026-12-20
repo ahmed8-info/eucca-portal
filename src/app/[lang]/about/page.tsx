@@ -87,7 +87,7 @@ export default async function AboutPage({
           <p className="font-body text-ink max-w-3xl">{content.multiBody}</p>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             {content.multiStats.map((st) => (
-              <div key={st.label} className="bg-paper border border-grey-30 p-6 space-y-1">
+              <div key={st.label} className="eucca-card-subtle bg-paper border border-grey-30 p-6 space-y-1">
                 <p className="font-display text-4xl font-bold text-flag-blue">
                   <span dir="ltr" className="inline-block">
                     {st.value}
@@ -115,7 +115,7 @@ export default async function AboutPage({
             {content.archTiers.map((t, idx) => (
               <div
                 key={t.tier}
-                className={`group bg-paper border overflow-hidden flex flex-col ${
+                className={`group eucca-card bg-paper border overflow-hidden flex flex-col ${
                   idx === 0
                     ? "border-flag-blue border-t-[3px] border-t-brand-gold"
                     : "border-grey-30 border-t-[3px] border-t-flag-blue"
@@ -125,7 +125,7 @@ export default async function AboutPage({
                   <img
                     src={assetPath(t.image)}
                     alt={t.title}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <div className="p-6 space-y-3">
@@ -135,7 +135,7 @@ export default async function AboutPage({
                       {t.count}
                     </Badge>
                   </div>
-                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{t.title}</h3>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">{t.title}</h3>
                   <p className="font-body text-sm text-ink">{t.desc}</p>
                 </div>
               </div>
@@ -194,7 +194,7 @@ export default async function AboutPage({
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.councilBodies.map((p) => (
-              <div key={p.num} className="bg-paper border border-grey-30 p-6 space-y-3">
+              <div key={p.num} className="eucca-card-subtle bg-paper border border-grey-30 p-6 space-y-3">
                 <span className="font-numeral text-sm">{p.num}</span>
                 <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{p.title}</h3>
                 <p className="font-body text-sm text-ink">{p.desc}</p>
@@ -215,7 +215,7 @@ export default async function AboutPage({
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.standards.map((std) => (
-              <div key={std.code} className="bg-paper border border-grey-30 p-6 space-y-3">
+              <div key={std.code} className="eucca-card-subtle bg-paper border border-grey-30 p-6 space-y-3">
                 <Badge variant="cefr">{std.code}</Badge>
                 <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{std.title}</h3>
                 <p className="font-body text-sm text-ink">{std.desc}</p>

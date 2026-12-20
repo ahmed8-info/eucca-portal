@@ -65,7 +65,7 @@ export function PortalsDirectory({ dict }: PortalsDirectoryProps) {
                 type="button"
                 aria-pressed={active}
                 onClick={() => setSelectedAudience(key)}
-                className={`font-ui px-3.5 py-2 text-xs font-bold rounded-[2px] border transition-colors cursor-pointer ${
+                className={`font-ui px-3.5 py-2 text-xs font-bold rounded-[2px] border hover:-translate-y-px transition-all duration-150 cursor-pointer ${
                   active
                     ? "bg-flag-blue text-paper border-flag-blue"
                     : "bg-paper text-wordmark-blue border-grey-30 hover:border-flag-blue"
@@ -85,15 +85,15 @@ export function PortalsDirectory({ dict }: PortalsDirectoryProps) {
           return (
             <article
               key={portal.id}
-              className={`group bg-paper border overflow-hidden flex flex-col ${
-                isActive ? "border-flag-blue" : "border-grey-30"
-              }`}
+              className={`group ${
+                isActive ? "eucca-card border-flag-blue" : "eucca-card-subtle border-grey-30"
+              } bg-paper border overflow-hidden flex flex-col`}
             >
               <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
                 <img
                   src={assetPath(portal.image)}
                   alt={portal.title}
-                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  className="w-full h-full object-cover eucca-img-zoom"
                 />
               </div>
 
@@ -107,7 +107,7 @@ export function PortalsDirectory({ dict }: PortalsDirectoryProps) {
                   </div>
 
                   <div className="space-y-1">
-                    <h2 className="font-editorial text-2xl font-bold text-wordmark-blue leading-snug">
+                    <h2 className="font-editorial text-2xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                       {portal.title}
                     </h2>
                     <p className="font-ui text-xs text-brand-grey" dir={isAr ? "ltr" : "rtl"}>
@@ -128,7 +128,7 @@ export function PortalsDirectory({ dict }: PortalsDirectoryProps) {
                   {isActive && portal.href ? (
                     <Button variant="primary" href={portal.href}>
                       <span>{portal.ctaLabel}</span>
-                      <ArrowIcon className="w-4 h-4" />
+                      <ArrowIcon className="w-4 h-4 eucca-link-arrow" />
                     </Button>
                   ) : (
                     <div className="inline-flex items-center gap-2 px-3 py-2 bg-grey-10 border border-grey-30 rounded-[2px] text-xs font-ui text-brand-grey">

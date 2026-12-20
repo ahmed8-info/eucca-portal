@@ -125,7 +125,7 @@ export default async function SampleArticlePage({
             {related.map((item) => (
               <article
                 key={item.id}
-                className="group bg-paper border border-grey-30 overflow-hidden flex flex-col justify-between"
+                className="group eucca-card bg-paper border border-grey-30 overflow-hidden flex flex-col justify-between"
               >
                 <div>
                   {item.image && (
@@ -133,7 +133,7 @@ export default async function SampleArticlePage({
                       <img
                         src={assetPath(item.image)}
                         alt={item.title}
-                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                        className="w-full h-full object-cover eucca-img-zoom"
                       />
                     </div>
                   )}
@@ -142,7 +142,7 @@ export default async function SampleArticlePage({
                       <span className="font-label text-flag-blue font-bold">{item.category}</span>
                       <span className="font-ui text-xs text-brand-grey">{item.date}</span>
                     </div>
-                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue leading-snug">
+                    <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
                       <Link href={`/${locale}/news/`} className="hover:underline">
                         {item.title}
                       </Link>
@@ -156,7 +156,7 @@ export default async function SampleArticlePage({
                     className="font-ui text-xs font-bold text-flag-blue inline-flex items-center gap-1"
                   >
                     <span>{isAr ? "العودة للأخبار" : "View Newsroom"}</span>
-                    <ArrowIcon className="w-3.5 h-3.5" />
+                    <ArrowIcon className="w-3.5 h-3.5 eucca-link-arrow" />
                   </Link>
                 </div>
               </article>

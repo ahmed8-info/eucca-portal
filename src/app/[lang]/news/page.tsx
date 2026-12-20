@@ -57,7 +57,7 @@ export default async function NewsPage({
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.pressItems.map((item) => (
-              <div key={item.title} className="bg-paper border border-grey-30 p-6 space-y-2">
+              <div key={item.title} className="eucca-card-subtle bg-paper border border-grey-30 p-6 space-y-2">
                 <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{item.title}</h3>
                 <p className="font-ui text-sm text-ink leading-relaxed">{item.desc}</p>
               </div>

@@ -40,14 +40,14 @@ export function LanguageSwitcherModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-ink/40 flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-ink/40 flex items-center justify-center p-4 eucca-backdrop-in"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-label={dict.nav.langModalTitle}
     >
       <div
-        className="w-full max-w-[740px] bg-paper border border-flag-blue p-6 sm:p-8 max-h-[90vh] overflow-y-auto space-y-6"
+        className="w-full max-w-[740px] bg-paper border border-flag-blue p-6 sm:p-8 max-h-[90vh] overflow-y-auto space-y-6 eucca-fade-in"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4 pb-4 border-b border-grey-30">
@@ -74,7 +74,7 @@ export function LanguageSwitcherModal({
               href={swapLocalePath("en")}
               onClick={onClose}
               dir="ltr"
-              className={`flex items-center justify-between p-4 border transition-colors ${
+              className={`eucca-card-subtle flex items-center justify-between p-4 border ${
                 dict.locale === "en"
                   ? "bg-flag-blue text-paper border-flag-blue"
                   : "bg-grey-10 text-wordmark-blue border-flag-blue hover:bg-flag-blue-20/40"
@@ -93,7 +93,7 @@ export function LanguageSwitcherModal({
               href={swapLocalePath("ar")}
               onClick={onClose}
               dir="rtl"
-              className={`flex items-center justify-between p-4 border transition-colors ${
+              className={`eucca-card-subtle flex items-center justify-between p-4 border ${
                 dict.locale === "ar"
                   ? "bg-flag-blue text-paper border-flag-blue"
                   : "bg-grey-10 text-wordmark-blue border-flag-blue hover:bg-flag-blue-20/40"

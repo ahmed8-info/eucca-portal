@@ -108,7 +108,7 @@ export default async function ScholarshipDetailPage({
                 />
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {content.benefits.map((b) => (
-                    <div key={b.num} className="bg-grey-10 border border-grey-30 p-5 space-y-2">
+                    <div key={b.num} className="eucca-card-subtle bg-grey-10 border border-grey-30 p-5 space-y-2">
                       <span className="font-numeral">{b.num}</span>
                       <h3 className="font-editorial text-lg font-bold text-wordmark-blue">
                         {b.title}
@@ -147,7 +147,7 @@ export default async function ScholarshipDetailPage({
                   {content.timeline.map((t) => (
                     <div
                       key={t.step}
-                      className="bg-paper border border-grey-30 border-t-[3px] border-t-flag-blue p-5 space-y-1.5"
+                      className="eucca-card-subtle bg-paper border border-grey-30 border-t-[3px] border-t-flag-blue p-5 space-y-1.5"
                     >
                       <div className="flex items-center justify-between gap-2">
                         <span className="font-label text-flag-blue font-bold">{t.step}</span>

@@ -99,13 +99,13 @@ export default async function AcademicMobilityPage({
             {content.universities.map((u) => (
               <div
                 key={u.name}
-                className="group bg-grey-10 border border-grey-30 overflow-hidden flex flex-col"
+                className="group eucca-card bg-grey-10 border border-grey-30 overflow-hidden flex flex-col"
               >
                 <div className="aspect-[16/10] w-full overflow-hidden bg-grey-10 border-b border-grey-30">
                   <img
                     src={assetPath(u.image)}
                     alt={u.name}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <div className="p-5 flex-1 flex flex-col justify-between gap-3">
@@ -114,7 +114,7 @@ export default async function AcademicMobilityPage({
                       <Building2 className="w-4 h-4 text-flag-blue" />
                       <Badge variant="planned">{u.country}</Badge>
                     </div>
-                    <h3 className="font-editorial text-lg font-bold text-wordmark-blue">{u.name}</h3>
+                    <h3 className="font-editorial text-lg font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">{u.name}</h3>
                     <p className="font-ui text-xs text-ink">{u.focus}</p>
                   </div>
                   <p className="font-label text-brand-grey pt-2 border-t border-grey-30">
@@ -139,13 +139,13 @@ export default async function AcademicMobilityPage({
             {content.tracks.map((tr) => (
               <div
                 key={tr.num}
-                className="group bg-paper border border-grey-30 overflow-hidden flex flex-col"
+                className="group eucca-card bg-paper border border-grey-30 overflow-hidden flex flex-col"
               >
                 <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
                   <img
                     src={assetPath(tr.image)}
                     alt={tr.title}
-                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    className="w-full h-full object-cover eucca-img-zoom"
                   />
                 </div>
                 <div className="p-6 space-y-3">
@@ -153,7 +153,7 @@ export default async function AcademicMobilityPage({
                     <span className="font-numeral">{tr.num}</span>
                     <span className="font-ui text-xs text-brand-grey">{tr.duration}</span>
                   </div>
-                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{tr.title}</h3>
+                  <h3 className="font-editorial text-xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">{tr.title}</h3>
                   <p className="font-body text-sm text-ink">{tr.desc}</p>
                 </div>
               </div>
@@ -175,7 +175,7 @@ export default async function AcademicMobilityPage({
             {content.flowSteps.map((s) => (
               <div
                 key={s.step}
-                className="bg-paper border border-grey-30 border-t-[3px] border-t-flag-blue p-5 space-y-2"
+                className="eucca-card-subtle bg-paper border border-grey-30 border-t-[3px] border-t-flag-blue p-5 space-y-2"
               >
                 <span className="font-numeral">{s.step}</span>
                 <h3 className="font-editorial text-lg font-bold text-wordmark-blue">{s.title}</h3>

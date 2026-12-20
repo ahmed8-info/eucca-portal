@@ -33,11 +33,18 @@ export function Accordion({ items, defaultOpenIndex = 0 }: AccordionProps) {
                 }`}
               />
             </button>
-            {isOpen && (
-              <div className="px-5 sm:px-6 pb-6">
-                <p className="font-body text-ink max-w-3xl">{item.answer}</p>
+            <div
+              aria-hidden={!isOpen}
+              className={`grid transition-[grid-template-rows,opacity] duration-250 ease-out ${
+                isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+              }`}
+            >
+              <div className="overflow-hidden">
+                <div className="px-5 sm:px-6 pb-6">
+                  <p className="font-body text-ink max-w-3xl">{item.answer}</p>
+                </div>
               </div>
-            )}
+            </div>
           </div>
         );
       })}

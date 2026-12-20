@@ -80,7 +80,7 @@ export default async function FrenchA1CoursePage({
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {content.outcomes.map((o) => (
-                    <div key={o.num} className="bg-grey-10 border border-grey-30 p-5 space-y-2">
+                    <div key={o.num} className="eucca-card-subtle bg-grey-10 border border-grey-30 p-5 space-y-2">
                       <span className="font-numeral">{o.num}</span>
                       <h3 className="font-editorial text-lg font-bold text-wordmark-blue">
                         {o.title}

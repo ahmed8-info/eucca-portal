@@ -40,7 +40,7 @@ export default async function ContactPage({
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {content.channels.map((ch) => (
-              <div key={ch.email} className="bg-paper border border-grey-30 p-5 space-y-2.5">
+              <div key={ch.email} className="eucca-card-subtle bg-paper border border-grey-30 p-5 space-y-2.5">
                 <Mail className="w-5 h-5 text-flag-blue" />
                 <h3 className="font-editorial text-lg font-bold text-wordmark-blue">{ch.label}</h3>
                 <p className="font-ui text-xs font-bold text-flag-blue" dir="ltr">
@@ -77,18 +77,18 @@ export default async function ContactPage({
                 {content.offices.map((off) => (
                   <div
                     key={off.city}
-                    className="group bg-grey-10 border border-grey-30 border-t-[3px] border-t-flag-blue overflow-hidden flex flex-col"
+                    className="group eucca-card bg-grey-10 border border-grey-30 border-t-[3px] border-t-flag-blue overflow-hidden flex flex-col"
                   >
                     <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
                       <img
                         src={assetPath(off.image)}
                         alt={`${off.city} — ${off.role}`}
-                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                        className="w-full h-full object-cover eucca-img-zoom"
                       />
                     </div>
                     <div className="p-6 space-y-3">
                       <div>
-                        <h3 className="font-editorial text-2xl font-bold text-wordmark-blue">
+                        <h3 className="font-editorial text-2xl font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors">
                           {off.city}
                         </h3>
                         <p className="font-label text-flag-blue">{off.role}</p>
