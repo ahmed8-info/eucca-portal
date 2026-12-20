@@ -245,6 +245,14 @@ a.eucca-card:active {
     transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* Whisper-faint architectural grid texture for Hero v2 editorial panel */
+.eucca-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

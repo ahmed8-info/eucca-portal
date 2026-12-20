@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { NewsletterForm } from "@/components/interactive/NewsletterForm";
+import { HomeHeroShowcase } from "@/components/interactive/HomeHeroShowcase";
 import { assetPath } from "@/lib/assetPath";
 
 export default async function HomePage({
@@ -22,57 +23,12 @@ export default async function HomePage({
 
   return (
     <>
-      {/* 01 · Split Hero (Flag Blue, Photo without logo overlay) */}
-      <section className="bg-flag-blue text-paper">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-14 lg:py-20">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-7 space-y-6 eucca-fade-in">
-              <div className="w-16 h-[3px] bg-brand-gold" />
-              <p className="font-label text-paper/85">{dict.home.eyebrow}</p>
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-bold leading-[1.12] max-w-3xl">
-                {dict.home.h1}
-              </h1>
-              <p className="font-body text-paper/90 text-base sm:text-lg max-w-2xl leading-relaxed">
-                {dict.home.subheadline}
-              </p>
-              <div className="flex flex-wrap gap-3 pt-2">
-                <Button variant="reversed" href={`/${locale}/portals/`}>
-                  <span>{dict.home.ctaExplore}</span>
-                  <ArrowIcon className="w-4 h-4" />
-                </Button>
-                <Button variant="outline-reversed" href={`/${locale}/partnerships/`}>
-                  {dict.home.ctaPartner}
-                </Button>
-              </div>
-            </div>
-
-            <div className="lg:col-span-5">
-              <figure className="group space-y-2.5">
-                <div className="aspect-video w-full overflow-hidden border border-paper/20 bg-wordmark-blue">
-                  <img
-                    src={assetPath("/images/hero-europe-architecture.jpg")}
-                    alt={
-                      isAr
-                        ? "عمارة مؤسسية أوروبية حديثة بإضاءة طبيعية باردة"
-                        : "Contemporary European institutional architecture in calm daylight"
-                    }
-                    className="w-full h-full object-cover eucca-img-zoom"
-                  />
-                </div>
-                <figcaption className="font-label text-paper/75">
-                  {isAr
-                    ? "المجلس الأوروبي للشؤون الثقافية · بروكسل · باريس · القاهرة"
-                    : "European Council for Culture Affairs · Brussels · Paris · Cairo"}
-                </figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* 01 · Hero v2 — Full-Bleed Architectural Split Showcase (Test Branch) */}
+      <HomeHeroShowcase dict={dict} />
 
       {/* 02 · Key Figures Strip */}
       <section className="bg-grey-10 border-y border-grey-30">
-        <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-8">
+        <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-6 lg:py-7">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-8">
             {dict.home.kpis.map((kpi) => (
               <div
