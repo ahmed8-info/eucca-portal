@@ -43,7 +43,6 @@ export default async function PartnershipsPage({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-5">
               <SectionHeader
-                numeral="01"
                 overline={content.whyOverline}
                 title={content.whyTitle}
                 dir={dir}
@@ -77,7 +76,6 @@ export default async function PartnershipsPage({
       <section className="bg-grey-10 border-y border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="02"
             overline={content.typesOverline}
             title={content.typesTitle}
             dir={dir}
@@ -100,7 +98,6 @@ export default async function PartnershipsPage({
       <section className="bg-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="03"
             overline={content.modelsOverline}
             title={content.modelsTitle}
             dir={dir}
@@ -140,7 +137,6 @@ export default async function PartnershipsPage({
       <section className="bg-grey-10 border-y border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="04"
             overline={content.networkOverline}
             title={content.networkTitle}
             dir={dir}
@@ -204,7 +200,6 @@ export default async function PartnershipsPage({
       <section id="partnership-inquiry" className="scroll-mt-24 bg-grey-10 border-t border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="05"
             overline={isAr ? "تعاون معنا" : "Start a Conversation"}
             title={isAr ? "نموذج طلب الشراكة المؤسسية" : "Institutional Partnership Inquiry"}
             dir={dir}

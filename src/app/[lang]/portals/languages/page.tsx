@@ -49,7 +49,6 @@ export default async function LanguagesHubPage({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-5">
               <SectionHeader
-                numeral="01"
                 overline={content.introOverline}
                 title={content.introTitle}
                 dir={isAr ? "rtl" : "ltr"}

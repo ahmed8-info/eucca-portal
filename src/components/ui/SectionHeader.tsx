@@ -3,7 +3,6 @@ import Link from "next/link";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
 interface SectionHeaderProps {
-  numeral?: string;
   overline: string;
   title: string;
   linkLabel?: string;
@@ -12,7 +11,6 @@ interface SectionHeaderProps {
 }
 
 export function SectionHeader({
-  numeral,
   overline,
   title,
   linkLabel,
@@ -23,10 +21,7 @@ export function SectionHeader({
   return (
     <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
       <div className="space-y-2.5 max-w-3xl">
-        <div className="flex items-center gap-3">
-          {numeral && <span className="font-numeral">{numeral}</span>}
-          <span className="font-label text-brand-grey">{overline}</span>
-        </div>
+        <p className="font-label text-brand-grey">{overline}</p>
         <h2 className="font-display text-3xl sm:text-4xl font-bold text-wordmark-blue leading-tight">
           {title}
         </h2>

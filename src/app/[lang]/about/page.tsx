@@ -35,7 +35,6 @@ export default async function AboutPage({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-6">
               <SectionHeader
-                numeral="01"
                 overline={content.visionOverline}
                 title={content.visionTitle}
                 dir={isAr ? "rtl" : "ltr"}
@@ -81,7 +80,6 @@ export default async function AboutPage({
       <section className="bg-grey-10 border-y border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="02"
             overline={content.multiOverline}
             title={content.multiTitle}
             dir={isAr ? "rtl" : "ltr"}
@@ -106,7 +104,6 @@ export default async function AboutPage({
       <section className="bg-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-10">
           <SectionHeader
-            numeral="03"
             overline={content.archOverline}
             title={content.archTitle}
             linkLabel={isAr ? "استكشف شبكة الفروع" : "Explore Global Branches"}
@@ -151,7 +148,6 @@ export default async function AboutPage({
       <section id="impact" className="scroll-mt-24 bg-grey-10 border-y border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-8">
           <SectionHeader
-            numeral="04"
             overline={content.impactOverline}
             title={content.impactTitle}
             dir={isAr ? "rtl" : "ltr"}
@@ -191,7 +187,6 @@ export default async function AboutPage({
       <section id="governance" className="scroll-mt-24 bg-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-10">
           <SectionHeader
-            numeral="05"
             overline={content.govOverline}
             title={content.govTitle}
             dir={isAr ? "rtl" : "ltr"}
@@ -213,7 +208,6 @@ export default async function AboutPage({
       <section id="standards" className="scroll-mt-24 bg-grey-10 border-t border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-10">
           <SectionHeader
-            numeral="06"
             overline={content.compOverline}
             title={content.compTitle}
             dir={isAr ? "rtl" : "ltr"}

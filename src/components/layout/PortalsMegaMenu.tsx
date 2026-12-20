@@ -38,12 +38,9 @@ export function PortalsMegaMenu({ dict, isOpen, onClose }: PortalsMegaMenuProps)
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between gap-4 pb-5 mb-5 border-b border-grey-30">
-          <div className="flex items-center gap-3">
-            <span className="font-numeral">01–10</span>
-            <h2 className="font-label text-wordmark-blue font-bold">
-              {dict.nav.megaTitle}
-            </h2>
-          </div>
+          <h2 className="font-label text-wordmark-blue font-bold">
+            {dict.nav.megaTitle}
+          </h2>
           <button
             type="button"
             onClick={onClose}

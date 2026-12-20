@@ -53,7 +53,6 @@ export default async function CairoBranchPage({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-5">
               <SectionHeader
-                numeral="01"
                 overline={content.aboutOverline}
                 title={content.aboutTitle}
                 dir={dict.dir}
@@ -85,7 +84,6 @@ export default async function CairoBranchPage({
       <section className="bg-grey-10 border-y border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="02"
             overline={content.coursesOverline}
             title={content.coursesTitle}
             linkLabel={isAr ? "جميع الدورات" : "All Courses"}
@@ -142,7 +140,6 @@ export default async function CairoBranchPage({
       <section className="bg-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="03"
             overline={content.eventsOverline}
             title={content.eventsTitle}
             dir={dict.dir}
@@ -183,7 +180,6 @@ export default async function CairoBranchPage({
       <section id="book-appointment" className="scroll-mt-24 bg-grey-10 border-y border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="04"
             overline={isAr ? "زيارة المركز" : "Plan Your Visit"}
             title={isAr ? "احجز موعداً استشارياً بالمركز" : "Book an Advisory Appointment"}
             dir={dict.dir}
@@ -239,7 +235,6 @@ export default async function CairoBranchPage({
       <section className="bg-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="05"
             overline={content.consularOverline}
             title={content.consularTitle}
             dir={dict.dir}
@@ -263,7 +258,6 @@ export default async function CairoBranchPage({
       <section className="bg-grey-10 border-t border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 space-y-8">
           <SectionHeader
-            numeral="06"
             overline={content.teamOverline}
             title={content.teamTitle}
             dir={dict.dir}

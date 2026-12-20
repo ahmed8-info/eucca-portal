@@ -66,12 +66,9 @@ export function LanguagesHubInteractive({ dict }: LanguagesHubInteractiveProps) 
       <section className="space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
           <div className="space-y-2">
-            <div className="flex items-center gap-3">
-              <span className="font-numeral">24</span>
-              <span className="font-label text-brand-grey">
-                {isAr ? "اللغات الرسمية للاتحاد الأوروبي" : "Official Languages of the European Union"}
-              </span>
-            </div>
+            <p className="font-label text-brand-grey">
+              {isAr ? "اللغات الرسمية للاتحاد الأوروبي" : "Official Languages of the European Union"}
+            </p>
             <h2 className="font-display text-3xl font-bold text-wordmark-blue">
               {isAr ? "اختر لغة لتصفية الدورات المتاحة" : "Select a Language to Filter Courses"}
             </h2>

@@ -94,7 +94,6 @@ export default async function HomePage({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-6 space-y-5">
               <SectionHeader
-                numeral="01"
                 overline={dict.home.aboutOverline}
                 title={dict.home.aboutTitle}
                 dir={dict.dir}
@@ -134,7 +133,6 @@ export default async function HomePage({
       <section className="bg-grey-10 border-y border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-10">
           <SectionHeader
-            numeral="01–10"
             overline={dict.home.portalsOverline}
             title={dict.home.portalsTitle}
             linkLabel={dict.home.portalsViewAll}
@@ -215,7 +213,6 @@ export default async function HomePage({
       <section className="bg-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-10">
           <SectionHeader
-            numeral="02"
             overline={dict.home.spotlightOverline}
             title={dict.home.spotlightTitle}
             dir={dict.dir}
@@ -260,7 +257,6 @@ export default async function HomePage({
       <section className="bg-grey-10 border-y border-grey-30">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-10">
           <SectionHeader
-            numeral="03"
             overline={dict.home.networkOverline}
             title={dict.home.networkTitle}
             linkLabel={dict.home.networkCta}
@@ -323,7 +319,6 @@ export default async function HomePage({
       <section className="bg-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-10">
           <SectionHeader
-            numeral="04"
             overline={dict.home.engageOverline}
             title={dict.home.engageTitle}
             linkLabel={dict.home.engageLink}
@@ -385,7 +380,6 @@ export default async function HomePage({
       <section className="bg-paper">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-10">
           <SectionHeader
-            numeral="05"
             overline={dict.home.newsOverline}
             title={dict.home.newsTitle}
             linkLabel={dict.home.newsViewAll}
