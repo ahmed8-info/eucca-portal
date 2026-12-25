@@ -9,6 +9,7 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { CertificateSpecimen } from "@/components/brand/CertificateSpecimen";
 import { CourseEnrollmentSidebar } from "@/components/interactive/CourseEnrollmentSidebar";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function FrenchA1CoursePage({
   params,
@@ -60,9 +61,9 @@ export default async function FrenchA1CoursePage({
               <div className="space-y-5">
                 <div className="aspect-video w-full overflow-hidden border border-grey-30 bg-grey-10">
                   <img
-                    src={assetPath("/images/portal-languages-seminar.jpg")}
+                    src={assetPath("/images/real-eu-interpreting-room.jpg")}
                     alt={content.heroTitle}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full object-cover ${getImagePositionClass("/images/real-eu-interpreting-room.jpg")}`}
                   />
                 </div>
                 <SectionHeader

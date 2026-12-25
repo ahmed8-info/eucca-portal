@@ -71,9 +71,9 @@ export default async function CairoBranchPage({
             <div className="lg:col-span-6">
               <div className="aspect-video w-full overflow-hidden border border-grey-30 bg-grey-10">
                 <img
-                  src={assetPath("/images/branch-cairo-architecture.jpg")}
+                  src={assetPath("/images/real-cairo-conference.jpg")}
                   alt={content.heroTitle}
-                  className="w-full h-full object-cover"
+                  className={`w-full h-full object-cover ${getImagePositionClass("/images/real-cairo-conference.jpg")}`}
                 />
               </div>
             </div>

@@ -67,9 +67,9 @@ export default async function LanguagesHubPage({
             <div className="lg:col-span-6">
               <div className="aspect-video w-full overflow-hidden border border-grey-30 bg-grey-10">
                 <img
-                  src={assetPath("/images/portal-languages-seminar.jpg")}
+                  src={assetPath("/images/real-policy-roundtable.jpg")}
                   alt={content.introTitle}
-                  className="w-full h-full object-cover"
+                  className={`w-full h-full object-cover ${getImagePositionClass("/images/real-policy-roundtable.jpg")}`}
                 />
               </div>
             </div>

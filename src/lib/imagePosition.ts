@@ -13,6 +13,13 @@ const IMAGE_POSITION_MAP: Record<string, string> = {
   "/images/real-brussels-exterior.jpg": "object-[50%_28%]",
   "/images/real-eu-interpreting-room.jpg": "object-[50%_22%]",
   "/images/real-university-campus-visit.jpg": "object-[50%_20%]",
+  "/images/real-diplomatic-dialogue.jpg": "object-[50%_20%]",
+  "/images/real-honorary-award.jpg": "object-[50%_18%]",
+  "/images/real-parlamentarium-multilingual.jpg": "object-[50%_20%]",
+  "/images/real-parliament-emblem-portrait.jpg": "object-[50%_18%]",
+  "/images/real-brussels-university-hall.jpg": "object-[50%_22%]",
+  "/images/real-university-rector-plaque.jpg": "object-[50%_20%]",
+  "/images/real-community-forum.jpg": "object-[50%_22%]",
 };
 
 export function getImagePositionClass(src?: string): string {

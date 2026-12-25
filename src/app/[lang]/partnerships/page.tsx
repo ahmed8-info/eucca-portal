@@ -173,9 +173,9 @@ export default async function PartnershipsPage({
             <div className="lg:col-span-2">
               <div className="aspect-square w-28 sm:w-32 lg:w-full overflow-hidden border border-paper/20 bg-flag-blue">
                 <img
-                  src={assetPath("/images/about-archive-library.jpg")}
+                  src={assetPath("/images/real-parliament-emblem-portrait.jpg")}
                   alt={content.journalTitle}
-                  className="w-full h-full object-cover"
+                  className={`w-full h-full object-cover ${getImagePositionClass("/images/real-parliament-emblem-portrait.jpg")}`}
                 />
               </div>
             </div>
