@@ -6,6 +6,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { InteractiveBranchesMap } from "@/components/interactive/InteractiveBranchesMap";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function BranchesPage({
   params,
@@ -53,7 +54,7 @@ export default async function BranchesPage({
                   <img
                     src={assetPath(s.image)}
                     alt={s.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(s.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-6 space-y-3">

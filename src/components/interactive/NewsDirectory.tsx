@@ -8,6 +8,7 @@ import type { NewsItem, SiteDictionary } from "@/data/types";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 interface NewsDirectoryProps {
   dict: SiteDictionary;
@@ -40,7 +41,7 @@ export function NewsDirectory({ dict }: NewsDirectoryProps) {
               <img
                 src={assetPath(featured.image)}
                 alt={featured.title}
-                className="w-full h-full object-cover eucca-img-zoom"
+                className={`w-full h-full object-cover ${getImagePositionClass(featured.image)} eucca-img-zoom`}
               />
             )}
           </div>
@@ -116,7 +117,7 @@ export function NewsDirectory({ dict }: NewsDirectoryProps) {
                       <img
                         src={assetPath(item.image)}
                         alt={item.title}
-                        className="w-full h-full object-cover eucca-img-zoom"
+                        className={`w-full h-full object-cover ${getImagePositionClass(item.image)} eucca-img-zoom`}
                       />
                     </div>
                   )}

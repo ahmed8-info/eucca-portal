@@ -7,6 +7,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { Badge } from "@/components/ui/Badge";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function AboutPage({
   params,
@@ -62,9 +63,9 @@ export default async function AboutPage({
               <figure className="space-y-2.5">
                 <div className="aspect-square w-full overflow-hidden border border-grey-30 bg-grey-10">
                   <img
-                    src={assetPath("/images/about-archive-library.jpg")}
+                    src={assetPath("/images/real-parliament-delegation.jpg")}
                     alt={content.archiveCaption}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full object-cover ${getImagePositionClass("/images/real-parliament-delegation.jpg")}`}
                   />
                 </div>
                 <figcaption className="font-label text-brand-grey">
@@ -125,7 +126,7 @@ export default async function AboutPage({
                   <img
                     src={assetPath(t.image)}
                     alt={t.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(t.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-6 space-y-3">
@@ -220,6 +221,40 @@ export default async function AboutPage({
                 <h3 className="font-editorial text-xl font-bold text-wordmark-blue">{std.title}</h3>
                 <p className="font-body text-sm text-ink">{std.desc}</p>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Field Activities & Official Delegations Gallery */}
+      <section className="bg-paper border-t border-grey-30">
+        <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 lg:py-20 space-y-10">
+          <SectionHeader
+            overline={content.galleryOverline}
+            title={content.galleryTitle}
+            dir={isAr ? "rtl" : "ltr"}
+          />
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {content.galleryItems.map((item) => (
+              <figure
+                key={item.title}
+                className="group eucca-card-subtle bg-paper border border-grey-30 overflow-hidden flex flex-col"
+              >
+                <div className="aspect-video w-full overflow-hidden bg-grey-10 border-b border-grey-30">
+                  <img
+                    src={assetPath(item.image)}
+                    alt={item.title}
+                    className={`w-full h-full object-cover ${getImagePositionClass(item.image)} eucca-img-zoom`}
+                  />
+                </div>
+                <figcaption className="p-5 space-y-1.5">
+                  <p className="font-label text-flag-blue font-bold">{item.location}</p>
+                  <p className="font-editorial text-lg font-bold text-wordmark-blue group-hover:text-flag-blue transition-colors leading-snug">
+                    {item.title}
+                  </p>
+                </figcaption>
+              </figure>
             ))}
           </div>
         </div>

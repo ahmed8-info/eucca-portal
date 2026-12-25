@@ -6,6 +6,7 @@ import type { AudienceKey, SiteDictionary } from "@/data/types";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 interface PortalsDirectoryProps {
   dict: SiteDictionary;
@@ -93,7 +94,7 @@ export function PortalsDirectory({ dict }: PortalsDirectoryProps) {
                 <img
                   src={assetPath(portal.image)}
                   alt={portal.title}
-                  className="w-full h-full object-cover eucca-img-zoom"
+                  className={`w-full h-full object-cover ${getImagePositionClass(portal.image)} eucca-img-zoom`}
                 />
               </div>
 

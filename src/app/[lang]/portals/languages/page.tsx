@@ -12,6 +12,7 @@ import { CertificateSpecimen } from "@/components/brand/CertificateSpecimen";
 import { PlacementTestModal } from "@/components/interactive/PlacementTestModal";
 import { LanguagesHubInteractive } from "@/components/interactive/LanguagesHubInteractive";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function LanguagesHubPage({
   params,
@@ -121,7 +122,7 @@ export default async function LanguagesHubPage({
                   <img
                     src={assetPath(m.image)}
                     alt={m.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(m.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-6 space-y-3">

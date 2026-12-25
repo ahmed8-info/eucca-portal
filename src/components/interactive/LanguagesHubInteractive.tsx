@@ -8,6 +8,7 @@ import type { SiteDictionary } from "@/data/types";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 interface LanguagesHubInteractiveProps {
   dict: SiteDictionary;
@@ -292,7 +293,7 @@ export function LanguagesHubInteractive({ dict }: LanguagesHubInteractiveProps) 
                     <img
                       src={assetPath(course.image)}
                       alt={course.title}
-                      className="w-full h-full object-cover eucca-img-zoom"
+                      className={`w-full h-full object-cover ${getImagePositionClass(course.image)} eucca-img-zoom`}
                     />
                   </div>
 

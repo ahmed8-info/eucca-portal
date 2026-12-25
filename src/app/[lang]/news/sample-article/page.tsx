@@ -9,6 +9,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { ArticleShareBar } from "@/components/interactive/ArticleShareBar";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function SampleArticlePage({
   params,
@@ -62,7 +63,7 @@ export default async function SampleArticlePage({
                 <img
                   src={assetPath(art.image)}
                   alt={art.title}
-                  className="w-full h-full object-cover"
+                  className={`w-full h-full object-cover ${getImagePositionClass(art.image)}`}
                 />
               </div>
               <figcaption className="font-label text-brand-grey">{art.imageCaption}</figcaption>
@@ -133,7 +134,7 @@ export default async function SampleArticlePage({
                       <img
                         src={assetPath(item.image)}
                         alt={item.title}
-                        className="w-full h-full object-cover eucca-img-zoom"
+                        className={`w-full h-full object-cover ${getImagePositionClass(item.image)} eucca-img-zoom`}
                       />
                     </div>
                   )}

@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/Button";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { AppointmentForm } from "@/components/interactive/AppointmentForm";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function CairoBranchPage({
   params,
@@ -100,7 +101,7 @@ export default async function CairoBranchPage({
                   <img
                     src={assetPath(course.image)}
                     alt={course.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(course.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-6 flex-1 flex flex-col justify-between gap-5">
@@ -154,7 +155,7 @@ export default async function CairoBranchPage({
                   <img
                     src={assetPath(ev.image)}
                     alt={ev.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(ev.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-5 sm:p-6 space-y-3">

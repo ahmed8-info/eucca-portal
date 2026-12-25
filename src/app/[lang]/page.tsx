@@ -9,6 +9,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { NewsletterForm } from "@/components/interactive/NewsletterForm";
 import { HomeHeroShowcase } from "@/components/interactive/HomeHeroShowcase";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function HomePage({
   params,
@@ -111,7 +112,7 @@ export default async function HomePage({
                     <img
                       src={assetPath(portal.image)}
                       alt={portal.title}
-                      className="w-full h-full object-cover eucca-img-zoom"
+                      className={`w-full h-full object-cover ${getImagePositionClass(portal.image)} eucca-img-zoom`}
                     />
                   </div>
                   <div className="p-4 flex-1 flex flex-col justify-between gap-3">
@@ -190,7 +191,7 @@ export default async function HomePage({
                   <img
                     src={assetPath(spot.image)}
                     alt={spot.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(spot.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between gap-6">
@@ -238,7 +239,7 @@ export default async function HomePage({
                     <img
                       src={assetPath(reg.image)}
                       alt={reg.title}
-                      className="w-full h-full object-cover eucca-img-zoom"
+                      className={`w-full h-full object-cover ${getImagePositionClass(reg.image)} eucca-img-zoom`}
                     />
                   </div>
                   <div className="p-6 space-y-3">
@@ -303,7 +304,7 @@ export default async function HomePage({
                   <img
                     src={assetPath(item.image)}
                     alt={item.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(item.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-5 flex-1 flex flex-col justify-between gap-4">
@@ -363,7 +364,7 @@ export default async function HomePage({
                         <img
                           src={assetPath(item.image)}
                           alt={item.title}
-                          className="w-full h-full object-cover eucca-img-zoom"
+                          className={`w-full h-full object-cover ${getImagePositionClass(item.image)} eucca-img-zoom`}
                         />
                       </div>
                     )}

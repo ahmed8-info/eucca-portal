@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { PartnershipForm } from "@/components/interactive/PartnershipForm";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function PartnershipsPage({
   params,
@@ -52,9 +53,9 @@ export default async function PartnershipsPage({
             <div className="lg:col-span-6">
               <div className="aspect-video w-full overflow-hidden border border-grey-30 bg-grey-10">
                 <img
-                  src={assetPath("/images/news-cultural-summit.jpg")}
+                  src={assetPath("/images/real-parliament-handshake.jpg")}
                   alt={content.heroTitle}
-                  className="w-full h-full object-cover"
+                  className={`w-full h-full object-cover ${getImagePositionClass("/images/real-parliament-handshake.jpg")}`}
                 />
               </div>
             </div>
@@ -116,7 +117,7 @@ export default async function PartnershipsPage({
                   <img
                     src={assetPath(m.image)}
                     alt={m.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(m.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-6 space-y-3">

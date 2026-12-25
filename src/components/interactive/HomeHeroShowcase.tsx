@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import type { SiteDictionary } from "@/data/types";
 import { Button } from "@/components/ui/Button";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 interface HomeHeroShowcaseProps {
   dict: SiteDictionary;
@@ -28,36 +29,36 @@ export function HomeHeroShowcase({ dict }: HomeHeroShowcaseProps) {
 
   const slides: HeroSlide[] = [
     {
-      image: "/images/hero-europe-architecture.jpg",
+      image: "/images/real-parliament-delegation.jpg",
       alt: isAr
-        ? "عمارة مؤسسية أوروبية كلاسيكية بإضاءة طبيعية هادئة"
-        : "Neoclassical European institutional facade in calm natural daylight",
+        ? "الوفد الرسمي للمجلس الأوروبي للشؤون الثقافية أمام البرلمان الأوروبي في بروكسل"
+        : "EU.C.C.A official delegation at the European Parliament in Brussels",
       label: isAr ? "المجلس والرسالة" : "Council & Mission",
       caption: isAr
-        ? "بروكسل · باريس · 27 دولة عضواً"
-        : "Brussels · Paris · 27 EU Member States",
+        ? "البرلمان الأوروبي، بروكسل · 27 دولة عضواً"
+        : "European Parliament, Brussels · 27 EU Member States",
       href: `/${locale}/about/`,
     },
     {
-      image: "/images/portal-languages-seminar.jpg",
+      image: "/images/real-parliament-council.jpg",
       alt: isAr
-        ? "قاعة ندوات لغوية أوروبية معمارية مضاءة بنهار طبيعي"
-        : "European languages seminar library in cool daylight",
-      label: isAr ? "بوابة اللغات" : "Languages Hub",
+        ? "جلسة حوار برلماني أوروبي وشراكات مؤسسية"
+        : "European parliamentary dialogue and institutional council session",
+      label: isAr ? "جلسات المجلس" : "Council Sessions",
       caption: isAr
-        ? "إطار CEFR A1–C2 · 24 لغة أوروبية رسمية"
-        : "CEFR A1–C2 · 24 Official EU Languages",
-      href: `/${locale}/portals/languages/`,
+        ? "الحوار البرلماني الأوروبي والشراكات المؤسسية"
+        : "European Parliamentary Dialogue & Partnerships",
+      href: `/${locale}/partnerships/`,
     },
     {
-      image: "/images/portal-academic-courtyard.jpg",
+      image: "/images/real-academic-mou-charter.jpg",
       alt: isAr
-        ? "فناء جامعي أوروبي تاريخي لبرامج التبادل والمنح"
-        : "Historic European university courtyard for academic exchange",
+        ? "توقيع اتفاقيات التعاون الأكاديمي والزمالات الجامعية الأوروبية"
+        : "University cooperation charters and academic fellowship exchange",
       label: isAr ? "التبادل الأكاديمي" : "Academic Mobility",
       caption: isAr
-        ? "الزمالات الأوروبية والتبادل الجامعي"
-        : "European Fellowships & University Exchange",
+        ? "اتفاقيات التعاون الجامعي والزمالات الأوروبية"
+        : "University Cooperation Charters & Fellowships",
       href: `/${locale}/portals/academic-mobility/`,
     },
   ];
@@ -180,7 +181,7 @@ export function HomeHeroShowcase({ dict }: HomeHeroShowcaseProps) {
                   src={assetPath(slide.image)}
                   alt={slide.alt}
                   aria-hidden={!active}
-                  className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ease-out motion-reduce:transition-none ${
+                  className={`absolute inset-0 w-full h-full object-cover ${getImagePositionClass(slide.image)} transition-opacity duration-500 ease-out motion-reduce:transition-none ${
                     active ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
                   }`}
                 />

@@ -7,6 +7,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { Button } from "@/components/ui/Button";
 import { ContactForm } from "@/components/interactive/ContactForm";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function ContactPage({
   params,
@@ -83,7 +84,7 @@ export default async function ContactPage({
                       <img
                         src={assetPath(off.image)}
                         alt={`${off.city} — ${off.role}`}
-                        className="w-full h-full object-cover eucca-img-zoom"
+                        className={`w-full h-full object-cover ${getImagePositionClass(off.image)} eucca-img-zoom`}
                       />
                     </div>
                     <div className="p-6 space-y-3">

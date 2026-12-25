@@ -27,6 +27,9 @@ export interface AboutPageContent {
   compOverline: string;
   compTitle: string;
   standards: { code: string; title: string; desc: string }[];
+  galleryOverline: string;
+  galleryTitle: string;
+  galleryItems: { location: string; title: string; image: string }[];
 }
 
 export interface LanguagesPageContent {
@@ -142,7 +145,7 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
         "Open-access publishing commitment for funded research and curricula.",
         "Dedicated regional branches delivering courses, fellowships, and cultural events.",
       ],
-      archiveCaption: "European Library & Open Cultural Archive",
+      archiveCaption: "EU.C.C.A official delegation at the European Parliament, Brussels",
       multiOverline: "Native Multilingualism",
       multiTitle: "24 official European languages plus Arabic",
       multiBody:
@@ -161,21 +164,21 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           title: "European Headquarters (Brussels / Amsterdam)",
           count: "1 HQ",
           desc: "Central direction, academic quality assurance, European institutional relations, and cross-border partnership agreements.",
-          image: "/images/hero-europe-architecture.jpg",
+          image: "/images/real-parliament-council.jpg",
         },
         {
           tier: "Tier 02 · Coordination",
           title: "European Coordination Offices",
           count: "8 Offices",
           desc: "Liaison offices in Paris, Berlin, Rome, Madrid, Vienna, Stockholm, Warsaw, and Athens linking universities and cultural ministries.",
-          image: "/images/portal-consular-chancery.jpg",
+          image: "/images/real-diplomatic-reception.jpg",
         },
         {
           tier: "Tier 03 · Regional Centres",
           title: "MENA & Global Cultural Hubs",
           count: "40+ Hubs",
           desc: "Anchored by Cairo (eucca.eu/cairo) alongside 9 regional MENA hubs and international centres across Africa, Asia, and the Americas.",
-          image: "/images/branch-cairo-architecture.jpg",
+          image: "/images/real-cairo-conference.jpg",
         },
       ],
       impactOverline: "Core Programmes & Impact",
@@ -245,6 +248,40 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           desc: "Keyboard-navigable controls, visible focus rings, semantic headings, proper RTL mirroring, and verified contrast ratios.",
         },
       ],
+      galleryOverline: "Field Activities & Delegations",
+      galleryTitle: "EU.C.C.A in Action Across Europe & Partner Regions",
+      galleryItems: [
+        {
+          location: "Brussels, Belgium",
+          title: "Official Delegation at the European Parliament",
+          image: "/images/real-parliament-delegation.jpg",
+        },
+        {
+          location: "Brussels, Belgium",
+          title: "European Parliamentary Council Session",
+          image: "/images/real-parliament-council.jpg",
+        },
+        {
+          location: "European Parliament",
+          title: "Bilateral Diplomatic Exchange & Dialogue",
+          image: "/images/real-parliament-handshake.jpg",
+        },
+        {
+          location: "University Partners",
+          title: "Academic Cooperation Charter & MoU Signing",
+          image: "/images/real-academic-mou-charter.jpg",
+        },
+        {
+          location: "Cairo, Egypt",
+          title: "Regional Institutional Conference & Policy Forum",
+          image: "/images/real-cairo-conference.jpg",
+        },
+        {
+          location: "Media & Press",
+          title: "Official Press Briefing & Broadcast Interview",
+          image: "/images/real-media-press-interview.jpg",
+        },
+      ],
     },
     languages: {
       heroTitle: "European Languages Hub",
@@ -272,21 +309,21 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           title: "Online Self-Paced",
           schedule: "Rolling access · Flexible weekly pace",
           desc: "Structured interactive modules, audio drills, and downloadable worksheets suited to working professionals and independent learners.",
-          image: "/images/portal-tech-innovation.jpg",
+          image: "/images/real-university-digital-studio.jpg",
         },
         {
           num: "02",
           title: "Live Remote Cohorts",
           schedule: "Fixed intakes · 2 sessions/week",
           desc: "Small-group interactive seminars led by certified European instructors connecting learners across time zones.",
-          image: "/images/portal-languages-seminar.jpg",
+          image: "/images/real-policy-roundtable.jpg",
         },
         {
           num: "03",
           title: "In-Branch Hybrid",
           schedule: "Regional hubs · Cairo & Athens",
           desc: "Combines in-person speaking workshops at EU.C.C.A hubs with digital coursework and library access.",
-          image: "/images/branch-cairo-architecture.jpg",
+          image: "/images/real-eu-interpreting-room.jpg",
         },
       ],
       certOverline: "Verification & Credentials",
@@ -379,9 +416,9 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
       tracksOverline: "Mobility Formats",
       tracksTitle: "Three Structured Exchange Tracks",
       tracks: [
-        { num: "01", duration: "2–8 Weeks", title: "Short-Term Cultural & Summer Schools", desc: "Intensive thematic programmes combining language workshops, museum seminars, and European policy dialogues.", image: "/images/portal-tourism-mediterranean.jpg" },
-        { num: "02", duration: "1–2 Semesters", title: "Semester & Academic Year Mobility", desc: "Credit-bearing university exchanges aligned to ECTS transfer rules for undergraduate and Master students.", image: "/images/portal-academic-courtyard.jpg" },
-        { num: "03", duration: "6–24 Months", title: "Doctoral & Faculty Fellowships", desc: "Joint supervision, laboratory access, and archival research residencies across European partner networks.", image: "/images/portal-science-lab.jpg" },
+        { num: "01", duration: "2–8 Weeks", title: "Short-Term Cultural & Summer Schools", desc: "Intensive thematic programmes combining language workshops, museum seminars, and European policy dialogues.", image: "/images/real-university-campus-visit.jpg" },
+        { num: "02", duration: "1–2 Semesters", title: "Semester & Academic Year Mobility", desc: "Credit-bearing university exchanges aligned to ECTS transfer rules for undergraduate and Master students.", image: "/images/real-kyiv-university-exchange.jpg" },
+        { num: "03", duration: "6–24 Months", title: "Doctoral & Faculty Fellowships", desc: "Joint supervision, laboratory access, and archival research residencies across European partner networks.", image: "/images/real-policy-roundtable.jpg" },
       ],
       recogOverline: "Recognition & Process",
       recogTitle: "ECTS Qualification Recognition & 4-Step Application",
@@ -468,7 +505,7 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
         "التزام بالنشر المفتوح للموارد التعليمية والبحوث الممولة.",
         "شبكة فروع إقليمية تقدم الدورات والزمالات والفعاليات الثقافية.",
       ],
-      archiveCaption: "المكتبة الأوروبية والأرشيف الثقافي المفتوح",
+      archiveCaption: "الوفد الرسمي للمجلس الأوروبي للشؤون الثقافية أمام البرلمان الأوروبي في بروكسل",
       multiOverline: "التعدد اللغوي الأصيل",
       multiTitle: "24 لغة أوروبية رسمية بالإضافة إلى العربية",
       multiBody:
@@ -487,21 +524,21 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           title: "المقر الأوروبي الرئيسي (بروكسل / أمستردام)",
           count: "مقر واحد",
           desc: "التوجيه المركزي وضمان الجودة الأكاديمية والعلاقات المؤسسية الأوروبية واتفاقيات الشراكة الدولية.",
-          image: "/images/hero-europe-architecture.jpg",
+          image: "/images/real-parliament-council.jpg",
         },
         {
           tier: "المستوى 02 · التنسيق الأوروبي",
           title: "مكاتب التنسيق الأوروبية",
           count: "8 مكاتب",
           desc: "مكاتب اتصال متخصصة في باريس وبرلين وروما ومدريد وفيينا وستوكهولم ووارسو وأثينا للربط مع الجامعات والوزارات.",
-          image: "/images/portal-consular-chancery.jpg",
+          image: "/images/real-diplomatic-reception.jpg",
         },
         {
           tier: "المستوى 03 · المراكز الإقليمية",
           title: "المراكز الثقافية في الشرق الأوسط والعالم",
           count: "+40 مركزاً",
           desc: "يقودها مركز القاهرة (eucca.eu/cairo) مع 9 مراكز إقليمية عربية ومراكز دولية عبر أفريقيا وآسيا والأمريكتين.",
-          image: "/images/branch-cairo-architecture.jpg",
+          image: "/images/real-cairo-conference.jpg",
         },
       ],
       impactOverline: "البرامج الرئيسية والأثر",
@@ -571,6 +608,40 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           desc: "دعم كامل للوحة المفاتيح، حلقات تركيز واضحة، تسلسل عناوين سليم، انعكاس RTL أصيل، وتباين لوني موثق.",
         },
       ],
+      galleryOverline: "الأنشطة الميدانية والوفود الرسمية",
+      galleryTitle: "حضور EU.C.C.A في المؤسسات الأوروبية والأقاليم الشريكة",
+      galleryItems: [
+        {
+          location: "بروكسل، بلجيكا",
+          title: "الوفد الرسمي أمام البرلمان الأوروبي",
+          image: "/images/real-parliament-delegation.jpg",
+        },
+        {
+          location: "بروكسل، بلجيكا",
+          title: "جلسة حوار داخل البرلمان الأوروبي",
+          image: "/images/real-parliament-council.jpg",
+        },
+        {
+          location: "البرلمان الأوروبي",
+          title: "لقاء دبلوماسي وتعاون مؤسسي ثنائي",
+          image: "/images/real-parliament-handshake.jpg",
+        },
+        {
+          location: "الجامعات الشريكة",
+          title: "توقيع اتفاقيات التعاون الأكاديمي والتبادل",
+          image: "/images/real-academic-mou-charter.jpg",
+        },
+        {
+          location: "القاهرة، مصر",
+          title: "مؤتمر إقليمي وحوار للسياسات والثقافة",
+          image: "/images/real-cairo-conference.jpg",
+        },
+        {
+          location: "التغطية الإعلامية",
+          title: "تصريحات رسمية ومقابلات صحفية مباشرة",
+          image: "/images/real-media-press-interview.jpg",
+        },
+      ],
     },
     languages: {
       heroTitle: "بوابة اللغات الأوروبية",
@@ -598,21 +669,21 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
           title: "تعلم ذاتي عبر الإنترنت",
           schedule: "تسجيل مفتوح · وتيرة أسبوعية مرنة",
           desc: "وحدات تفاعلية منظمة وتدريبات صوتية وأوراق عمل قابلة للتنزيل تناسب المهنيين والمتعلمين المستقلين.",
-          image: "/images/portal-tech-innovation.jpg",
+          image: "/images/real-university-digital-studio.jpg",
         },
         {
           num: "02",
           title: "فصول بث مباشر",
           schedule: "دفعات مجدولة · جلستان أسبوعياً",
           desc: "حلقات تفاعلية في مجموعات صغيرة بقيادة مدربين أوروبيين معتمدين عبر مناطق زمنية متعددة.",
-          image: "/images/portal-languages-seminar.jpg",
+          image: "/images/real-policy-roundtable.jpg",
         },
         {
           num: "03",
           title: "هجين داخل الفرع",
           schedule: "مراكز إقليمية · القاهرة وأثينا",
           desc: "يجمع بين ورش المحادثة الحضورية في فروع EU.C.C.A والمحتوى الرقمي والمكتبة.",
-          image: "/images/branch-cairo-architecture.jpg",
+          image: "/images/real-eu-interpreting-room.jpg",
         },
       ],
       certOverline: "التحقق والشهادات",
@@ -705,9 +776,9 @@ export const pagesW2: Record<Locale, PagesW2Content> = {
       tracksOverline: "مسارات التبادل",
       tracksTitle: "ثلاثة مسارات منظمة للحراك الأكاديمي",
       tracks: [
-        { num: "01", duration: "2–8 أسابيع", title: "المدارس الصيفية والبرامج القصيرة", desc: "برامج موضوعية مكثفة تجمع بين ورش اللغات والندوات المتحفية وحوارات السياسات الأوروبية.", image: "/images/portal-tourism-mediterranean.jpg" },
-        { num: "02", duration: "فصل–سنة دراسية", title: "التبادل الجامعي الفصلي والسنوي", desc: "دراسة معتمدة الساعات وفق نظام ECTS الأوروبي لطلاب البكالوريوس والماجستير.", image: "/images/portal-academic-courtyard.jpg" },
-        { num: "03", duration: "6–24 شهراً", title: "زمالات الدكتوراه وأعضاء هيئة التدريس", desc: "إشراف بحثي مشترك وإتاحة المختبرات وإقامات بحثية في الأرشيفات الأوروبية.", image: "/images/portal-science-lab.jpg" },
+        { num: "01", duration: "2–8 أسابيع", title: "المدارس الصيفية والبرامج القصيرة", desc: "برامج موضوعية مكثفة تجمع بين ورش اللغات والندوات المتحفية وحوارات السياسات الأوروبية.", image: "/images/real-university-campus-visit.jpg" },
+        { num: "02", duration: "فصل–سنة دراسية", title: "التبادل الجامعي الفصلي والسنوي", desc: "دراسة معتمدة الساعات وفق نظام ECTS الأوروبي لطلاب البكالوريوس والماجستير.", image: "/images/real-kyiv-university-exchange.jpg" },
+        { num: "03", duration: "6–24 شهراً", title: "زمالات الدكتوراه وأعضاء هيئة التدريس", desc: "إشراف بحثي مشترك وإتاحة المختبرات وإقامات بحثية في الأرشيفات الأوروبية.", image: "/images/real-policy-roundtable.jpg" },
       ],
       recogOverline: "الاعتماد والإجراءات",
       recogTitle: "معادلة الشهادات (ECTS) وخطوات التقديم الأربع",

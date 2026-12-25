@@ -8,6 +8,7 @@ import type { RegionKey, SiteDictionary } from "@/data/types";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 interface InteractiveBranchesMapProps {
   dict: SiteDictionary;
@@ -177,7 +178,7 @@ export function InteractiveBranchesMap({ dict }: InteractiveBranchesMapProps) {
               <img
                 src={assetPath(activeBranch.image)}
                 alt={`${activeBranch.name} — ${activeBranch.city}`}
-                className="w-full h-full object-cover eucca-img-zoom"
+                className={`w-full h-full object-cover ${getImagePositionClass(activeBranch.image)} eucca-img-zoom`}
               />
             </div>
             <div className="p-6 space-y-5">

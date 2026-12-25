@@ -7,6 +7,7 @@ import type { SiteDictionary } from "@/data/types";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 interface AcademicMobilityInteractiveProps {
   dict: SiteDictionary;
@@ -173,7 +174,7 @@ export function AcademicMobilityInteractive({ dict }: AcademicMobilityInteractiv
                   <img
                     src={assetPath(item.image)}
                     alt={item.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(item.image)} eucca-img-zoom`}
                   />
                 </div>
 

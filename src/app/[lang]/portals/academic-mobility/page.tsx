@@ -10,6 +10,7 @@ import { Accordion } from "@/components/ui/Accordion";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { AcademicMobilityInteractive } from "@/components/interactive/AcademicMobilityInteractive";
 import { assetPath } from "@/lib/assetPath";
+import { getImagePositionClass } from "@/lib/imagePosition";
 
 export default async function AcademicMobilityPage({
   params,
@@ -69,9 +70,9 @@ export default async function AcademicMobilityPage({
             <div className="lg:col-span-6">
               <div className="aspect-video w-full overflow-hidden border border-grey-30 bg-grey-10">
                 <img
-                  src={assetPath("/images/portal-academic-courtyard.jpg")}
+                  src={assetPath("/images/real-academic-mou-charter.jpg")}
                   alt={content.introTitle}
-                  className="w-full h-full object-cover"
+                  className={`w-full h-full object-cover ${getImagePositionClass("/images/real-academic-mou-charter.jpg")}`}
                 />
               </div>
             </div>
@@ -105,7 +106,7 @@ export default async function AcademicMobilityPage({
                   <img
                     src={assetPath(u.image)}
                     alt={u.name}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(u.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-5 flex-1 flex flex-col justify-between gap-3">
@@ -145,7 +146,7 @@ export default async function AcademicMobilityPage({
                   <img
                     src={assetPath(tr.image)}
                     alt={tr.title}
-                    className="w-full h-full object-cover eucca-img-zoom"
+                    className={`w-full h-full object-cover ${getImagePositionClass(tr.image)} eucca-img-zoom`}
                   />
                 </div>
                 <div className="p-6 space-y-3">
